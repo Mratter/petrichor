@@ -228,10 +228,12 @@ def report():
         "",
         "## Self-play",
         "",
-        "| Dataset | Games | Sampled positions | Finished by mate | Capped games | Measured games/hour |",
-        "|---|---:|---:|---:|---:|---:|",
+        "| Dataset | Self-play evaluator | Nodes per move | Games | Sampled positions | Finished by mate | Capped games | Measured games/hour |",
+        "|---|---|---:|---:|---:|---:|---:|---:|",
     ]
     datasets = {}
+    generators = {receipt["sha256"]: label for label, receipt in modelstats.items()}
+    generators["material"] = "material"
     for folder in sorted((RESULTS / "selfplay").iterdir()):
         through = folder / "throughput.json"
         if not through.exists():
@@ -242,6 +244,8 @@ def report():
         if len(games) != plan["games"] or len({g["seed"] for g in games}) != len(games):
             raise ValueError("game count mismatch")
         data = dict(
+            player=generators[plan["model"]] + ("-q" if plan.get("quiescence") else ""),
+            nodes=plan["nodes"],
             games=len(games),
             samples=sum(len(g["samples"]) for g in games),
             mates=sum(g["reason"] == "mate" for g in games),
@@ -251,7 +255,9 @@ def report():
         )
         datasets[folder.name] = data
         lines.append(
-            f"| {folder.name} | {data['games']} | {data['samples']:,} | {data['mates']} | {data['capped']} | {data['games_per_hour']:,} ({data['workers']} workers) |"
+            f"| {folder.name} | {name(data['player'])} | {data['nodes']:,} | {data['games']} | "
+            f"{data['samples']:,} | {data['mates']} | {data['capped']} | "
+            f"{data['games_per_hour']:,} ({data['workers']} workers) |"
         )
     lines += [
         "",

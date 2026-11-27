@@ -497,6 +497,8 @@
   },
   "datasets": {
     "bootstrap": {
+      "player": "material",
+      "nodes": 768,
       "games": 320,
       "samples": 12101,
       "mates": 135,
@@ -505,6 +507,8 @@
       "workers": 3
     },
     "learned1": {
+      "player": "g1early",
+      "nodes": 1024,
       "games": 512,
       "samples": 16316,
       "mates": 399,
@@ -513,6 +517,8 @@
       "workers": 3
     },
     "learned2": {
+      "player": "g2-q",
+      "nodes": 2048,
       "games": 2048,
       "samples": 61062,
       "mates": 1724,
@@ -521,6 +527,8 @@
       "workers": 2
     },
     "random0": {
+      "player": "g0",
+      "nodes": 768,
       "games": 96,
       "samples": 4169,
       "mates": 12,
@@ -529,6 +537,8 @@
       "workers": 2
     },
     "tactical1": {
+      "player": "g1early-q",
+      "nodes": 2048,
       "games": 2048,
       "samples": 67253,
       "mates": 1646,

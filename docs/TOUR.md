@@ -45,6 +45,8 @@ The learning curve has two series. In one, both players stop at the nominal sear
 
 Timed games answer the hardware-dependent question. Each reference has an official executable and a frozen rating-list row. Both colors play the same opening. High-load pairs are discarded as a unit. The calibration fits one rating against the whole field. Changing hardware or clock speed may shift it, and a local calibration cannot confer an official list rating. [Rating fit](../scripts/headline.py) · [Reference rows](../results/rating-anchors.json)
 
+To reproduce the interval, average the points earned on each opening. For the timed estimate this average includes both colors against every opponent. Let `s` be the mean of those opening scores and `n` the number of openings. Each score lies between zero and one. The retained population means `p` satisfy `n × D(s || p) ≤ log(2/α)`, where `D` is binary relative entropy and `α` is the two-sided error probability. This bounded-score interval allows the games on one opening to move together. It can be wide with few openings. The rating calculation converts each endpoint to the Elo at which the expected score against the field equals that endpoint. [Interval calculation](../scripts/report.py) · [Opening scores and fitted values](../results/timed-rating.json)
+
 ## Questions to test your explanation
 
 1. How does the engine detect a knight jumping off the board? Follow `offset` in [board.rs](../src/board.rs).
