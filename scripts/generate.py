@@ -38,7 +38,7 @@ def run(args):
             return
         start = time.monotonic()
         output = subprocess.check_output([engine, "selfplay", str(args.seed+index),
-                                          str(args.nodes), model], text=True).splitlines()
+                                          str(args.nodes), model], text=True, creationflags=subprocess.CREATE_NO_WINDOW).splitlines()
         if not output[-1].startswith("end "):
             raise ValueError("incomplete game")
         result, reason = output[-1].split()[1:]
@@ -75,4 +75,5 @@ if __name__=="__main__":
     args=parser.parse_args()
     with locked("generate-"+args.label):
         run(args)
+
 
