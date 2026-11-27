@@ -7,6 +7,7 @@ import subprocess
 import tempfile
 import urllib.request
 import zipfile
+from probe_nodes import probe
 
 ROOT = Path(__file__).resolve().parents[1]
 CACHE = ROOT / ".cache"
@@ -37,16 +38,10 @@ def restore():
             os.replace(tmp.name, tool)
         row = {"file": tool.name, "sha256": hashlib.sha256(data).hexdigest(),
                "archive_sha256": asset["sha256"]}
-        env = dict(os.environ, DOTNET_BUNDLE_EXTRACT_BASE_DIR=str(CACHE / "dotnet"))
         if tool.name == "fastchess.exe":
             row["version"] = subprocess.check_output([tool, "--version"], cwd=CACHE, text=True, timeout=20).strip()
         elif tool.suffix == ".exe":
-            reply = subprocess.run([tool], cwd=CACHE, input="uci\nisready\nquit\n", env=env,
-                                   text=True, capture_output=True, timeout=45, check=True)
-            lines = [v.strip() for v in reply.stdout.splitlines()]
-            if "uciok" not in lines or "readyok" not in lines:
-                raise ValueError(f"{tool.name} failed UCI handshake: {reply.stdout}")
-            row["handshake"] = [v for v in lines if v.startswith("id name") or v in {"uciok","readyok"}]
+            row["handshake"] = probe(tool)
         else:
             row["positions"] = sum(bool(line.strip()) for line in data.splitlines())
             if not row["positions"]:

@@ -36,6 +36,26 @@
     ]
   },
   {
+    "file": "minimal041.exe",
+    "sha256": "55147a2ae5c2e8d3dfe86e9d392740cc091c112b21f16b57329341a67e30bfc6",
+    "archive_sha256": "fd5a85751525a21cf4da927b2ce13594e26fd9babbbad9624c2883b60675d16a",
+    "handshake": [
+      "id name MinimalChess 0.4.1",
+      "uciok",
+      "readyok"
+    ]
+  },
+  {
+    "file": "blunder8.exe",
+    "sha256": "2bf26386d1200dff8fd5f5cf22bdc332f0d14175b6aa3a57dd5986f96375701b",
+    "archive_sha256": "138931552c49693b9460c6a9914c67aa980d72998e571ea26c4a3812b81a294d",
+    "handshake": [
+      "id name Blunder 8.5.5",
+      "uciok",
+      "readyok"
+    ]
+  },
+  {
     "file": "openings.epd",
     "sha256": "dc91f225bc93e7ec091095bf8264595da33d36b9d3ac97ddd2dd54bc3a094fa4",
     "archive_sha256": "d816b8b97f2050ca728502f1dd84f556ee09c2e5b36527783de5930eaff39dd6",

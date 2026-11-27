@@ -24,6 +24,18 @@
     "member": "weiss-nopopcnt.exe"
   },
   {
+    "file": "minimal041.exe",
+    "url": "https://github.com/lithander/MinimalChessEngine/releases/download/v0.4/MinimalChess.0.4.1.Windows.zip",
+    "sha256": "fd5a85751525a21cf4da927b2ce13594e26fd9babbbad9624c2883b60675d16a",
+    "member": "MinimalChess 0.4.1 Windows/MinimalChessEngine.exe"
+  },
+  {
+    "file": "blunder8.exe",
+    "url": "https://github.com/deanmchris/blunder/releases/download/v8.5.5/blunder-8.5.5.zip",
+    "sha256": "138931552c49693b9460c6a9914c67aa980d72998e571ea26c4a3812b81a294d",
+    "member": "blunder-8.5.5/windows/blunder-8.5.5-default.exe"
+  },
+  {
     "file": "openings.epd",
     "url": "https://raw.githubusercontent.com/official-stockfish/books/37751b08db745aa02babfa74056dd1168b9da803/2moves_v1.epd.zip",
     "sha256": "d816b8b97f2050ca728502f1dd84f556ee09c2e5b36527783de5930eaff39dd6",

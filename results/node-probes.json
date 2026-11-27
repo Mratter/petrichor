@@ -1,0 +1,66 @@
+{
+  "minimalchess.exe": [
+    {
+      "budget": 2048,
+      "reported_nodes": 17856,
+      "status": "over budget"
+    },
+    {
+      "budget": 16384,
+      "reported_nodes": 69927,
+      "status": "over budget"
+    }
+  ],
+  "blunder.exe": [
+    {
+      "budget": 2048,
+      "reported_nodes": 4592,
+      "status": "over budget"
+    },
+    {
+      "budget": 16384,
+      "reported_nodes": 23281,
+      "status": "over budget"
+    }
+  ],
+  "weiss.exe": [
+    {
+      "budget": 2048,
+      "reported_nodes": 4729,
+      "status": "over budget"
+    },
+    {
+      "budget": 16384,
+      "reported_nodes": 18168,
+      "status": "over budget"
+    }
+  ],
+  "minimal041.exe": [
+    {
+      "budget": 2048,
+      "reported_nodes": 674,
+      "bestmove": "d2d4",
+      "status": "stopped"
+    },
+    {
+      "budget": 16384,
+      "reported_nodes": 2891,
+      "bestmove": "d2d4",
+      "status": "stopped"
+    }
+  ],
+  "blunder8.exe": [
+    {
+      "budget": 2048,
+      "reported_nodes": 1012,
+      "bestmove": "d2d4",
+      "status": "stopped"
+    },
+    {
+      "budget": 16384,
+      "reported_nodes": 5489,
+      "bestmove": "b1c3",
+      "status": "stopped"
+    }
+  ]
+}

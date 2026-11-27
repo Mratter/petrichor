@@ -6,6 +6,7 @@ import subprocess
 import sys
 
 from assets import ROOT, restore
+from probe_nodes import probe
 
 ENGINE = ROOT / "target/release/chess-engine.exe"
 
@@ -19,6 +20,16 @@ def fixtures():
 def main(depth):
     from deep_perft import checked_rows, fingerprint
     assets = restore()
+    probes = {}
+    for asset in assets:
+        if "handshake" not in asset:
+            continue
+        name = asset["file"]
+        samples = [probe(ROOT / ".cache" / name, limit) for limit in (2048, 16384)]
+        if name in {"minimal041.exe", "blunder8.exe"}:
+            if not all(s["status"] == "stopped" for s in samples) or samples[0]["reported_nodes"] >= samples[1]["reported_nodes"]:
+                raise ValueError(f"{name} failed the fixed-node probes: {samples}")
+        probes[name] = samples
     # Exercise the restart protocol with one root move already checkpointed.
     fen = next(fixtures())[1]
     moves = [ENGINE, "divide", "2", fen]
@@ -37,6 +48,7 @@ def main(depth):
     results = ROOT / "results"
     results.mkdir(exist_ok=True)
     (results / "assets.json").write_text(json.dumps(assets, indent=2) + "\n")
+    (results / "node-probes.json").write_text(json.dumps(probes, indent=2) + "\n")
     with (results / "perft.csv").open("w", newline="") as stream:
         writer = csv.DictWriter(stream, rows[0].keys(), lineterminator="\n")
         writer.writeheader()
