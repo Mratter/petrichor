@@ -1,0 +1,27 @@
+{
+  "player": "g3-q",
+  "sha256": "7033300a67329ce11c52ee05e9863013f68185f74ff84f92b07dca5ecc8c2afa",
+  "quiescence": true,
+  "decisions": [
+    {
+      "gate": "gate1",
+      "decision": "accept",
+      "incumbent": "g1early"
+    },
+    {
+      "gate": "gateq1",
+      "decision": "accept",
+      "incumbent": "g1early-q"
+    },
+    {
+      "gate": "gate2",
+      "decision": "accept",
+      "incumbent": "g2-q"
+    },
+    {
+      "gate": "gate3",
+      "decision": "accept",
+      "incumbent": "g3-q"
+    }
+  ]
+}

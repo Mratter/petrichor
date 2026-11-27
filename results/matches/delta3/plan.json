@@ -1,0 +1,25 @@
+{
+  "candidate": "g3-q",
+  "opponent": "g2-q",
+  "pairs": 40,
+  "seed": 34003,
+  "nodes": 512,
+  "tc": null,
+  "opening_sha256": "dc91f225bc93e7ec091095bf8264595da33d36b9d3ac97ddd2dd54bc3a094fa4",
+  "runner_sha256": "a7aa6762058e1f699809e9f3d1a35b609e90dbb2c3dde32d99099d641780eb9b",
+  "sprt": null,
+  "cpu_max_mean": null,
+  "cpu_max_sample": null,
+  "engines": [
+    "-engine",
+    "cmd=E:\\Flagships\\chess\\.cache\\13cbfefaf045968da07cd3bbfbcf740f8e1b56aec03095f996d3162a4cc07573.exe",
+    "name=g3-q",
+    "option.Quiescence=true",
+    "option.EvalFile=E:\\Flagships\\chess\\.cache\\7033300a67329ce11c52ee05e9863013f68185f74ff84f92b07dca5ecc8c2afa.nn",
+    "-engine",
+    "cmd=E:\\Flagships\\chess\\.cache\\13cbfefaf045968da07cd3bbfbcf740f8e1b56aec03095f996d3162a4cc07573.exe",
+    "name=g2-q",
+    "option.Quiescence=true",
+    "option.EvalFile=E:\\Flagships\\chess\\.cache\\29fed1387590f4597e23f866ee7e2bb8cbe439b1c9e49294bf96b90dd1f73a55.nn"
+  ]
+}

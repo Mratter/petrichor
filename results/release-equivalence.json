@@ -1,0 +1,143 @@
+{
+  "player": "g3-q",
+  "nodes_per_search": 1536,
+  "positions": [
+    {
+      "fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+      "bestmove": "d2d3",
+      "nodes": "info nodes 1536",
+      "iterations": [
+        "info depth 1 score cp 17 nodes 21 pv g1f3",
+        "info depth 2 score cp 0 nodes 94 pv g1f3",
+        "info depth 3 score cp 20 nodes 1375 pv d2d3"
+      ]
+    },
+    {
+      "fen": "4k2r/6K1/8/8/8/8/8/8 w k - 0 1",
+      "bestmove": "g7h8",
+      "nodes": "info nodes 1536",
+      "iterations": [
+        "info depth 1 score cp 0 nodes 4 pv g7h8",
+        "info depth 2 score cp 0 nodes 10 pv g7h8",
+        "info depth 3 score cp 0 nodes 24 pv g7h8",
+        "info depth 4 score cp 0 nodes 46 pv g7h8",
+        "info depth 5 score cp 0 nodes 118 pv g7h8",
+        "info depth 6 score cp 0 nodes 240 pv g7h8",
+        "info depth 7 score cp 0 nodes 670 pv g7h8",
+        "info depth 8 score cp 0 nodes 1408 pv g7h8"
+      ]
+    },
+    {
+      "fen": "4k2r/8/8/8/8/8/8/4K3 b k - 0 1",
+      "bestmove": "e8e7",
+      "nodes": "info nodes 1536",
+      "iterations": [
+        "info depth 1 score cp 304 nodes 17 pv e8f7",
+        "info depth 2 score cp 228 nodes 68 pv e8f8",
+        "info depth 3 score cp 284 nodes 779 pv e8e7"
+      ]
+    },
+    {
+      "fen": "r3k2r/8/8/8/8/8/8/R3K1R1 b Qkq - 0 1",
+      "bestmove": "a8a1",
+      "nodes": "info nodes 1536",
+      "iterations": [
+        "info depth 1 score cp 403 nodes 33 pv a8a1",
+        "info depth 2 score cp 403 nodes 134 pv a8a1",
+        "info depth 3 score cp 449 nodes 566 pv a8a1"
+      ]
+    },
+    {
+      "fen": "8/8/3K4/3Nn3/3nN3/4k3/8/8 b - - 0 1",
+      "bestmove": "e3e4",
+      "nodes": "info nodes 1536",
+      "iterations": [
+        "info depth 1 score cp 0 nodes 7 pv e3d3",
+        "info depth 2 score cp -12 nodes 60 pv e3e4",
+        "info depth 3 score cp 41 nodes 202 pv e3e4",
+        "info depth 4 score cp 9 nodes 575 pv e3e4"
+      ]
+    },
+    {
+      "fen": "7k/RR6/8/8/8/8/rr6/7K w - - 0 1",
+      "bestmove": "a7a2",
+      "nodes": "info nodes 1536",
+      "iterations": [
+        "info depth 1 score cp 59 nodes 37 pv b7h7",
+        "info depth 2 score cp 59 nodes 121 pv b7h7",
+        "info depth 3 score cp 67 nodes 576 pv a7a2"
+      ]
+    },
+    {
+      "fen": "8/8/8/8/8/7K/7P/7k w - - 0 1",
+      "bestmove": "h3g3",
+      "nodes": "info nodes 1536",
+      "iterations": [
+        "info depth 1 score cp 191 nodes 6 pv h3g3",
+        "info depth 2 score cp 161 nodes 13 pv h3g3",
+        "info depth 3 score cp 251 nodes 27 pv h3g3",
+        "info depth 4 score cp 211 nodes 52 pv h3g3",
+        "info depth 5 score cp 152 nodes 109 pv h3g3",
+        "info depth 6 score cp 157 nodes 204 pv h3g3",
+        "info depth 7 score cp 157 nodes 678 pv h3g3"
+      ]
+    },
+    {
+      "fen": "8/8/7k/7p/7P/7K/8/8 w - - 0 1",
+      "bestmove": "h3g3",
+      "nodes": "info nodes 1536",
+      "iterations": [
+        "info depth 1 score cp -30 nodes 4 pv h3g3",
+        "info depth 2 score cp 0 nodes 13 pv h3g3",
+        "info depth 3 score cp 30 nodes 43 pv h3g3",
+        "info depth 4 score cp -4 nodes 255 pv h3g3",
+        "info depth 5 score cp 14 nodes 527 pv h3g3"
+      ]
+    },
+    {
+      "fen": "k7/8/3p4/8/3P4/8/8/7K b - - 0 1",
+      "bestmove": "d6d5",
+      "nodes": "info nodes 1536",
+      "iterations": [
+        "info depth 1 score cp 94 nodes 5 pv a8b8",
+        "info depth 2 score cp -27 nodes 18 pv a8b8",
+        "info depth 3 score cp 39 nodes 72 pv d6d5",
+        "info depth 4 score cp 10 nodes 213 pv d6d5",
+        "info depth 5 score cp 29 nodes 1214 pv d6d5"
+      ]
+    },
+    {
+      "fen": "k7/8/8/7p/6P1/8/8/K7 b - - 0 1",
+      "bestmove": "h5g4",
+      "nodes": "info nodes 1536",
+      "iterations": [
+        "info depth 1 score cp 151 nodes 6 pv h5g4",
+        "info depth 2 score cp 140 nodes 19 pv h5g4",
+        "info depth 3 score cp 232 nodes 63 pv h5g4",
+        "info depth 4 score cp 212 nodes 159 pv h5g4",
+        "info depth 5 score cp 276 nodes 418 pv h5g4",
+        "info depth 6 score cp 308 nodes 1164 pv h5g4"
+      ]
+    },
+    {
+      "fen": "7k/8/p7/8/8/1P6/8/7K b - - 0 1",
+      "bestmove": "a6a5",
+      "nodes": "info nodes 1536",
+      "iterations": [
+        "info depth 1 score cp 85 nodes 5 pv h8g7",
+        "info depth 2 score cp 49 nodes 21 pv a6a5",
+        "info depth 3 score cp 51 nodes 93 pv h8g7",
+        "info depth 4 score cp 35 nodes 392 pv a6a5"
+      ]
+    },
+    {
+      "fen": "8/PPPk4/8/8/8/8/4Kppp/8 w - - 0 1",
+      "bestmove": "c7c8q",
+      "nodes": "info nodes 1536",
+      "iterations": [
+        "info depth 1 score cp 355 nodes 320 pv c7c8q",
+        "info depth 2 score cp 355 nodes 515 pv c7c8q"
+      ]
+    }
+  ]
+}

@@ -122,7 +122,7 @@ pub fn run() -> Result<(), String> {
         match cmd {
             "uci" => println!(
                 "id name {}\nid author Local project\noption name EvalFile type string default builtin\noption name Quiescence type check default {}\noption name Ponder type check default false\nuciok",
-                env!("CARGO_PKG_NAME"),
+                include_str!("../engine-name.txt").trim(),
                 crate::champion::QUIESCENCE
             ),
             "debug" => debug = args == ["on"],

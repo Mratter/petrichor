@@ -1,3 +1,3 @@
-// The promotion receipts are results/matches/gate1 and results/matches/gateq1.
-pub const WEIGHTS: &[u8] = include_bytes!("../results/models/g1early.nn");
+// Selected by scripts/promote.py from the recorded SPRT decisions.
+pub const WEIGHTS: &[u8] = include_bytes!("../results/models/g3.nn");
 pub const QUIESCENCE: bool = true;

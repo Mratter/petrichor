@@ -53,3 +53,24 @@ pub fn drawn(board: &Board, history: &[Board]) -> bool {
                 .count()
                 == 2
 }
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+    #[test]
+    fn repetition_keeps_only_a_legal_en_passant_right() {
+        let pinned = Board::from_fen("7k/8/8/r4pPK/8/8/8/8 w - f6 0 1").unwrap();
+        let no_right = Board::from_fen("7k/8/8/r4pPK/8/8/8/8 w - - 6 1").unwrap();
+        assert!(pinned.same_position(&no_right));
+        let capture = Board::from_fen("7k/8/8/5pPK/8/8/8/8 w - f6 0 1").unwrap();
+        let no_capture = Board::from_fen("7k/8/8/5pPK/8/8/8/8 w - - 0 1").unwrap();
+        assert!(!capture.same_position(&no_capture));
+    }
+    #[test]
+    fn possible_mate_matters_even_when_it_cannot_be_forced() {
+        let knights = Board::from_fen("7k/8/8/8/8/8/NN6/K7 w - - 0 1").unwrap();
+        assert!(!knights.dead_material());
+        let bishops = Board::from_fen("7k/8/8/8/4b3/8/2B5/K7 w - - 0 1").unwrap();
+        assert!(bishops.dead_material());
+    }
+}

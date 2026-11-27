@@ -1,0 +1,533 @@
+Started game 1 of 2048 (g3-q vs g2-q)
+Finished game 1 (g3-q vs g2-q): 1-0 {White mates}
+Started game 2 of 2048 (g2-q vs g3-q)
+Finished game 2 (g2-q vs g3-q): 1-0 {White mates}
+Started game 3 of 2048 (g3-q vs g2-q)
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Finished game 3 (g3-q vs g2-q): 1-0 {White mates}
+Started game 4 of 2048 (g2-q vs g3-q)
+Finished game 4 (g2-q vs g3-q): 0-1 {Black mates}
+Started game 5 of 2048 (g3-q vs g2-q)
+Finished game 5 (g3-q vs g2-q): 1-0 {White mates}
+Started game 6 of 2048 (g2-q vs g3-q)
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g3-q
+Finished game 6 (g2-q vs g3-q): 1/2-1/2 {Draw by fifty moves rule}
+Started game 7 of 2048 (g3-q vs g2-q)
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Finished game 7 (g3-q vs g2-q): 1-0 {White mates}
+Started game 8 of 2048 (g2-q vs g3-q)
+Warning; No info line available to extract score from engine g3-q
+Finished game 8 (g2-q vs g3-q): 1/2-1/2 {Draw by insufficient mating material}
+Started game 9 of 2048 (g3-q vs g2-q)
+Finished game 9 (g3-q vs g2-q): 1-0 {White mates}
+Started game 10 of 2048 (g2-q vs g3-q)
+Finished game 10 (g2-q vs g3-q): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 11 of 2048 (g3-q vs g2-q)
+Warning; No info line available to extract score from engine g3-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g3-q
+Finished game 11 (g3-q vs g2-q): 0-1 {Black mates}
+Started game 12 of 2048 (g2-q vs g3-q)
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g3-q
+Finished game 12 (g2-q vs g3-q): 0-1 {Black mates}
+Started game 13 of 2048 (g3-q vs g2-q)
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g3-q
+Warning; No info line available to extract score from engine g3-q
+Warning; No info line available to extract score from engine g3-q
+Warning; No info line available to extract score from engine g3-q
+Warning; No info line available to extract score from engine g3-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g3-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Finished game 13 (g3-q vs g2-q): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 14 of 2048 (g2-q vs g3-q)
+Finished game 14 (g2-q vs g3-q): 0-1 {Black mates}
+Started game 15 of 2048 (g3-q vs g2-q)
+Finished game 15 (g3-q vs g2-q): 1-0 {White mates}
+Started game 16 of 2048 (g2-q vs g3-q)
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g3-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g3-q
+Finished game 16 (g2-q vs g3-q): 0-1 {Black mates}
+Started game 17 of 2048 (g3-q vs g2-q)
+Finished game 17 (g3-q vs g2-q): 1-0 {White mates}
+Started game 18 of 2048 (g2-q vs g3-q)
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Finished game 18 (g2-q vs g3-q): 0-1 {Black mates}
+Started game 19 of 2048 (g3-q vs g2-q)
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g3-q
+Finished game 19 (g3-q vs g2-q): 0-1 {Black mates}
+Started game 20 of 2048 (g2-q vs g3-q)
+Warning; No info line available to extract score from engine g3-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g3-q
+Warning; No info line available to extract score from engine g3-q
+Warning; No info line available to extract score from engine g3-q
+Warning; No info line available to extract score from engine g2-q
+Finished game 20 (g2-q vs g3-q): 1/2-1/2 {Draw by 3-fold repetition}
+--------------------------------------------------
+Results of g3-q vs g2-q (512 nodes, NULL, NULL, selected.epd):
+Elo: 168.40 +/- 138.41, nElo: 234.37 +/- 152.27
+LOS: 99.87 %, DrawRatio: 20.00 %, PairsRatio: 7.00
+Games: 20, Wins: 12, Losses: 3, Draws: 5, Points: 14.5 (72.50 %)
+Ptnml(0-2): [0, 1, 2, 4, 3], WL/DD Ratio: inf
+LLR: 0.96 (32.5%) (-2.94, 2.94) [0.00, 35.00]
+--------------------------------------------------
+Started game 21 of 2048 (g3-q vs g2-q)
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g3-q
+Warning; No info line available to extract score from engine g3-q
+Warning; No info line available to extract score from engine g3-q
+Finished game 21 (g3-q vs g2-q): 0-1 {Black mates}
+Started game 22 of 2048 (g2-q vs g3-q)
+Finished game 22 (g2-q vs g3-q): 1/2-1/2 {Draw by fifty moves rule}
+Started game 23 of 2048 (g3-q vs g2-q)
+Warning; No info line available to extract score from engine g3-q
+Warning; No info line available to extract score from engine g3-q
+Warning; No info line available to extract score from engine g3-q
+Warning; No info line available to extract score from engine g3-q
+Finished game 23 (g3-q vs g2-q): 1-0 {White mates}
+Started game 24 of 2048 (g2-q vs g3-q)
+Finished game 24 (g2-q vs g3-q): 0-1 {Black mates}
+Started game 25 of 2048 (g3-q vs g2-q)
+Warning; No info line available to extract score from engine g3-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Finished game 25 (g3-q vs g2-q): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 26 of 2048 (g2-q vs g3-q)
+Warning; No info line available to extract score from engine g3-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g3-q
+Finished game 26 (g2-q vs g3-q): 0-1 {Black mates}
+Started game 27 of 2048 (g3-q vs g2-q)
+Finished game 27 (g3-q vs g2-q): 1-0 {White mates}
+Started game 28 of 2048 (g2-q vs g3-q)
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g3-q
+Finished game 28 (g2-q vs g3-q): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 29 of 2048 (g3-q vs g2-q)
+Warning; No info line available to extract score from engine g3-q
+Warning; No info line available to extract score from engine g3-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Finished game 29 (g3-q vs g2-q): 1-0 {White mates}
+Started game 30 of 2048 (g2-q vs g3-q)
+Warning; No info line available to extract score from engine g3-q
+Warning; No info line available to extract score from engine g3-q
+Warning; No info line available to extract score from engine g3-q
+Warning; No info line available to extract score from engine g2-q
+Finished game 30 (g2-q vs g3-q): 1-0 {White mates}
+Started game 31 of 2048 (g3-q vs g2-q)
+Warning; No info line available to extract score from engine g3-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Finished game 31 (g3-q vs g2-q): 1-0 {White mates}
+Started game 32 of 2048 (g2-q vs g3-q)
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g3-q
+Finished game 32 (g2-q vs g3-q): 0-1 {Black mates}
+Started game 33 of 2048 (g3-q vs g2-q)
+Warning; No info line available to extract score from engine g3-q
+Finished game 33 (g3-q vs g2-q): 0-1 {Black mates}
+Started game 34 of 2048 (g2-q vs g3-q)
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g3-q
+Warning; No info line available to extract score from engine g3-q
+Finished game 34 (g2-q vs g3-q): 1-0 {White mates}
+Started game 35 of 2048 (g3-q vs g2-q)
+Warning; No info line available to extract score from engine g3-q
+Warning; No info line available to extract score from engine g3-q
+Warning; No info line available to extract score from engine g3-q
+Finished game 35 (g3-q vs g2-q): 0-1 {Black mates}
+Started game 36 of 2048 (g2-q vs g3-q)
+Warning; No info line available to extract score from engine g3-q
+Warning; No info line available to extract score from engine g3-q
+Warning; No info line available to extract score from engine g3-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g3-q
+Warning; No info line available to extract score from engine g3-q
+Warning; No info line available to extract score from engine g3-q
+Warning; No info line available to extract score from engine g3-q
+Warning; No info line available to extract score from engine g3-q
+Warning; No info line available to extract score from engine g2-q
+Finished game 36 (g2-q vs g3-q): 1-0 {White mates}
+Started game 37 of 2048 (g3-q vs g2-q)
+Warning; No info line available to extract score from engine g3-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g3-q
+Finished game 37 (g3-q vs g2-q): 1-0 {White mates}
+Started game 38 of 2048 (g2-q vs g3-q)
+Finished game 38 (g2-q vs g3-q): 0-1 {Black mates}
+Started game 39 of 2048 (g3-q vs g2-q)
+Finished game 39 (g3-q vs g2-q): 1-0 {White mates}
+Started game 40 of 2048 (g2-q vs g3-q)
+Finished game 40 (g2-q vs g3-q): 1-0 {White mates}
+--------------------------------------------------
+Results of g3-q vs g2-q (512 nodes, NULL, NULL, selected.epd):
+Elo: 107.54 +/- 111.88, nElo: 115.10 +/- 107.67
+LOS: 98.19 %, DrawRatio: 20.00 %, PairsRatio: 3.00
+Games: 40, Wins: 22, Losses: 10, Draws: 8, Points: 26.0 (65.00 %)
+Ptnml(0-2): [2, 2, 4, 6, 6], WL/DD Ratio: inf
+LLR: 0.99 (33.7%) (-2.94, 2.94) [0.00, 35.00]
+--------------------------------------------------
+Started game 41 of 2048 (g3-q vs g2-q)
+Finished game 41 (g3-q vs g2-q): 1-0 {White mates}
+Started game 42 of 2048 (g2-q vs g3-q)
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Finished game 42 (g2-q vs g3-q): 0-1 {Black mates}
+Started game 43 of 2048 (g3-q vs g2-q)
+Finished game 43 (g3-q vs g2-q): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 44 of 2048 (g2-q vs g3-q)
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Finished game 44 (g2-q vs g3-q): 1-0 {White mates}
+Started game 45 of 2048 (g3-q vs g2-q)
+Finished game 45 (g3-q vs g2-q): 1-0 {White mates}
+Started game 46 of 2048 (g2-q vs g3-q)
+Finished game 46 (g2-q vs g3-q): 1/2-1/2 {Draw by fifty moves rule}
+Started game 47 of 2048 (g3-q vs g2-q)
+Finished game 47 (g3-q vs g2-q): 1-0 {White mates}
+Started game 48 of 2048 (g2-q vs g3-q)
+Finished game 48 (g2-q vs g3-q): 0-1 {Black mates}
+Started game 49 of 2048 (g3-q vs g2-q)
+Finished game 49 (g3-q vs g2-q): 0-1 {Black mates}
+Started game 50 of 2048 (g2-q vs g3-q)
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g3-q
+Warning; No info line available to extract score from engine g3-q
+Finished game 50 (g2-q vs g3-q): 1-0 {White mates}
+Started game 51 of 2048 (g3-q vs g2-q)
+Finished game 51 (g3-q vs g2-q): 1-0 {White mates}
+Started game 52 of 2048 (g2-q vs g3-q)
+Warning; No info line available to extract score from engine g3-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Finished game 52 (g2-q vs g3-q): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 53 of 2048 (g3-q vs g2-q)
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Finished game 53 (g3-q vs g2-q): 1-0 {White mates}
+Started game 54 of 2048 (g2-q vs g3-q)
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g3-q
+Warning; No info line available to extract score from engine g3-q
+Finished game 54 (g2-q vs g3-q): 1-0 {White mates}
+Started game 55 of 2048 (g3-q vs g2-q)
+Warning; No info line available to extract score from engine g2-q
+Finished game 55 (g3-q vs g2-q): 1-0 {White mates}
+Started game 56 of 2048 (g2-q vs g3-q)
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Finished game 56 (g2-q vs g3-q): 0-1 {Black mates}
+Started game 57 of 2048 (g3-q vs g2-q)
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g3-q
+Warning; No info line available to extract score from engine g3-q
+Warning; No info line available to extract score from engine g3-q
+Finished game 57 (g3-q vs g2-q): 1-0 {White mates}
+Started game 58 of 2048 (g2-q vs g3-q)
+Finished game 58 (g2-q vs g3-q): 0-1 {Black mates}
+Started game 59 of 2048 (g3-q vs g2-q)
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Finished game 59 (g3-q vs g2-q): 1-0 {White mates}
+Started game 60 of 2048 (g2-q vs g3-q)
+Finished game 60 (g2-q vs g3-q): 0-1 {Black mates}
+--------------------------------------------------
+Results of g3-q vs g2-q (512 nodes, NULL, NULL, selected.epd):
+Elo: 126.97 +/- 96.87, nElo: 130.25 +/- 87.91
+LOS: 99.82 %, DrawRatio: 16.67 %, PairsRatio: 3.17
+Games: 60, Wins: 35, Losses: 14, Draws: 11, Points: 40.5 (67.50 %)
+Ptnml(0-2): [3, 3, 5, 8, 11], WL/DD Ratio: inf
+LLR: 1.62 (54.9%) (-2.94, 2.94) [0.00, 35.00]
+--------------------------------------------------
+Started game 61 of 2048 (g3-q vs g2-q)
+Warning; No info line available to extract score from engine g3-q
+Warning; No info line available to extract score from engine g3-q
+Warning; No info line available to extract score from engine g2-q
+Finished game 61 (g3-q vs g2-q): 1-0 {White mates}
+Started game 62 of 2048 (g2-q vs g3-q)
+Warning; No info line available to extract score from engine g3-q
+Warning; No info line available to extract score from engine g3-q
+Warning; No info line available to extract score from engine g3-q
+Finished game 62 (g2-q vs g3-q): 1-0 {White mates}
+Started game 63 of 2048 (g3-q vs g2-q)
+Finished game 63 (g3-q vs g2-q): 1-0 {White mates}
+Started game 64 of 2048 (g2-q vs g3-q)
+Warning; No info line available to extract score from engine g3-q
+Finished game 64 (g2-q vs g3-q): 1-0 {White mates}
+Started game 65 of 2048 (g3-q vs g2-q)
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Finished game 65 (g3-q vs g2-q): 1-0 {White mates}
+Started game 66 of 2048 (g2-q vs g3-q)
+Finished game 66 (g2-q vs g3-q): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 67 of 2048 (g3-q vs g2-q)
+Finished game 67 (g3-q vs g2-q): 1/2-1/2 {Draw by fifty moves rule}
+Started game 68 of 2048 (g2-q vs g3-q)
+Warning; No info line available to extract score from engine g3-q
+Warning; No info line available to extract score from engine g3-q
+Finished game 68 (g2-q vs g3-q): 0-1 {Black mates}
+Started game 69 of 2048 (g3-q vs g2-q)
+Warning; No info line available to extract score from engine g3-q
+Warning; No info line available to extract score from engine g3-q
+Warning; No info line available to extract score from engine g3-q
+Warning; No info line available to extract score from engine g3-q
+Warning; No info line available to extract score from engine g3-q
+Warning; No info line available to extract score from engine g3-q
+Warning; No info line available to extract score from engine g3-q
+Warning; No info line available to extract score from engine g3-q
+Warning; No info line available to extract score from engine g3-q
+Finished game 69 (g3-q vs g2-q): 0-1 {Black mates}
+Started game 70 of 2048 (g2-q vs g3-q)
+Finished game 70 (g2-q vs g3-q): 0-1 {Black mates}
+Started game 71 of 2048 (g3-q vs g2-q)
+Finished game 71 (g3-q vs g2-q): 1-0 {White mates}
+Started game 72 of 2048 (g2-q vs g3-q)
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Finished game 72 (g2-q vs g3-q): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 73 of 2048 (g3-q vs g2-q)
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g3-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g3-q
+Finished game 73 (g3-q vs g2-q): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 74 of 2048 (g2-q vs g3-q)
+Finished game 74 (g2-q vs g3-q): 0-1 {Black mates}
+Started game 75 of 2048 (g3-q vs g2-q)
+Warning; No info line available to extract score from engine g3-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g3-q
+Finished game 75 (g3-q vs g2-q): 1/2-1/2 {Draw by fifty moves rule}
+Started game 76 of 2048 (g2-q vs g3-q)
+Warning; No info line available to extract score from engine g3-q
+Finished game 76 (g2-q vs g3-q): 1-0 {White mates}
+Started game 77 of 2048 (g3-q vs g2-q)
+Warning; No info line available to extract score from engine g3-q
+Finished game 77 (g3-q vs g2-q): 1/2-1/2 {Draw by fifty moves rule}
+Started game 78 of 2048 (g2-q vs g3-q)
+Finished game 78 (g2-q vs g3-q): 0-1 {Black mates}
+Started game 79 of 2048 (g3-q vs g2-q)
+Warning; No info line available to extract score from engine g3-q
+Warning; No info line available to extract score from engine g3-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g3-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Finished game 79 (g3-q vs g2-q): 1-0 {White mates}
+Started game 80 of 2048 (g2-q vs g3-q)
+Warning; No info line available to extract score from engine g3-q
+Warning; No info line available to extract score from engine g2-q
+Finished game 80 (g2-q vs g3-q): 1-0 {White mates}
+--------------------------------------------------
+Results of g3-q vs g2-q (512 nodes, NULL, NULL, selected.epd):
+Elo: 112.33 +/- 72.81, nElo: 128.21 +/- 76.13
+LOS: 99.95 %, DrawRatio: 22.50 %, PairsRatio: 3.43
+Games: 80, Wins: 44, Losses: 19, Draws: 17, Points: 52.5 (65.62 %)
+Ptnml(0-2): [3, 4, 9, 13, 11], WL/DD Ratio: inf
+LLR: 2.27 (77.2%) (-2.94, 2.94) [0.00, 35.00]
+--------------------------------------------------
+Started game 81 of 2048 (g3-q vs g2-q)
+Warning; No info line available to extract score from engine g3-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g3-q
+Warning; No info line available to extract score from engine g3-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g3-q
+Warning; No info line available to extract score from engine g3-q
+Warning; No info line available to extract score from engine g2-q
+Finished game 81 (g3-q vs g2-q): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 82 of 2048 (g2-q vs g3-q)
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g3-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g3-q
+Warning; No info line available to extract score from engine g2-q
+Finished game 82 (g2-q vs g3-q): 0-1 {Black mates}
+Started game 83 of 2048 (g3-q vs g2-q)
+Warning; No info line available to extract score from engine g3-q
+Finished game 83 (g3-q vs g2-q): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 84 of 2048 (g2-q vs g3-q)
+Finished game 84 (g2-q vs g3-q): 0-1 {Black mates}
+Started game 85 of 2048 (g3-q vs g2-q)
+Finished game 85 (g3-q vs g2-q): 0-1 {Black mates}
+Started game 86 of 2048 (g2-q vs g3-q)
+Finished game 86 (g2-q vs g3-q): 0-1 {Black mates}
+Started game 87 of 2048 (g3-q vs g2-q)
+Finished game 87 (g3-q vs g2-q): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 88 of 2048 (g2-q vs g3-q)
+Finished game 88 (g2-q vs g3-q): 0-1 {Black mates}
+Started game 89 of 2048 (g3-q vs g2-q)
+Finished game 89 (g3-q vs g2-q): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 90 of 2048 (g2-q vs g3-q)
+Finished game 90 (g2-q vs g3-q): 0-1 {Black mates}
+Started game 91 of 2048 (g3-q vs g2-q)
+Finished game 91 (g3-q vs g2-q): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 92 of 2048 (g2-q vs g3-q)
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g3-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g3-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g3-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g3-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Finished game 92 (g2-q vs g3-q): 0-1 {Black mates}
+Started game 93 of 2048 (g3-q vs g2-q)
+Finished game 93 (g3-q vs g2-q): 0-1 {Black mates}
+Started game 94 of 2048 (g2-q vs g3-q)
+Finished game 94 (g2-q vs g3-q): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 95 of 2048 (g3-q vs g2-q)
+Warning; No info line available to extract score from engine g3-q
+Finished game 95 (g3-q vs g2-q): 0-1 {Black mates}
+Started game 96 of 2048 (g2-q vs g3-q)
+Finished game 96 (g2-q vs g3-q): 1-0 {White mates}
+Started game 97 of 2048 (g3-q vs g2-q)
+Finished game 97 (g3-q vs g2-q): 1-0 {White mates}
+Started game 98 of 2048 (g2-q vs g3-q)
+Finished game 98 (g2-q vs g3-q): 0-1 {Black mates}
+Started game 99 of 2048 (g3-q vs g2-q)
+Warning; No info line available to extract score from engine g2-q
+Finished game 99 (g3-q vs g2-q): 1-0 {White mates}
+Started game 100 of 2048 (g2-q vs g3-q)
+Warning; No info line available to extract score from engine g3-q
+Warning; No info line available to extract score from engine g3-q
+Finished game 100 (g2-q vs g3-q): 1-0 {White mates}
+--------------------------------------------------
+Results of g3-q vs g2-q (512 nodes, NULL, NULL, selected.epd):
+Elo: 103.73 +/- 63.15, nElo: 120.27 +/- 68.10
+LOS: 99.97 %, DrawRatio: 22.00 %, PairsRatio: 3.33
+Games: 100, Wins: 53, Losses: 24, Draws: 23, Points: 64.5 (64.50 %)
+Ptnml(0-2): [4, 5, 11, 18, 12], WL/DD Ratio: inf
+LLR: 2.69 (91.2%) (-2.94, 2.94) [0.00, 35.00]
+--------------------------------------------------
+Started game 101 of 2048 (g3-q vs g2-q)
+Warning; No info line available to extract score from engine g2-q
+Finished game 101 (g3-q vs g2-q): 1/2-1/2 {Draw by insufficient mating material}
+Started game 102 of 2048 (g2-q vs g3-q)
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g3-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g3-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g3-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g3-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g3-q
+Warning; No info line available to extract score from engine g3-q
+Warning; No info line available to extract score from engine g2-q
+Finished game 102 (g2-q vs g3-q): 0-1 {Black mates}
+Started game 103 of 2048 (g3-q vs g2-q)
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g3-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Finished game 103 (g3-q vs g2-q): 1-0 {White mates}
+Started game 104 of 2048 (g2-q vs g3-q)
+Finished game 104 (g2-q vs g3-q): 1-0 {White mates}
+Started game 105 of 2048 (g3-q vs g2-q)
+Warning; No info line available to extract score from engine g3-q
+Warning; No info line available to extract score from engine g3-q
+Warning; No info line available to extract score from engine g3-q
+Warning; No info line available to extract score from engine g3-q
+Finished game 105 (g3-q vs g2-q): 1/2-1/2 {Draw by fifty moves rule}
+Started game 106 of 2048 (g2-q vs g3-q)
+Warning; No info line available to extract score from engine g2-q
+Finished game 106 (g2-q vs g3-q): 0-1 {Black mates}
+--------------------------------------------------
+Results of g3-q vs g2-q (512 nodes, NULL, NULL, selected.epd):
+Elo: 104.66 +/- 59.88, nElo: 124.27 +/- 66.14
+LOS: 99.99 %, DrawRatio: 22.64 %, PairsRatio: 3.56
+Games: 106, Wins: 56, Losses: 25, Draws: 25, Points: 68.5 (64.62 %)
+Ptnml(0-2): [4, 5, 12, 20, 12], WL/DD Ratio: inf
+LLR: 2.95 (100.2%) (-2.94, 2.94) [0.00, 35.00]
+--------------------------------------------------
+SPRT ([0.00, 35.00]) completed - H1 was accepted
+Finished match
+Total Time: 00:00:12 (hours:minutes:seconds)
+
