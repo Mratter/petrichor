@@ -100,18 +100,18 @@
     "clock_endings": 0
   },
   "headline-blunder": {
-    "games_replayed": 20,
-    "rules_terminal": 20,
+    "games_replayed": 48,
+    "rules_terminal": 48,
     "clock_endings": 0
   },
   "headline-minimal": {
-    "games_replayed": 18,
-    "rules_terminal": 18,
+    "games_replayed": 48,
+    "rules_terminal": 48,
     "clock_endings": 0
   },
   "headline-weiss": {
-    "games_replayed": 18,
-    "rules_terminal": 18,
+    "games_replayed": 48,
+    "rules_terminal": 48,
     "clock_endings": 0
   },
   "matched0": {

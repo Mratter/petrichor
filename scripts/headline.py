@@ -95,6 +95,11 @@ def build(manifests):
             interval = [fit(lo, ratings), fit(hi, ratings)]
             for opp, record in records.items():
                 record["observed_score"] = per_opp[opp]
+                reference = [rows[opp]["elo"]]
+                record["single_anchor_elo"] = fit(per_opp[opp], reference)
+                record["single_anchor_interval"] = [
+                    fit(p, reference) for p in score_interval(per_opp[opp], n)
+                ]
                 record["fitted_score"] = (
                     1 / (1 + 10 ** ((rows[opp]["elo"] - estimate) / 400))
                     if estimate is not None
@@ -151,6 +156,18 @@ def build(manifests):
                     f"{sum(stats['wdl'])} | {wdl} | {stats['observed_score']:.1%} | {stats['fitted_score']:.1%} | "
                     f"{stats['mean_cpu']:.1f}% | {stats['peak_cpu']:.1f}% |"
                 )
+            scoring = [opp for opp in records if per_opp[opp] > 0]
+            if len(scoring) == 1:
+                opp = scoring[0]
+                stats = records[opp]
+                lo, hi = stats["single_anchor_interval"]
+                lines += [
+                    "",
+                    f"All the engine's points came against {rows[opp]['name']}. Its "
+                    f"{sum(stats['wdl'])} games at {tc} seconds against that opponent alone "
+                    f"give {fmt(stats['single_anchor_elo'], 'unbounded')} Elo "
+                    f"[95% interval {fmt(lo, '−∞')}, {fmt(hi, '+∞')}].",
+                ]
     if not reports:
         lines += [
             "",

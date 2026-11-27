@@ -2,12 +2,12 @@
   "minimalchess.exe": [
     {
       "budget": 2048,
-      "reported_nodes": 16679,
+      "reported_nodes": 17283,
       "status": "over budget"
     },
     {
       "budget": 16384,
-      "reported_nodes": 16985,
+      "reported_nodes": 60122,
       "status": "over budget"
     }
   ],

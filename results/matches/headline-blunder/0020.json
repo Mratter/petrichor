@@ -1,0 +1,33 @@
+{
+  "opening_index": 21450,
+  "load": [
+    15.44,
+    14.19,
+    18.29,
+    14.39,
+    12.89,
+    10.94,
+    10.74,
+    10.67,
+    7.42,
+    7.3,
+    15.01,
+    13.35,
+    11.57,
+    10.55,
+    11.0,
+    11.75,
+    12.48,
+    14.06,
+    19.15,
+    12.03,
+    17.02,
+    11.62,
+    7.77,
+    10.74,
+    12.31,
+    10.64
+  ],
+  "pgn": "[Event \"Fastchess Tournament\"]\n[Site \"?\"]\n[Date \"2026.11.27\"]\n[Round \"1\"]\n[White \"g3-q\"]\n[Black \"blunder5\"]\n[Result \"0-1\"]\n[SetUp \"1\"]\n[FEN \"rnbqkbnr/ppp1ppp1/7p/3p4/8/2PP4/PP2PPPP/RNBQKBNR w KQkq - 0 3\"]\n\n3. h2h3 b8c6 4. g1f3 g8f6 5. d1c2 e7e5 6. d3d4 f8d6 7. d4e5 c6e5 8. f3h2 e8g8\n9. c1f4 e5d3 10. c2d3 d6f4 11. g2g3 f4d6 12. b1d2 c8e6 13. e2e4 d5e4 14. d2e4\ne6f5 15. e4f6 d8f6 16. d3d5 f6e7 17. f1e2 f5e4 18. d5a5 e4h1 19. a1d1 c7c5\n20. d1d6 e7d6 21. h2f1 d6e6 22. g3g4 e6e4 23. f1d2 e4c2 24. f2f3 c2c1 25. e1f2\nc1d2 26. a5c5 f8e8 27. c5b5 d2e3 28. f2f1 h1f3 29. e2f3 e3f3 30. f1g1 e8e1\n31. b5f1 e1f1 32. g1h2 f1h1 0-1\n\n[Event \"Fastchess Tournament\"]\n[Site \"?\"]\n[Date \"2026.11.27\"]\n[Round \"1\"]\n[White \"blunder5\"]\n[Black \"g3-q\"]\n[Result \"1-0\"]\n[SetUp \"1\"]\n[FEN \"rnbqkbnr/ppp1ppp1/7p/3p4/8/2PP4/PP2PPPP/RNBQKBNR w KQkq - 0 3\"]\n\n3. b1d2 c7c6 4. g1f3 d8c7 5. e2e4 d5e4 6. d3e4 g8f6 7. f1d3 f6h7 8. d2c4 b7b5\n9. c4e5 b5b4 10. c3b4 c8e6 11. e1g1 b8d7 12. c1f4 c7c8 13. a1c1 d7f6 14. c1c6\nc8b7 15. d1a4 e6d7 16. e5d7 f6e4 17. d7f6 e8d8 18. c6c8 d8c8 19. a4e8 1-0\n\n",
+  "runner": "Started game 1 of 2 (g3-q vs blunder5)\nFinished game 1 (g3-q vs blunder5): 0-1 {Black mates}\nStarted game 2 of 2 (blunder5 vs g3-q)\nFinished game 2 (blunder5 vs g3-q): 1-0 {White mates}\n--------------------------------------------------\nResults of g3-q vs blunder5 (10+0.1, NULL, NULL - 32MB, selected.epd):\nElo: -inf +/- -nan, nElo: -inf +/- -nan\nLOS: 0.00 %, DrawRatio: 0.00 %, PairsRatio: 0.00\nGames: 2, Wins: 0, Losses: 2, Draws: 0, Points: 0.0 (0.00 %)\nPtnml(0-2): [1, 0, 0, 0, 0], WL/DD Ratio: -nan\n--------------------------------------------------\nFinished match\nTotal Time: 00:00:25 (hours:minutes:seconds)\n\n"
+}

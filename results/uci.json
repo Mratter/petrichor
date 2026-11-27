@@ -13,14 +13,14 @@
   ],
   "nodes-128": [
     "info depth 1 score cp 0 nodes 3 time 0 pv e7e5",
-    "info depth 2 score cp -37 nodes 38 time 0 pv e7e5",
+    "info depth 2 score cp -26 nodes 38 time 0 pv e7e5",
     "info nodes 128",
     "bestmove e7e5"
   ],
   "nodes-1024": [
     "info depth 1 score cp 0 nodes 3 time 0 pv e7e5",
-    "info depth 2 score cp -37 nodes 38 time 0 pv e7e5",
-    "info depth 3 score cp -9 nodes 629 time 0 pv e7e5",
+    "info depth 2 score cp -26 nodes 38 time 0 pv e7e5",
+    "info depth 3 score cp 0 nodes 488 time 0 pv e7e5",
     "info nodes 1024",
     "bestmove e7e5"
   ],
@@ -42,15 +42,15 @@
     "bestmove b1a3"
   ],
   "stop": [
-    "info nodes 53956",
+    "info nodes 58013",
     "bestmove d2d3"
   ],
   "ponder": [
     "info nodes 128",
-    "bestmove d2d3"
+    "bestmove g1f3"
   ],
   "clock": [
-    "info nodes 52730",
+    "info nodes 56546",
     "bestmove d2d3"
   ],
   "illegal": [

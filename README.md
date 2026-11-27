@@ -8,7 +8,19 @@ The [learning curve and game viewer](web/index.html) show what changed after tra
 
 ## Measured strength
 
-The load-qualified timed gauntlet has not yet produced a complete estimate.
+**Generation three + quiescence scored an estimated 863 Elo [95% interval 457, 1771]** at 10+0.1 seconds, across 144 games against Blunder 5.0.0 64-bit, MinimalChess 0.2 64-bit, Weiss 0.8 64-bit.
+
+Mean sampled CPU load was 18.7%, with a peak of 54.1%. The load rule excluded 22 additional pairs. Moving every anchor to its published lower or upper rating gives point estimates of 841 and 885.
+
+| Official release | CCRL Blitz anchor | Games | W / D / L | Score | Fitted score | Mean CPU | Peak CPU |
+|---|---:|---:|---|---:|---:|---:|---:|
+| Blunder 5.0.0 64-bit | 2016 (+20/−20) | 48 | 0 / 0 / 48 | 0.0% | 0.1% | 18.9% | 49.5% |
+| MinimalChess 0.2 64-bit | 908 (+22/−22) | 48 | 16 / 10 / 22 | 43.8% | 43.6% | 18.7% | 54.1% |
+| Weiss 0.8 64-bit | 2608 (+17/−17) | 48 | 0 / 0 / 48 | 0.0% | 0.0% | 18.5% | 45.1% |
+
+All the engine's points came against MinimalChess 0.2 64-bit. Its 48 games at 10+0.1 seconds against that opponent alone give 864 Elo [95% interval 660, 1059].
+
+The fit makes the mean logistic score against the three listed ratings equal the observed mean. The confidence interval treats each shared opening across all opponents and both colors as one sample. It conditions on the published ratings. Engine speed, hardware and the shorter local clock add systematic uncertainty. [CCRL Blitz](https://computerchess.org.uk/404/rating_list_all.html)
 
 Both players use the same search within each row. Each generation faces a material counter with quiescence switched on or off for both sides.
 

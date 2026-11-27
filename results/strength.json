@@ -345,6 +345,75 @@
       ],
       "pairs": 16
     },
+    "headline-blunder": {
+      "candidate": "g3-q",
+      "opponent": "blunder5",
+      "games": 48,
+      "wdl": [
+        0,
+        0,
+        48
+      ],
+      "nodes": null,
+      "tc": "10+0.1",
+      "mean": 0,
+      "score_interval": [
+        0,
+        0.14247359772252566
+      ],
+      "elo": null,
+      "interval": [
+        null,
+        -311.8052436720893
+      ],
+      "pairs": 24
+    },
+    "headline-minimal": {
+      "candidate": "g3-q",
+      "opponent": "minimal02",
+      "games": 48,
+      "wdl": [
+        16,
+        10,
+        22
+      ],
+      "nodes": null,
+      "tc": "10+0.1",
+      "mean": 0.4375,
+      "score_interval": [
+        0.19384130417094936,
+        0.7045308769381895
+      ],
+      "elo": -43.65778777002721,
+      "interval": [
+        -247.58968795292736,
+        150.95517126024026
+      ],
+      "pairs": 24
+    },
+    "headline-weiss": {
+      "candidate": "g3-q",
+      "opponent": "weiss08",
+      "games": 48,
+      "wdl": [
+        0,
+        0,
+        48
+      ],
+      "nodes": null,
+      "tc": "10+0.1",
+      "mean": 0,
+      "score_interval": [
+        0,
+        0.14247359772252566
+      ],
+      "elo": null,
+      "interval": [
+        null,
+        -311.8052436720893
+      ],
+      "pairs": 24
+    },
     "matched0": {
       "candidate": "g0-q",
       "opponent": "material-q",
