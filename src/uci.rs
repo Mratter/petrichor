@@ -108,9 +108,10 @@ fn limits(args: &[&str], side: i8) -> Result<(Limits, bool, bool), String> {
 pub fn run() -> Result<(), String> {
     let mut board = Board::from_fen(START)?;
     let mut hist = Vec::new();
-    let mut quiescence = false;
+    let builtin = Arc::new(Network::from_bytes(crate::champion::WEIGHTS)?);
+    let mut quiescence = crate::champion::QUIESCENCE;
     let mut worker = None;
-    let mut net: Option<Arc<Network>> = None;
+    let mut net = Some(builtin.clone());
     for input in io::stdin().lock().lines() {
         let line = input.map_err(|e| e.to_string())?;
         let tokens: Vec<_> = line.split_whitespace().collect();
@@ -119,8 +120,9 @@ pub fn run() -> Result<(), String> {
         };
         match cmd {
             "uci" => println!(
-                "id name {}\nid author Local project\noption name EvalFile type string default material\noption name Quiescence type check default false\noption name Ponder type check default false\nuciok",
-                env!("CARGO_PKG_NAME")
+                "id name {}\nid author Local project\noption name EvalFile type string default builtin\noption name Quiescence type check default {}\noption name Ponder type check default false\nuciok",
+                env!("CARGO_PKG_NAME"),
+                crate::champion::QUIESCENCE
             ),
             "isready" => println!("readyok"),
             "quit" => break,
@@ -152,7 +154,9 @@ pub fn run() -> Result<(), String> {
                 if let ["name", "EvalFile", "value", parts @ ..] = args {
                     finish(&mut worker);
                     let path = parts.join(" ");
-                    if path == "material" {
+                    if path == "builtin" {
+                        net = Some(builtin.clone());
+                    } else if path == "material" {
                         net = None
                     } else {
                         match Network::load(Path::new(&path)) {

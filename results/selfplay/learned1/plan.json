@@ -1,0 +1,8 @@
+{
+  "label": "learned1",
+  "model": "971d4cdef81b513d6a082d727dc1fe05ab2072cee7bce436d3631b8ed326ec53",
+  "engine": "13cbfefaf045968da07cd3bbfbcf740f8e1b56aec03095f996d3162a4cc07573",
+  "seed": 30000,
+  "nodes": 1024,
+  "games": 512
+}

@@ -29,6 +29,20 @@ def snapshot(path):
     return pin
 
 
+def restore_pin(path):
+    """Resolve old absolute paths on a fresh checkout of this project."""
+    pin = CACHE / Path(path).name
+    if not pin.exists():
+        candidates = [RESULTS/"engines"/pin.name, *(RESULTS/"models").glob("*.nn"), *CACHE.glob("*.exe")]
+        for source in candidates:
+            if source.is_file() and digest(source)==pin.stem:
+                snapshot(source)
+                break
+    if not pin.is_file() or digest(pin)!=pin.stem:
+        raise ValueError(f"missing frozen input {pin.name}")
+    return pin
+
+
 def save(path, data):
     tmp = path.with_suffix(".tmp")
     tmp.write_text(json.dumps(data, indent=2) + "\n")

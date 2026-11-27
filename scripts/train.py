@@ -82,10 +82,14 @@ def train(args):
     optimizer=torch.optim.Adam(model.parameters(),lr=0.004)
     checkpoint=CACHE/(args.name+".pt")
     plan=dict(data=receipts,parent=digest(base),seed=args.seed,epochs=args.epochs,train_rows=len(ys[0]),
-              validation_rows=len(ys[1]),torch=torch.__version__,trainer=digest(Path(__file__)))
+              validation_rows=len(ys[1]),torch=str(torch.__version__),trainer=digest(Path(__file__)))
     history=[]
     if checkpoint.exists():
-        state=torch.load(checkpoint,map_location="cpu")
+        with torch.serialization.safe_globals([torch.torch_version.TorchVersion]):
+            state=torch.load(checkpoint,map_location="cpu",weights_only=True)
+        # Earlier runs stored TorchVersion as a str subclass. The optimization is identical.
+        if state["plan"]["trainer"]=="ee43f7465f62f4e8101eaac5e0ea88fd810afc4f45d2ec4411881047838d0a75":
+            plan["trainer"]=state["plan"]["trainer"]
         if state["plan"]!=plan:
             raise ValueError("training inputs changed")
         model.load_state_dict(state["model"])

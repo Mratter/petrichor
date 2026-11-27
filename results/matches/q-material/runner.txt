@@ -1,0 +1,161 @@
+Started game 1 of 1024 (material-q vs material)
+Finished game 1 (material-q vs material): 0-1 {Black mates}
+Started game 2 of 1024 (material vs material-q)
+Finished game 2 (material vs material-q): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 3 of 1024 (material-q vs material)
+Finished game 3 (material-q vs material): 1-0 {White mates}
+Started game 4 of 1024 (material vs material-q)
+Finished game 4 (material vs material-q): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 5 of 1024 (material-q vs material)
+Finished game 5 (material-q vs material): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 6 of 1024 (material vs material-q)
+Finished game 6 (material vs material-q): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 7 of 1024 (material-q vs material)
+Finished game 7 (material-q vs material): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 8 of 1024 (material vs material-q)
+Finished game 8 (material vs material-q): 0-1 {Black mates}
+Started game 9 of 1024 (material-q vs material)
+Finished game 9 (material-q vs material): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 10 of 1024 (material vs material-q)
+Finished game 10 (material vs material-q): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 11 of 1024 (material-q vs material)
+Finished game 11 (material-q vs material): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 12 of 1024 (material vs material-q)
+Warning; No info line available to extract score from engine material-q
+Finished game 12 (material vs material-q): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 13 of 1024 (material-q vs material)
+Finished game 13 (material-q vs material): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 14 of 1024 (material vs material-q)
+Finished game 14 (material vs material-q): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 15 of 1024 (material-q vs material)
+Finished game 15 (material-q vs material): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 16 of 1024 (material vs material-q)
+Finished game 16 (material vs material-q): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 17 of 1024 (material-q vs material)
+Finished game 17 (material-q vs material): 1-0 {White mates}
+Started game 18 of 1024 (material vs material-q)
+Finished game 18 (material vs material-q): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 19 of 1024 (material-q vs material)
+Finished game 19 (material-q vs material): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 20 of 1024 (material vs material-q)
+Finished game 20 (material vs material-q): 1/2-1/2 {Draw by 3-fold repetition}
+--------------------------------------------------
+Results of material-q vs material (512 nodes, NULL, NULL, selected.epd):
+Elo: 34.86 +/- 66.06, nElo: 81.89 +/- 152.27
+LOS: 85.41 %, DrawRatio: 60.00 %, PairsRatio: 3.00
+Games: 20, Wins: 3, Losses: 1, Draws: 16, Points: 11.0 (55.00 %)
+Ptnml(0-2): [0, 1, 6, 3, 0], WL/DD Ratio: 0.00
+LLR: 0.52 (17.7%) (-2.94, 2.94) [0.00, 35.00]
+--------------------------------------------------
+Started game 21 of 1024 (material-q vs material)
+Finished game 21 (material-q vs material): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 22 of 1024 (material vs material-q)
+Finished game 22 (material vs material-q): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 23 of 1024 (material-q vs material)
+Finished game 23 (material-q vs material): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 24 of 1024 (material vs material-q)
+Finished game 24 (material vs material-q): 0-1 {Black mates}
+Started game 25 of 1024 (material-q vs material)
+Finished game 25 (material-q vs material): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 26 of 1024 (material vs material-q)
+Finished game 26 (material vs material-q): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 27 of 1024 (material-q vs material)
+Finished game 27 (material-q vs material): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 28 of 1024 (material vs material-q)
+Finished game 28 (material vs material-q): 0-1 {Black mates}
+Started game 29 of 1024 (material-q vs material)
+Finished game 29 (material-q vs material): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 30 of 1024 (material vs material-q)
+Finished game 30 (material vs material-q): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 31 of 1024 (material-q vs material)
+Finished game 31 (material-q vs material): 1-0 {White mates}
+Started game 32 of 1024 (material vs material-q)
+Finished game 32 (material vs material-q): 0-1 {Black mates}
+Started game 33 of 1024 (material-q vs material)
+Finished game 33 (material-q vs material): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 34 of 1024 (material vs material-q)
+Finished game 34 (material vs material-q): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 35 of 1024 (material-q vs material)
+Finished game 35 (material-q vs material): 1-0 {White mates}
+Started game 36 of 1024 (material vs material-q)
+Finished game 36 (material vs material-q): 0-1 {Black mates}
+Started game 37 of 1024 (material-q vs material)
+Finished game 37 (material-q vs material): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 38 of 1024 (material vs material-q)
+Finished game 38 (material vs material-q): 0-1 {Black mates}
+Started game 39 of 1024 (material-q vs material)
+Finished game 39 (material-q vs material): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 40 of 1024 (material vs material-q)
+Finished game 40 (material vs material-q): 1/2-1/2 {Draw by 3-fold repetition}
+--------------------------------------------------
+Results of material-q vs material (512 nodes, NULL, NULL, selected.epd):
+Elo: 79.53 +/- 60.02, nElo: 149.41 +/- 107.67
+LOS: 99.67 %, DrawRatio: 55.00 %, PairsRatio: 8.00
+Games: 40, Wins: 10, Losses: 1, Draws: 29, Points: 24.5 (61.25 %)
+Ptnml(0-2): [0, 1, 11, 6, 2], WL/DD Ratio: 0.00
+LLR: 1.91 (64.9%) (-2.94, 2.94) [0.00, 35.00]
+--------------------------------------------------
+Started game 41 of 1024 (material-q vs material)
+Finished game 41 (material-q vs material): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 42 of 1024 (material vs material-q)
+Finished game 42 (material vs material-q): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 43 of 1024 (material-q vs material)
+Finished game 43 (material-q vs material): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 44 of 1024 (material vs material-q)
+Finished game 44 (material vs material-q): 0-1 {Black mates}
+Started game 45 of 1024 (material-q vs material)
+Finished game 45 (material-q vs material): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 46 of 1024 (material vs material-q)
+Finished game 46 (material vs material-q): 0-1 {Black mates}
+Started game 47 of 1024 (material-q vs material)
+Finished game 47 (material-q vs material): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 48 of 1024 (material vs material-q)
+Finished game 48 (material vs material-q): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 49 of 1024 (material-q vs material)
+Finished game 49 (material-q vs material): 1-0 {White mates}
+Started game 50 of 1024 (material vs material-q)
+Finished game 50 (material vs material-q): 0-1 {Black mates}
+Started game 51 of 1024 (material-q vs material)
+Finished game 51 (material-q vs material): 1-0 {White mates}
+Started game 52 of 1024 (material vs material-q)
+Finished game 52 (material vs material-q): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 53 of 1024 (material-q vs material)
+Finished game 53 (material-q vs material): 1-0 {White mates}
+Started game 54 of 1024 (material vs material-q)
+Finished game 54 (material vs material-q): 0-1 {Black mates}
+Started game 55 of 1024 (material-q vs material)
+Finished game 55 (material-q vs material): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 56 of 1024 (material vs material-q)
+Finished game 56 (material vs material-q): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 57 of 1024 (material-q vs material)
+Finished game 57 (material-q vs material): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 58 of 1024 (material vs material-q)
+Finished game 58 (material vs material-q): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 59 of 1024 (material-q vs material)
+Finished game 59 (material-q vs material): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 60 of 1024 (material vs material-q)
+Finished game 60 (material vs material-q): 0-1 {Black mates}
+--------------------------------------------------
+Results of material-q vs material (512 nodes, NULL, NULL, selected.epd):
+Elo: 101.21 +/- 51.90, nElo: 182.97 +/- 87.91
+LOS: 100.00 %, DrawRatio: 50.00 %, PairsRatio: 14.00
+Games: 60, Wins: 18, Losses: 1, Draws: 41, Points: 38.5 (64.17 %)
+Ptnml(0-2): [0, 1, 15, 10, 4], WL/DD Ratio: 0.00
+LLR: 2.87 (97.4%) (-2.94, 2.94) [0.00, 35.00]
+--------------------------------------------------
+Started game 61 of 1024 (material-q vs material)
+Finished game 61 (material-q vs material): 1-0 {White mates}
+Started game 62 of 1024 (material vs material-q)
+Finished game 62 (material vs material-q): 1/2-1/2 {Draw by 3-fold repetition}
+--------------------------------------------------
+Results of material-q vs material (512 nodes, NULL, NULL, selected.epd):
+Elo: 103.85 +/- 50.69, nElo: 189.60 +/- 86.48
+LOS: 100.00 %, DrawRatio: 48.39 %, PairsRatio: 15.00
+Games: 62, Wins: 19, Losses: 1, Draws: 42, Points: 40.0 (64.52 %)
+Ptnml(0-2): [0, 1, 15, 11, 4], WL/DD Ratio: 0.00
+LLR: 2.96 (100.7%) (-2.94, 2.94) [0.00, 35.00]
+--------------------------------------------------
+SPRT ([0.00, 35.00]) completed - H1 was accepted
+Finished match
+Total Time: 00:00:06 (hours:minutes:seconds)
+

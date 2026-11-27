@@ -1,0 +1,160 @@
+Started game 1 of 1000 (g1early vs g0)
+Finished game 1 (g1early vs g0): 1-0 {White mates}
+Started game 2 of 1000 (g0 vs g1early)
+Finished game 2 (g0 vs g1early): 0-1 {Black mates}
+Started game 3 of 1000 (g1early vs g0)
+Finished game 3 (g1early vs g0): 1-0 {White mates}
+Started game 4 of 1000 (g0 vs g1early)
+Finished game 4 (g0 vs g1early): 0-1 {Black mates}
+Started game 5 of 1000 (g1early vs g0)
+Finished game 5 (g1early vs g0): 1-0 {White mates}
+Started game 6 of 1000 (g0 vs g1early)
+Finished game 6 (g0 vs g1early): 0-1 {Black mates}
+Started game 7 of 1000 (g1early vs g0)
+Finished game 7 (g1early vs g0): 1-0 {White mates}
+Started game 8 of 1000 (g0 vs g1early)
+Finished game 8 (g0 vs g1early): 0-1 {Black mates}
+Started game 9 of 1000 (g1early vs g0)
+Finished game 9 (g1early vs g0): 1-0 {White mates}
+Started game 10 of 1000 (g0 vs g1early)
+Finished game 10 (g0 vs g1early): 0-1 {Black mates}
+Started game 11 of 1000 (g1early vs g0)
+Finished game 11 (g1early vs g0): 1-0 {White mates}
+Started game 12 of 1000 (g0 vs g1early)
+Finished game 12 (g0 vs g1early): 0-1 {Black mates}
+Started game 13 of 1000 (g1early vs g0)
+Finished game 13 (g1early vs g0): 1-0 {White mates}
+Started game 14 of 1000 (g0 vs g1early)
+Finished game 14 (g0 vs g1early): 0-1 {Black mates}
+Started game 15 of 1000 (g1early vs g0)
+Finished game 15 (g1early vs g0): 1-0 {White mates}
+Started game 16 of 1000 (g0 vs g1early)
+Finished game 16 (g0 vs g1early): 0-1 {Black mates}
+Started game 17 of 1000 (g1early vs g0)
+Finished game 17 (g1early vs g0): 1-0 {White mates}
+Started game 18 of 1000 (g0 vs g1early)
+Finished game 18 (g0 vs g1early): 0-1 {Black mates}
+Started game 19 of 1000 (g1early vs g0)
+Finished game 19 (g1early vs g0): 1-0 {White mates}
+Started game 20 of 1000 (g0 vs g1early)
+Finished game 20 (g0 vs g1early): 0-1 {Black mates}
+--------------------------------------------------
+Results of g1early vs g0 (512 nodes, NULL, NULL, selected.epd):
+Elo: inf +/- -nan, nElo: inf +/- -nan
+LOS: 100.00 %, DrawRatio: 0.00 %, PairsRatio: inf
+Games: 20, Wins: 20, Losses: 0, Draws: 0, Points: 20.0 (100.00 %)
+Ptnml(0-2): [0, 0, 0, 0, 10], WL/DD Ratio: -nan
+LLR: 0.96 (32.5%) (-2.94, 2.94) [0.00, 35.00]
+--------------------------------------------------
+Started game 21 of 1000 (g1early vs g0)
+Finished game 21 (g1early vs g0): 1-0 {White mates}
+Started game 22 of 1000 (g0 vs g1early)
+Finished game 22 (g0 vs g1early): 0-1 {Black mates}
+Started game 23 of 1000 (g1early vs g0)
+Finished game 23 (g1early vs g0): 1-0 {White mates}
+Started game 24 of 1000 (g0 vs g1early)
+Finished game 24 (g0 vs g1early): 0-1 {Black mates}
+Started game 25 of 1000 (g1early vs g0)
+Finished game 25 (g1early vs g0): 1-0 {White mates}
+Started game 26 of 1000 (g0 vs g1early)
+Finished game 26 (g0 vs g1early): 0-1 {Black mates}
+Started game 27 of 1000 (g1early vs g0)
+Finished game 27 (g1early vs g0): 1-0 {White mates}
+Started game 28 of 1000 (g0 vs g1early)
+Finished game 28 (g0 vs g1early): 0-1 {Black mates}
+Started game 29 of 1000 (g1early vs g0)
+Finished game 29 (g1early vs g0): 1-0 {White mates}
+Started game 30 of 1000 (g0 vs g1early)
+Finished game 30 (g0 vs g1early): 0-1 {Black mates}
+Started game 31 of 1000 (g1early vs g0)
+Finished game 31 (g1early vs g0): 1-0 {White mates}
+Started game 32 of 1000 (g0 vs g1early)
+Finished game 32 (g0 vs g1early): 0-1 {Black mates}
+Started game 33 of 1000 (g1early vs g0)
+Finished game 33 (g1early vs g0): 1-0 {White mates}
+Started game 34 of 1000 (g0 vs g1early)
+Finished game 34 (g0 vs g1early): 0-1 {Black mates}
+Started game 35 of 1000 (g1early vs g0)
+Finished game 35 (g1early vs g0): 1-0 {White mates}
+Started game 36 of 1000 (g0 vs g1early)
+Finished game 36 (g0 vs g1early): 0-1 {Black mates}
+Started game 37 of 1000 (g1early vs g0)
+Finished game 37 (g1early vs g0): 1-0 {White mates}
+Started game 38 of 1000 (g0 vs g1early)
+Finished game 38 (g0 vs g1early): 0-1 {Black mates}
+Started game 39 of 1000 (g1early vs g0)
+Finished game 39 (g1early vs g0): 1-0 {White mates}
+Started game 40 of 1000 (g0 vs g1early)
+Finished game 40 (g0 vs g1early): 0-1 {Black mates}
+--------------------------------------------------
+Results of g1early vs g0 (512 nodes, NULL, NULL, selected.epd):
+Elo: inf +/- -nan, nElo: inf +/- -nan
+LOS: 100.00 %, DrawRatio: 0.00 %, PairsRatio: inf
+Games: 40, Wins: 40, Losses: 0, Draws: 0, Points: 40.0 (100.00 %)
+Ptnml(0-2): [0, 0, 0, 0, 20], WL/DD Ratio: -nan
+LLR: 1.91 (65.0%) (-2.94, 2.94) [0.00, 35.00]
+--------------------------------------------------
+Started game 41 of 1000 (g1early vs g0)
+Finished game 41 (g1early vs g0): 1-0 {White mates}
+Started game 42 of 1000 (g0 vs g1early)
+Finished game 42 (g0 vs g1early): 0-1 {Black mates}
+Started game 43 of 1000 (g1early vs g0)
+Finished game 43 (g1early vs g0): 1-0 {White mates}
+Started game 44 of 1000 (g0 vs g1early)
+Finished game 44 (g0 vs g1early): 0-1 {Black mates}
+Started game 45 of 1000 (g1early vs g0)
+Finished game 45 (g1early vs g0): 1-0 {White mates}
+Started game 46 of 1000 (g0 vs g1early)
+Finished game 46 (g0 vs g1early): 0-1 {Black mates}
+Started game 47 of 1000 (g1early vs g0)
+Finished game 47 (g1early vs g0): 1-0 {White mates}
+Started game 48 of 1000 (g0 vs g1early)
+Finished game 48 (g0 vs g1early): 0-1 {Black mates}
+Started game 49 of 1000 (g1early vs g0)
+Finished game 49 (g1early vs g0): 1-0 {White mates}
+Started game 50 of 1000 (g0 vs g1early)
+Finished game 50 (g0 vs g1early): 0-1 {Black mates}
+Started game 51 of 1000 (g1early vs g0)
+Finished game 51 (g1early vs g0): 1-0 {White mates}
+Started game 52 of 1000 (g0 vs g1early)
+Finished game 52 (g0 vs g1early): 0-1 {Black mates}
+Started game 53 of 1000 (g1early vs g0)
+Finished game 53 (g1early vs g0): 1-0 {White mates}
+Started game 54 of 1000 (g0 vs g1early)
+Finished game 54 (g0 vs g1early): 0-1 {Black mates}
+Started game 55 of 1000 (g1early vs g0)
+Finished game 55 (g1early vs g0): 1-0 {White mates}
+Started game 56 of 1000 (g0 vs g1early)
+Finished game 56 (g0 vs g1early): 0-1 {Black mates}
+Started game 57 of 1000 (g1early vs g0)
+Finished game 57 (g1early vs g0): 1-0 {White mates}
+Started game 58 of 1000 (g0 vs g1early)
+Finished game 58 (g0 vs g1early): 0-1 {Black mates}
+Started game 59 of 1000 (g1early vs g0)
+Finished game 59 (g1early vs g0): 1-0 {White mates}
+Started game 60 of 1000 (g0 vs g1early)
+Finished game 60 (g0 vs g1early): 0-1 {Black mates}
+--------------------------------------------------
+Results of g1early vs g0 (512 nodes, NULL, NULL, selected.epd):
+Elo: inf +/- -nan, nElo: inf +/- -nan
+LOS: 100.00 %, DrawRatio: 0.00 %, PairsRatio: inf
+Games: 60, Wins: 60, Losses: 0, Draws: 0, Points: 60.0 (100.00 %)
+Ptnml(0-2): [0, 0, 0, 0, 30], WL/DD Ratio: -nan
+LLR: 2.87 (97.5%) (-2.94, 2.94) [0.00, 35.00]
+--------------------------------------------------
+Started game 61 of 1000 (g1early vs g0)
+Finished game 61 (g1early vs g0): 1-0 {White mates}
+Started game 62 of 1000 (g0 vs g1early)
+Finished game 62 (g0 vs g1early): 0-1 {Black mates}
+--------------------------------------------------
+Results of g1early vs g0 (512 nodes, NULL, NULL, selected.epd):
+Elo: inf +/- -nan, nElo: inf +/- -nan
+LOS: 100.00 %, DrawRatio: 0.00 %, PairsRatio: inf
+Games: 62, Wins: 62, Losses: 0, Draws: 0, Points: 62.0 (100.00 %)
+Ptnml(0-2): [0, 0, 0, 0, 31], WL/DD Ratio: -nan
+LLR: 2.97 (100.7%) (-2.94, 2.94) [0.00, 35.00]
+--------------------------------------------------
+SPRT ([0.00, 35.00]) completed - H1 was accepted
+Finished match
+Total Time: 00:00:05 (hours:minutes:seconds)
+

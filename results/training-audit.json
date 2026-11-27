@@ -1,0 +1,22 @@
+{
+  "g0.nn": {
+    "rust": 41,
+    "python": 41
+  },
+  "g1early.nn": {
+    "rust": 4,
+    "python": 4
+  },
+  "bootstrap": {
+    "games_replayed": 14,
+    "sha256": "b06eb19c0e23e9e7299ca30ec516d98ba504bf4528d14c711ccec87cbb61a1a1"
+  },
+  "learned1": {
+    "games_replayed": 23,
+    "sha256": "f4e4bfb3640f2706fa43f65367312affd63394c1545644128f8ddca9fb769903"
+  },
+  "random0": {
+    "games_replayed": 5,
+    "sha256": "a4bc566fa0161b0386350741fb7972db0ce237bbcae8f6f01e01c9bd9d4f5156"
+  }
+}

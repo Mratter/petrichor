@@ -1,0 +1,168 @@
+Started game 1 of 1024 (g1early-q vs g1early)
+Warning; No info line available to extract score from engine g1early-q
+Finished game 1 (g1early-q vs g1early): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 2 of 1024 (g1early vs g1early-q)
+Finished game 2 (g1early vs g1early-q): 0-1 {Black mates}
+Started game 3 of 1024 (g1early-q vs g1early)
+Finished game 3 (g1early-q vs g1early): 1-0 {White mates}
+Started game 4 of 1024 (g1early vs g1early-q)
+Finished game 4 (g1early vs g1early-q): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 5 of 1024 (g1early-q vs g1early)
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g1early-q
+Finished game 5 (g1early-q vs g1early): 1-0 {White mates}
+Started game 6 of 1024 (g1early vs g1early-q)
+Finished game 6 (g1early vs g1early-q): 0-1 {Black mates}
+Started game 7 of 1024 (g1early-q vs g1early)
+Finished game 7 (g1early-q vs g1early): 1-0 {White mates}
+Started game 8 of 1024 (g1early vs g1early-q)
+Finished game 8 (g1early vs g1early-q): 0-1 {Black mates}
+Started game 9 of 1024 (g1early-q vs g1early)
+Finished game 9 (g1early-q vs g1early): 1-0 {White mates}
+Started game 10 of 1024 (g1early vs g1early-q)
+Finished game 10 (g1early vs g1early-q): 0-1 {Black mates}
+Started game 11 of 1024 (g1early-q vs g1early)
+Warning; No info line available to extract score from engine g1early-q
+Finished game 11 (g1early-q vs g1early): 1/2-1/2 {Draw by fifty moves rule}
+Started game 12 of 1024 (g1early vs g1early-q)
+Finished game 12 (g1early vs g1early-q): 0-1 {Black mates}
+Started game 13 of 1024 (g1early-q vs g1early)
+Finished game 13 (g1early-q vs g1early): 1-0 {White mates}
+Started game 14 of 1024 (g1early vs g1early-q)
+Finished game 14 (g1early vs g1early-q): 0-1 {Black mates}
+Started game 15 of 1024 (g1early-q vs g1early)
+Finished game 15 (g1early-q vs g1early): 1-0 {White mates}
+Started game 16 of 1024 (g1early vs g1early-q)
+Finished game 16 (g1early vs g1early-q): 0-1 {Black mates}
+Started game 17 of 1024 (g1early-q vs g1early)
+Finished game 17 (g1early-q vs g1early): 1-0 {White mates}
+Started game 18 of 1024 (g1early vs g1early-q)
+Finished game 18 (g1early vs g1early-q): 0-1 {Black mates}
+Started game 19 of 1024 (g1early-q vs g1early)
+Finished game 19 (g1early-q vs g1early): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 20 of 1024 (g1early vs g1early-q)
+Finished game 20 (g1early vs g1early-q): 0-1 {Black mates}
+--------------------------------------------------
+Results of g1early-q vs g1early (512 nodes, NULL, NULL, selected.epd):
+Elo: 381.70 +/- 187.37, nElo: 802.37 +/- 152.27
+LOS: 100.00 %, DrawRatio: 0.00 %, PairsRatio: inf
+Games: 20, Wins: 16, Losses: 0, Draws: 4, Points: 18.0 (90.00 %)
+Ptnml(0-2): [0, 0, 0, 4, 6], WL/DD Ratio: -nan
+LLR: 0.96 (32.5%) (-2.94, 2.94) [0.00, 35.00]
+--------------------------------------------------
+Started game 21 of 1024 (g1early-q vs g1early)
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g1early-q
+Finished game 21 (g1early-q vs g1early): 0-1 {Black mates}
+Started game 22 of 1024 (g1early vs g1early-q)
+Finished game 22 (g1early vs g1early-q): 0-1 {Black mates}
+Started game 23 of 1024 (g1early-q vs g1early)
+Finished game 23 (g1early-q vs g1early): 1-0 {White mates}
+Started game 24 of 1024 (g1early vs g1early-q)
+Finished game 24 (g1early vs g1early-q): 0-1 {Black mates}
+Started game 25 of 1024 (g1early-q vs g1early)
+Finished game 25 (g1early-q vs g1early): 1-0 {White mates}
+Started game 26 of 1024 (g1early vs g1early-q)
+Finished game 26 (g1early vs g1early-q): 0-1 {Black mates}
+Started game 27 of 1024 (g1early-q vs g1early)
+Finished game 27 (g1early-q vs g1early): 1-0 {White mates}
+Started game 28 of 1024 (g1early vs g1early-q)
+Finished game 28 (g1early vs g1early-q): 0-1 {Black mates}
+Started game 29 of 1024 (g1early-q vs g1early)
+Warning; No info line available to extract score from engine g1early-q
+Finished game 29 (g1early-q vs g1early): 1-0 {White mates}
+Started game 30 of 1024 (g1early vs g1early-q)
+Finished game 30 (g1early vs g1early-q): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 31 of 1024 (g1early-q vs g1early)
+Finished game 31 (g1early-q vs g1early): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 32 of 1024 (g1early vs g1early-q)
+Finished game 32 (g1early vs g1early-q): 0-1 {Black mates}
+Started game 33 of 1024 (g1early-q vs g1early)
+Finished game 33 (g1early-q vs g1early): 1-0 {White mates}
+Started game 34 of 1024 (g1early vs g1early-q)
+Finished game 34 (g1early vs g1early-q): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 35 of 1024 (g1early-q vs g1early)
+Finished game 35 (g1early-q vs g1early): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 36 of 1024 (g1early vs g1early-q)
+Finished game 36 (g1early vs g1early-q): 0-1 {Black mates}
+Started game 37 of 1024 (g1early-q vs g1early)
+Finished game 37 (g1early-q vs g1early): 1-0 {White mates}
+Started game 38 of 1024 (g1early vs g1early-q)
+Finished game 38 (g1early vs g1early-q): 1-0 {White mates}
+Started game 39 of 1024 (g1early-q vs g1early)
+Finished game 39 (g1early-q vs g1early): 1-0 {White mates}
+Started game 40 of 1024 (g1early vs g1early-q)
+Warning; No info line available to extract score from engine g1early-q
+Finished game 40 (g1early vs g1early-q): 0-1 {Black mates}
+--------------------------------------------------
+Results of g1early-q vs g1early (512 nodes, NULL, NULL, selected.epd):
+Elo: 301.33 +/- 106.76, nElo: 518.51 +/- 107.67
+LOS: 100.00 %, DrawRatio: 10.00 %, PairsRatio: inf
+Games: 40, Wins: 30, Losses: 2, Draws: 8, Points: 34.0 (85.00 %)
+Ptnml(0-2): [0, 0, 2, 8, 10], WL/DD Ratio: inf
+LLR: 1.91 (65.0%) (-2.94, 2.94) [0.00, 35.00]
+--------------------------------------------------
+Started game 41 of 1024 (g1early-q vs g1early)
+Finished game 41 (g1early-q vs g1early): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 42 of 1024 (g1early vs g1early-q)
+Finished game 42 (g1early vs g1early-q): 0-1 {Black mates}
+Started game 43 of 1024 (g1early-q vs g1early)
+Finished game 43 (g1early-q vs g1early): 1-0 {White mates}
+Started game 44 of 1024 (g1early vs g1early-q)
+Finished game 44 (g1early vs g1early-q): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 45 of 1024 (g1early-q vs g1early)
+Finished game 45 (g1early-q vs g1early): 1-0 {White mates}
+Started game 46 of 1024 (g1early vs g1early-q)
+Finished game 46 (g1early vs g1early-q): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 47 of 1024 (g1early-q vs g1early)
+Finished game 47 (g1early-q vs g1early): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 48 of 1024 (g1early vs g1early-q)
+Finished game 48 (g1early vs g1early-q): 0-1 {Black mates}
+Started game 49 of 1024 (g1early-q vs g1early)
+Finished game 49 (g1early-q vs g1early): 1-0 {White mates}
+Started game 50 of 1024 (g1early vs g1early-q)
+Finished game 50 (g1early vs g1early-q): 0-1 {Black mates}
+Started game 51 of 1024 (g1early-q vs g1early)
+Finished game 51 (g1early-q vs g1early): 1-0 {White mates}
+Started game 52 of 1024 (g1early vs g1early-q)
+Finished game 52 (g1early vs g1early-q): 0-1 {Black mates}
+Started game 53 of 1024 (g1early-q vs g1early)
+Finished game 53 (g1early-q vs g1early): 1-0 {White mates}
+Started game 54 of 1024 (g1early vs g1early-q)
+Finished game 54 (g1early vs g1early-q): 0-1 {Black mates}
+Started game 55 of 1024 (g1early-q vs g1early)
+Finished game 55 (g1early-q vs g1early): 1-0 {White mates}
+Started game 56 of 1024 (g1early vs g1early-q)
+Finished game 56 (g1early vs g1early-q): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 57 of 1024 (g1early-q vs g1early)
+Finished game 57 (g1early-q vs g1early): 1-0 {White mates}
+Started game 58 of 1024 (g1early vs g1early-q)
+Finished game 58 (g1early vs g1early-q): 0-1 {Black mates}
+Started game 59 of 1024 (g1early-q vs g1early)
+Finished game 59 (g1early-q vs g1early): 1-0 {White mates}
+Started game 60 of 1024 (g1early vs g1early-q)
+Finished game 60 (g1early vs g1early-q): 0-1 {Black mates}
+--------------------------------------------------
+Results of g1early-q vs g1early (512 nodes, NULL, NULL, selected.epd):
+Elo: 312.96 +/- 82.43, nElo: 572.07 +/- 87.91
+LOS: 100.00 %, DrawRatio: 6.67 %, PairsRatio: inf
+Games: 60, Wins: 45, Losses: 2, Draws: 13, Points: 51.5 (85.83 %)
+Ptnml(0-2): [0, 0, 2, 13, 15], WL/DD Ratio: inf
+LLR: 2.87 (97.5%) (-2.94, 2.94) [0.00, 35.00]
+--------------------------------------------------
+Started game 61 of 1024 (g1early-q vs g1early)
+Finished game 61 (g1early-q vs g1early): 1-0 {White mates}
+Started game 62 of 1024 (g1early vs g1early-q)
+Finished game 62 (g1early vs g1early-q): 1/2-1/2 {Draw by 3-fold repetition}
+--------------------------------------------------
+Results of g1early-q vs g1early (512 nodes, NULL, NULL, selected.epd):
+Elo: 308.01 +/- 78.41, nElo: 571.31 +/- 86.48
+LOS: 100.00 %, DrawRatio: 6.45 %, PairsRatio: inf
+Games: 62, Wins: 46, Losses: 2, Draws: 14, Points: 53.0 (85.48 %)
+Ptnml(0-2): [0, 0, 2, 14, 15], WL/DD Ratio: inf
+LLR: 2.97 (100.7%) (-2.94, 2.94) [0.00, 35.00]
+--------------------------------------------------
+SPRT ([0.00, 35.00]) completed - H1 was accepted
+Finished match
+Total Time: 00:00:06 (hours:minutes:seconds)
+

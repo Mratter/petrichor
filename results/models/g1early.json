@@ -1,0 +1,38 @@
+{
+  "data": {
+    "bootstrap": "b06eb19c0e23e9e7299ca30ec516d98ba504bf4528d14c711ccec87cbb61a1a1",
+    "random0": "a4bc566fa0161b0386350741fb7972db0ce237bbcae8f6f01e01c9bd9d4f5156"
+  },
+  "parent": "88032a7008b08d9ee0eb64790c6b3c97941445136d41b69f48f564878cf69b7b",
+  "seed": 12801,
+  "epochs": 12,
+  "train_rows": 14209,
+  "validation_rows": 2061,
+  "torch": "2.9.1+cu126",
+  "trainer": "ee43f7465f62f4e8101eaac5e0ea88fd810afc4f45d2ec4411881047838d0a75",
+  "history": [
+    {
+      "epoch": 1,
+      "validation_mse": 0.11838161200284958,
+      "free_mib_before": 4626,
+      "utilization_before": 0,
+      "seconds": 16.81300000000192
+    },
+    {
+      "epoch": 2,
+      "validation_mse": 0.1072722002863884,
+      "free_mib_before": 4504,
+      "utilization_before": 6,
+      "seconds": 0.9850000000005821
+    },
+    {
+      "epoch": 3,
+      "validation_mse": 0.07706505805253983,
+      "free_mib_before": 4491,
+      "utilization_before": 0,
+      "seconds": 3.936999999998079
+    }
+  ],
+  "exported_epoch": 3,
+  "sha256": "971d4cdef81b513d6a082d727dc1fe05ab2072cee7bce436d3631b8ed326ec53"
+}

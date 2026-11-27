@@ -21,6 +21,9 @@ pub struct Acc {
 impl Network {
     pub fn load(path: &Path) -> Result<Self, String> {
         let bytes = fs::read(path).map_err(|e| e.to_string())?;
+        Self::from_bytes(&bytes)
+    }
+    pub fn from_bytes(bytes: &[u8]) -> Result<Self, String> {
         if !bytes.starts_with(b"CHESSN01") || bytes.len() != 8 + (768 + 2) * WIDTH * 2 {
             return Err("invalid network format".into());
         }

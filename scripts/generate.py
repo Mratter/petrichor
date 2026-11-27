@@ -7,7 +7,7 @@ from pathlib import Path
 import subprocess
 import time
 
-from jobs import CACHE, ENGINE, RESULTS, digest, locked, save, snapshot
+from jobs import CACHE, ENGINE, RESULTS, digest, locked, save, snapshot, restore_pin
 
 
 def run(args):
@@ -26,8 +26,7 @@ def run(args):
         engine = CACHE / (old["engine"]+".exe")
         if not engine.exists() and digest(ENGINE)==old["engine"]:
             snapshot(ENGINE)
-        if digest(engine)!=old["engine"]:
-            raise ValueError("missing pinned executable")
+        engine=restore_pin(engine)
     else:
         engine = snapshot(ENGINE)
         save(manifest, plan)

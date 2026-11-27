@@ -1,4 +1,5 @@
 mod board;
+mod champion;
 mod eval;
 mod game;
 mod relay;
