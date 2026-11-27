@@ -1,6 +1,7 @@
 mod board;
 mod eval;
 mod game;
+mod relay;
 mod search;
 mod selfplay;
 mod uci;
@@ -10,6 +11,26 @@ fn run() -> Result<(), String> {
     let args: Vec<_> = std::env::args().skip(1).collect();
     match args.as_slice() {
         [] => return uci::run(),
+        [cmd, path] if cmd == "relay" => return relay::run(path).map_err(|e| e.to_string()),
+        [cmd, fen, moves @ ..] if cmd == "replay" => {
+            let mut b = Board::from_fen(fen)?;
+            for step in std::iter::once(None).chain(moves.iter().map(Some)) {
+                if let Some(m) = step {
+                    b = b.play(m)?;
+                }
+                println!(
+                    "{}",
+                    game::squares()
+                        .map(|sq| "kqrbnp.PNBRQK".as_bytes()[(b.at(sq) + 6) as usize] as char)
+                        .collect::<String>()
+                );
+            }
+        }
+        [cmd, net, fen] if cmd == "evaluate" => {
+            let b = Board::from_fen(fen)?;
+            let n = eval::Network::load(std::path::Path::new(net))?;
+            println!("{}", eval::Acc::new(&b, Some(&n)).score(Some(&n), b.side));
+        }
         [cmd, seed, nodes, path] if cmd == "selfplay" => {
             let net = if path == "material" {
                 None

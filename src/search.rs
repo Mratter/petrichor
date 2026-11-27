@@ -13,6 +13,7 @@ pub struct Limits {
     pub nodes: u64,
     pub depth: u8,
     pub time: Option<Duration>,
+    pub quiescence: bool,
     pub roots: Option<Vec<String>>,
 }
 impl Default for Limits {
@@ -21,6 +22,7 @@ impl Default for Limits {
             nodes: u64::MAX,
             depth: 96,
             time: None,
+            quiescence: false,
             roots: None,
         }
     }
@@ -40,6 +42,7 @@ struct Tree<'a> {
     stop: &'a AtomicBool,
     ponder: &'a AtomicBool,
     clock: Option<Instant>,
+    horizon: u8,
     history: Vec<Board>,
 }
 impl Tree<'_> {
@@ -77,17 +80,32 @@ impl Tree<'_> {
         if drawn(&b, &self.history) {
             return Some(0);
         }
+        let mut best = -MATE;
         if depth == 0 {
-            return Some(a.score(self.net, b.side));
+            let stand = a.score(self.net, b.side);
+            if !self.limits.quiescence || ply >= self.horizon + 5 {
+                return Some(stand);
+            }
+            if !b.in_check() {
+                if stand >= beta {
+                    return Some(stand);
+                }
+                best = stand;
+                alpha = alpha.max(stand);
+                moves.retain(|(m, _)| {
+                    b.at(m.to) != 0
+                        || m.promotion != 0
+                        || b.at(m.from).abs() == 1 && m.from % 16 != m.to % 16
+                });
+            }
         }
         order(&b, &mut moves, None);
         self.history.push(b);
-        let mut best = -MATE;
         for (m, child) in moves {
             let v = -self.score(
                 child,
                 a.after(self.net, &b, m, &child),
-                depth - 1,
+                depth.saturating_sub(1),
                 ply + 1,
                 -beta,
                 -alpha,
@@ -130,6 +148,7 @@ pub fn search(
         stop,
         ponder,
         clock: None,
+        horizon: 0,
         history: history.to_vec(),
     };
     let mut moves = b.moves();
@@ -152,6 +171,7 @@ pub fn search(
     }
     tree.history.push(b);
     'iterations: for depth in 1..=limits.depth {
+        tree.horizon = depth;
         if tree.visit().is_none() {
             break;
         }
@@ -162,7 +182,7 @@ pub fn search(
             let Some(v) = tree.score(
                 child,
                 a.after(net, &b, m, &child),
-                depth - 1,
+                depth.saturating_sub(1),
                 1,
                 -MATE,
                 -value,

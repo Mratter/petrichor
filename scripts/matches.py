@@ -33,6 +33,12 @@ def load_since(prev,now):
 def engine_args(label):
     exe=snapshot(CACHE/EXTERNAL[label] if label in EXTERNAL else ENGINE)
     args=["-engine",f"cmd={exe}",f"name={label}"]
+    if label.startswith("minimal"):
+        relay=snapshot(ENGINE)
+        args=["-engine",f"cmd={relay}",f"args=relay {exe}",f"name={label}"]
+    if label.endswith("-q"):
+        label=label[:-2]
+        args.append("option.Quiescence=true")
     if label not in EXTERNAL and label!="material":
         args.append(f"option.EvalFile={snapshot(RESULTS/'models'/(label+'.nn'))}")
     return args
@@ -135,7 +141,7 @@ def run(args):
         pgn=work/"games.pgn"
         if pgn.exists():
             pgn.unlink()
-        command=base+["-rounds","1"]
+        command=[arg.replace("\\","/") if arg.startswith("args=") else arg for arg in base]+["-rounds","1"]
         previous=cpu_times()
         with (work/"latest.log").open("w") as log:
             proc=subprocess.Popen(command,cwd=work,env=env,creationflags=subprocess.CREATE_NO_WINDOW,stdout=log,stderr=subprocess.STDOUT)

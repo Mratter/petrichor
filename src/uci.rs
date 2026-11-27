@@ -108,6 +108,7 @@ fn limits(args: &[&str], side: i8) -> Result<(Limits, bool, bool), String> {
 pub fn run() -> Result<(), String> {
     let mut board = Board::from_fen(START)?;
     let mut hist = Vec::new();
+    let mut quiescence = false;
     let mut worker = None;
     let mut net: Option<Arc<Network>> = None;
     for input in io::stdin().lock().lines() {
@@ -118,7 +119,7 @@ pub fn run() -> Result<(), String> {
         };
         match cmd {
             "uci" => println!(
-                "id name {}\nid author Local project\noption name EvalFile type string default material\noption name Ponder type check default false\nuciok",
+                "id name {}\nid author Local project\noption name EvalFile type string default material\noption name Quiescence type check default false\noption name Ponder type check default false\nuciok",
                 env!("CARGO_PKG_NAME")
             ),
             "isready" => println!("readyok"),
@@ -145,6 +146,9 @@ pub fn run() -> Result<(), String> {
                 }
             }
             "setoption" => {
+                if let ["name", "Quiescence", "value", value] = args {
+                    quiescence = *value == "true";
+                }
                 if let ["name", "EvalFile", "value", parts @ ..] = args {
                     finish(&mut worker);
                     let path = parts.join(" ");
@@ -160,13 +164,14 @@ pub fn run() -> Result<(), String> {
             }
             "go" => {
                 finish(&mut worker);
-                let (l, infinite, pondering) = match limits(args, board.side) {
+                let (mut l, infinite, pondering) = match limits(args, board.side) {
                     Ok(p) => p,
                     Err(e) => {
                         println!("info string {e}");
                         continue;
                     }
                 };
+                l.quiescence = quiescence;
                 let stop = Arc::new(AtomicBool::new(false));
                 let ponder = Arc::new(AtomicBool::new(pondering));
                 let s = stop.clone();
