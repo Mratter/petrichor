@@ -8,7 +8,7 @@ The engine has no measured rating yet.
 
 | Standard position | Verified through depth | Nodes at that depth | Deepest published |
 |---|---:|---:|---:|
-| start | 7 | 3,195,901,860 | 15 |
+| start | 8 | 84,998,978,956 | 15 |
 | kiwipete | 6 | 8,031,647,685 | 6 |
 | rook-ending | 8 | 3,009,794,393 | 8 |
 | promotions | 6 | 706,045,033 | 6 |
