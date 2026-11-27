@@ -1,10 +1,12 @@
 """Verify the offline study with the installed browser and Python Playwright."""
 
+import json
 import os
 from jobs import CACHE, ROOT, RESULTS, save
 
 
 def check():
+    ratings = json.loads((RESULTS / "timed-rating.json").read_text())
     tmp = CACHE / "browser"
     tmp.mkdir(exist_ok=True)
     os.environ.update(TEMP=str(tmp), TMP=str(tmp))
@@ -29,6 +31,14 @@ def check():
                 page.route("http**/*", lambda route: route.abort())
                 page.goto((ROOT / "web/index.html").as_uri())
                 page.get_by_role("heading", name="The learning curve").wait_for()
+                if page.locator("#timed").is_visible() != bool(ratings):
+                    raise ValueError("timed rating visibility disagrees with results")
+                if (
+                    ratings
+                    and str(ratings[-1]["games"])
+                    not in page.locator("#opponents").inner_text()
+                ):
+                    raise ValueError("timed rating has a different sample size")
                 if page.locator("#board .square").count() != 64:
                     raise ValueError("board did not render")
                 canvas = page.locator("#rating-plot")

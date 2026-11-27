@@ -7,6 +7,14 @@
     "rust": 4,
     "python": 4
   },
+  "g2.nn": {
+    "rust": 44,
+    "python": 44
+  },
+  "g3.nn": {
+    "rust": 29,
+    "python": 29
+  },
   "bootstrap": {
     "games_replayed": 14,
     "sha256": "b06eb19c0e23e9e7299ca30ec516d98ba504bf4528d14c711ccec87cbb61a1a1"
@@ -15,8 +23,44 @@
     "games_replayed": 23,
     "sha256": "f4e4bfb3640f2706fa43f65367312affd63394c1545644128f8ddca9fb769903"
   },
+  "learned2": {
+    "games_replayed": 90,
+    "sha256": "a44013bfcb2165b0b3254e137aeff99c421bad173b58b03f61ca779ce05a35c6"
+  },
   "random0": {
     "games_replayed": 5,
     "sha256": "a4bc566fa0161b0386350741fb7972db0ce237bbcae8f6f01e01c9bd9d4f5156"
+  },
+  "tactical1": {
+    "games_replayed": 90,
+    "sha256": "b1343f179c6f4d8fcd35d125aaf2bfefcfd55c54b2936a6d120c698bd0dd6dda"
+  },
+  "g1early-quantization": {
+    "positions": 102,
+    "mean_abs_cp": 2.2779109813264196,
+    "max_abs_cp": 9.006462889265443
+  },
+  "g2-quantization": {
+    "positions": 208,
+    "mean_abs_cp": 1.615058003821456,
+    "max_abs_cp": 5.535857905195897
+  },
+  "g3-quantization": {
+    "positions": 1099,
+    "mean_abs_cp": 0.8490845312553423,
+    "max_abs_cp": 4.35782433394597
+  },
+  "common_holdout": {
+    "source": "learned2",
+    "games": 256,
+    "positions": 766,
+    "mse": {
+      "material": 0.12027252102906802,
+      "g0": 0.584223404145714,
+      "g1early": 0.09881895464246253,
+      "g2": 0.08431579463923172,
+      "g3": 0.07961863694506476
+    },
+    "sampling": "First, middle and last distinct sample indices of each held-out game"
   }
 }

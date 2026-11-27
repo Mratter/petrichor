@@ -30,4 +30,4 @@ The archived Rust executables in results/engines are outputs of this project. Th
 
 The Lichess bridge uses Python's standard-library HTTP client and the Bot API. Its loopback test starts a local HTTP server and a real UCI engine. The owner alone can supply a bot account and start a live session. [Lichess Bot API](https://lichess-org.github.io/api/)
 
-The game viewer uses browser HTML, CSS and JavaScript. Rust computes every displayed board by replaying the recorded moves. The browser check uses the installed Python Playwright package and Microsoft Edge. Ruff from the existing shared package cache formatted the Python scripts during development. It opens a local file and blocks network requests from that page.
+The game viewer uses browser HTML, CSS and JavaScript. Rust computes every displayed board by replaying the recorded moves. The browser check uses the installed Python Playwright package and Microsoft Edge to open a local file and block network requests from that page. Ruff from the existing shared package cache formatted the Python scripts during development.

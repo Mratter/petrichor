@@ -69,6 +69,98 @@
       ],
       "pairs": 40
     },
+    "curve2": {
+      "candidate": "g2",
+      "opponent": "material",
+      "games": 80,
+      "wdl": [
+        21,
+        18,
+        41
+      ],
+      "nodes": 512,
+      "tc": null,
+      "mean": 0.375,
+      "score_interval": [
+        0.19057524955981792,
+        0.5885021898351415
+      ],
+      "elo": -88.73949984654256,
+      "interval": [
+        -251.24399315212366,
+        62.152221920724514
+      ],
+      "pairs": 40
+    },
+    "curve2q": {
+      "candidate": "g2-q",
+      "opponent": "material",
+      "games": 80,
+      "wdl": [
+        47,
+        24,
+        9
+      ],
+      "nodes": 512,
+      "tc": null,
+      "mean": 0.7375,
+      "score_interval": [
+        0.528252536940485,
+        0.8916016882025586
+      ],
+      "elo": 179.45308676329,
+      "interval": [
+        19.65280724773657,
+        366.0593454399275
+      ],
+      "pairs": 40
+    },
+    "curve3": {
+      "candidate": "g3",
+      "opponent": "material",
+      "games": 80,
+      "wdl": [
+        30,
+        12,
+        38
+      ],
+      "nodes": 512,
+      "tc": null,
+      "mean": 0.45,
+      "score_interval": [
+        0.25160053701317026,
+        0.6600358322041471
+      ],
+      "elo": -34.86007028756008,
+      "interval": [
+        -189.36876138936935,
+        115.25374737517937
+      ],
+      "pairs": 40
+    },
+    "curve3q": {
+      "candidate": "g3-q",
+      "opponent": "material",
+      "games": 80,
+      "wdl": [
+        47,
+        31,
+        2
+      ],
+      "nodes": 512,
+      "tc": null,
+      "mean": 0.78125,
+      "score_interval": [
+        0.5773408576223679,
+        0.9199460170216036
+      ],
+      "elo": 221.1367874631123,
+      "interval": [
+        54.17681021674392,
+        424.1517595615038
+      ],
+      "pairs": 40
+    },
     "delta1": {
       "candidate": "g1early",
       "opponent": "g0",
@@ -89,6 +181,52 @@
       "interval": [
         405.99435505462964,
         null
+      ],
+      "pairs": 40
+    },
+    "delta2": {
+      "candidate": "g2-q",
+      "opponent": "g1early-q",
+      "games": 80,
+      "wdl": [
+        39,
+        17,
+        24
+      ],
+      "nodes": 512,
+      "tc": null,
+      "mean": 0.59375,
+      "score_interval": [
+        0.3811262114829931,
+        0.7845603065924875
+      ],
+      "elo": 65.92409945839687,
+      "interval": [
+        -84.21330852734823,
+        224.5202438591305
+      ],
+      "pairs": 40
+    },
+    "delta3": {
+      "candidate": "g3-q",
+      "opponent": "g2-q",
+      "games": 80,
+      "wdl": [
+        37,
+        22,
+        21
+      ],
+      "nodes": 512,
+      "tc": null,
+      "mean": 0.6,
+      "score_interval": [
+        0.38713463290949707,
+        0.7895986502557721
+      ],
+      "elo": 70.43650362227247,
+      "interval": [
+        -79.80122211054443,
+        229.743150298693
       ],
       "pairs": 40
     },
@@ -114,6 +252,52 @@
         452.9644491166443
       ],
       "pairs": 40
+    },
+    "dev3-blunder": {
+      "candidate": "g3-q",
+      "opponent": "blunder8",
+      "games": 32,
+      "wdl": [
+        0,
+        0,
+        32
+      ],
+      "nodes": 2048,
+      "tc": null,
+      "mean": 0,
+      "score_interval": [
+        0,
+        0.20590721420782276
+      ],
+      "elo": null,
+      "interval": [
+        null,
+        -234.47987505038043
+      ],
+      "pairs": 16
+    },
+    "dev3-minimal": {
+      "candidate": "g3-q",
+      "opponent": "minimal041",
+      "games": 32,
+      "wdl": [
+        3,
+        4,
+        25
+      ],
+      "nodes": 2048,
+      "tc": null,
+      "mean": 0.15625,
+      "score_interval": [
+        0.015533346063477237,
+        0.47808317304056536
+      ],
+      "elo": -292.9575039291874,
+      "interval": [
+        -720.7743969270928,
+        -15.239136324790273
+      ],
+      "pairs": 16
     },
     "devblunder": {
       "candidate": "material",
@@ -160,6 +344,98 @@
         -234.47987505038043
       ],
       "pairs": 16
+    },
+    "matched0": {
+      "candidate": "g0-q",
+      "opponent": "material-q",
+      "games": 80,
+      "wdl": [
+        1,
+        0,
+        79
+      ],
+      "nodes": 512,
+      "tc": null,
+      "mean": 0.0125,
+      "score_interval": [
+        2.8928140652514914e-06,
+        0.12651782911252718
+      ],
+      "elo": -759.0508365161766,
+      "interval": [
+        -2215.471289306539,
+        -335.64092537351615
+      ],
+      "pairs": 40
+    },
+    "matched1": {
+      "candidate": "g1early-q",
+      "opponent": "material-q",
+      "games": 80,
+      "wdl": [
+        13,
+        40,
+        27
+      ],
+      "nodes": 512,
+      "tc": null,
+      "mean": 0.4125,
+      "score_interval": [
+        0.2205102858675636,
+        0.624849772419965
+      ],
+      "elo": -61.43356722313202,
+      "interval": [
+        -219.35261459999845,
+        88.62816069461729
+      ],
+      "pairs": 40
+    },
+    "matched2": {
+      "candidate": "g2-q",
+      "opponent": "material-q",
+      "games": 80,
+      "wdl": [
+        11,
+        35,
+        34
+      ],
+      "nodes": 512,
+      "tc": null,
+      "mean": 0.35625,
+      "score_interval": [
+        0.17605720199992653,
+        0.5698754357538259
+      ],
+      "elo": -102.78494761307233,
+      "interval": [
+        -268.0973065787754,
+        48.874276656577024
+      ],
+      "pairs": 40
+    },
+    "matched3": {
+      "candidate": "g3-q",
+      "opponent": "material-q",
+      "games": 80,
+      "wdl": [
+        20,
+        41,
+        19
+      ],
+      "nodes": 512,
+      "tc": null,
+      "mean": 0.50625,
+      "score_interval": [
+        0.30033479588454964,
+        0.7107105393256115
+      ],
+      "elo": 4.343171035283314,
+      "interval": [
+        -146.9138499473453,
+        156.14405757717225
+      ],
+      "pairs": 40
     }
   },
   "gates": {
@@ -171,6 +447,28 @@
       "decision": "accept",
       "candidate": "g1early",
       "opponent": "g0",
+      "nodes": 512,
+      "sprt": 35
+    },
+    "gate2": {
+      "games": 292,
+      "llr": 3.1,
+      "lo": -2.94,
+      "hi": 2.94,
+      "decision": "accept",
+      "candidate": "g2-q",
+      "opponent": "g1early-q",
+      "nodes": 512,
+      "sprt": 35
+    },
+    "gate3": {
+      "games": 106,
+      "llr": 2.95,
+      "lo": -2.94,
+      "hi": 2.94,
+      "decision": "accept",
+      "candidate": "g3-q",
+      "opponent": "g2-q",
       "nodes": 512,
       "sprt": 35
     },
@@ -214,6 +512,14 @@
       "games_per_hour": 55977,
       "workers": 3
     },
+    "learned2": {
+      "games": 2048,
+      "samples": 61062,
+      "mates": 1724,
+      "capped": 43,
+      "games_per_hour": 26228,
+      "workers": 2
+    },
     "random0": {
       "games": 96,
       "samples": 4169,
@@ -221,6 +527,18 @@
       "capped": 17,
       "games_per_hour": 38877,
       "workers": 2
+    },
+    "tactical1": {
+      "games": 2048,
+      "samples": 67253,
+      "mates": 1646,
+      "capped": 96,
+      "games_per_hour": 24759,
+      "workers": 2
     }
+  },
+  "totals": {
+    "games": 5024,
+    "samples": 160901
   }
 }

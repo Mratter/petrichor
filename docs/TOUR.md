@@ -28,7 +28,18 @@ The trainer expresses targets from White's perspective. It compresses the search
 
 ## Which changes earned a place
 
-The random network, material baseline and each learned checkpoint face paired openings at a fixed node budget. Fixed-length rows against material trace the learning curve. The separate SPRTs decide promotion. The fixed-length head-to-head rows estimate the size of accepted changes independently of the stopping decision. An undefeated or scoreless player can have only a one-sided bound in a small match. The live table holds the measured differences, confidence intervals, test bounds and raw game counts. [Change ledger](../RESULTS.md) · [Frozen gate games](../results/matches/)
+The learning curve has two series. In one, both players stop at the nominal search horizon. In the other, both can search tactical continuations. Each generation plays the same material evaluator on the same paired openings at a fixed node budget. Separate SPRTs decide promotion. The fixed-length head-to-head matches below estimate the size of accepted changes independently of the stopping decision. A player that wins or loses every game has only a one-sided bound. [Change ledger](../RESULTS.md) · [Frozen gate games](../results/matches/)
+
+<!-- measured:start -->
+
+| Player | Opponent | Nodes per move | Games | Elo difference [95% interval] |
+|---|---|---:|---:|---|
+| Generation one | Random weights | 512 | 80 | unbounded [406, +∞] |
+| Generation two + quiescence | Generation one + quiescence | 512 | 80 | 66 [-84, 225] |
+| Generation three + quiescence | Generation two + quiescence | 512 | 80 | 70 [-80, 230] |
+| Generation one + quiescence | Generation one | 512 | 80 | 241 [70, 453] |
+
+<!-- measured:end -->
 
 Timed games answer the hardware-dependent question. Each reference has an official executable and a frozen rating-list row. Both colors play the same opening. High-load pairs are discarded as a unit. The calibration fits one rating against the whole field. Changing hardware or clock speed may shift it, and a local calibration cannot confer an official list rating. [Rating fit](../scripts/headline.py) · [Reference rows](../results/rating-anchors.json)
 

@@ -1,6 +1,6 @@
 # Progress
 
-The engine now plays through UCI with an embedded self-play network. The first learned weights passed the paired gate against random weights. A second gate accepted quiescence on the learned weights. The fixed-length matches and their uncertainty are in [the results](RESULTS.md). The public-scale estimate needs a complete load-qualified gauntlet.
+Generation three is the release. All three learned generations passed their promotion tests, as did quiescence on the first learned network. The shipping defaults reproduced the tested player's best moves and search iterations on the release probes. The [results](RESULTS.md) separate weights-only games from games with quiescence. The remaining measurement is the final load-qualified rating against published engines.
 
 The starting position matched depth eight. The remaining middlegame worker was stopped to free its core. Its partial branches are in the local perft checkpoint. The deep tables identify the frozen binary that did that work. The owner accepted the full EPD suite as the rules evidence and closed further deep-perft work.
 
@@ -8,24 +8,24 @@ The starting position matched depth eight. The remaining middlegame worker was s
 
 All launches below use the project's Windows detached launcher. It closes inherited handles, connects stdin to the null device and sends stdout and stderr to the named log. Run commands from the repository root. Use `Get-Content .cache/<job>.log -Tail 6` to inspect them. Locks prevent duplicate writers. The expensive work uses frozen inputs.
 
-- `train2` fits the second generation. The trainer reads the GPU's free memory and utilization before each epoch, saves the optimizer and weights together, and releases its tensors between epochs. The Torch interpreter is an existing installation used read-only.
-- The three `timed1-*` jobs test the accepted first network with quiescence. Each game uses the same fixed clock. Each opponent sees the same sampled openings and plays both colors. The driver discards a whole pair on high load. The pair files in `results/matches` contain the accepted CPU readings and PGNs. Rejected readings are under `.cache/match-*/discarded.ndjson`.
-- `delta1` and `deltaq` independently measure the first accepted changes at a fixed sample size. They exit when their planned pairs finish.
-- The two bootstrap datasets and the first learned self-play dataset are complete. The logs are `bootstrap`, `randomgames` and `learn1`. The later epochs of the first fit were stopped after the early checkpoint passed its gate. The GPU budget went to games from the learned policy and its successor's training.
+- The only long-running job is the final timed gauntlet, named `headline`. Its driver plays one game at a time, repeats a whole pair if CPU load is high and rotates through the least-tested opponents. Accepted pairs with PGNs and CPU samples live in the `results/matches/headline-*` directories. Rejected CPU samples are saved in the worker's cache and imported when the results are regenerated.
+- Generation one and two have partial timed runs because their successors passed independent node-limited gates. Those games stay with the players that played them. They do not contribute to the final estimate.
+- GPU training and self-play finished. The deeper corpora each have one indexed archive. Duplicate working shards were removed after a byte-for-byte comparison with the archive. The earlier datasets remain inputs to the measured training history.
+- The fixed-node development gauntlets have their own raw games. Fastchess, the self-play generator and the training loop all use local processes. The Lichess test uses only the loopback interface.
 
 ## Check and resume
 
 Run `./scripts/check.ps1` to build the engine and regenerate the evidence. The local Rust build stays offline. Cached archives supply the official match equipment. There were no downloads over 20 MB this session. The CUDA runtime and browser were already on disk.
 
 ```powershell
-$torchPython = 'E:/Alireza/sol-gpu-runtime/questions/Scripts/python.exe'
-python -B scripts/jobs.py train2 $torchPython -B scripts/train.py g2 g1early bootstrap learned1 --epochs 4 --seed 12802
-python -B scripts/jobs.py timed1-minimal python -B scripts/matches.py timed1-minimal g1early-q minimal02 --tc 10+0.1 --pairs 24 --seed 712530
-python -B scripts/jobs.py timed1-blunder python -B scripts/matches.py timed1-blunder g1early-q blunder5 --tc 10+0.1 --pairs 24 --seed 712530
-python -B scripts/jobs.py timed1-weiss python -B scripts/matches.py timed1-weiss g1early-q weiss08 --tc 10+0.1 --pairs 24 --seed 712530
+python -B scripts/jobs.py headline python -B scripts/gauntlet.py headline g3-q
+Get-Content .cache/headline.log -Tail 6
+Get-ChildItem results/matches/headline-* -Directory | ForEach-Object { "$($_.Name) $(@(Get-ChildItem $_.FullName -Filter '0*.json').Count) pairs" }
 ```
 
-The second generation starts from the committed early weights. The training receipt pins the corpus by the hash of its ordered game shards. A missing training checkpoint starts that fit from its recorded parent. A missing local match cache can be rebuilt from the frozen Rust executables, exported networks and pinned official releases. Each fixed-size job commits an opening pair atomically. SPRT uses Fastchess's pair checkpoint and keeps the PGN prefix included in its saved statistics.
+For the final training and gate driver, launch `python -B scripts/jobs.py finalgen python -B scripts/final_generation.py E:/Alireza/sol-gpu-runtime/questions/Scripts/python.exe`. It reads complete corpora, restores an interrupted fit from its CPU checkpoint and resumes paired matches. The committed weights and PGNs suffice to regenerate the results without a GPU. The source corpus hashes and optimizer schedule are recorded in the model receipts. The CUDA runtime was reused read-only from the path in this command.
+
+A missing match cache can be rebuilt from the frozen Rust executables, exported networks and pinned official releases. Each fixed-size job commits an opening pair atomically. SPRT uses Fastchess's pair checkpoint and keeps the PGN prefix included in its saved statistics.
 
 To reproduce a generation, use the label, model, seed, game count and node budget from its `plan.json`. For example, the learned-policy generation used the following command.
 
@@ -35,7 +35,7 @@ python -B scripts/jobs.py learn1 python -B scripts/generate.py learned1 results/
 
 ## Decisions and dead ends
 
-The random evaluator lost every fixed-budget baseline game. Report its one-sided upper limit. A finite point estimate would require evidence of some score. Compare all generations against the same material opponent, then use independent openings for promotion decisions.
+The random evaluator lost every baseline game with quiescence off. The curve gives its one-sided upper limit. A second series keeps quiescence on for both players, including material. Generation three finished close to even with material under that control. The separate comparison against material with quiescence off includes the effect of search. All series use the same paired openings. Promotion schedules use their own seeds.
 
 Fastchess caught MinimalChess emitting an uppercase promotion letter. Its first interrupted development run is retained under `devmaterial`. The replacement run uses the official executable behind a spelling adapter. The adapter lowercases only the bestmove line. The node-limited rig uses MinimalChess 0.4.1 and Blunder 8.5.5. Older releases exceeded their node limits in the probes and are used only with clocks.
 
@@ -45,7 +45,6 @@ The Lichess bridge completed its authenticated loopback mock. There is no online
 
 ## Next three steps
 
-1. Finish the second GPU fit, run its paired gate against the accepted model, and measure its point on the learning curve.
-2. Finish the timed gauntlet on the final accepted version during low CPU load. Report the fitted rating, interval, conditions and opponents together.
-3. Rebuild the results, check the offline replay in a browser and record the final checkpoint.
-
+1. Finish all planned low-load opening pairs against MinimalChess, Blunder and Weiss.
+2. Fit the frozen CCRL Blitz anchors and publish the conditional interval, anchor sensitivity and load readings.
+3. Run the full checks on the release and commit the final results. Account creation and live Lichess play remain owner decisions.

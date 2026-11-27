@@ -137,6 +137,10 @@ def change_table(rows):
     return table
 
 
+def curve_point(label):
+    return re.fullmatch(r"(curve|matched)\d+", label) is not None
+
+
 def report():
     lines = [
         "## Playing strength",
@@ -184,7 +188,7 @@ def report():
         lines.append(
             f"| {name(row['candidate'])} | {name(row['opponent'])} | {budget} | {row['games']} | {wdl} | {display(row)} |"
         )
-        if folder.name.startswith("curve"):
+        if curve_point(folder.name):
             useful = [(t, b) for t, b in games if game_score(t, row["candidate"]) == 1]
             tags, body = min(useful or games, key=lambda g: len(g[1]))
             moves = [m for m in body if re.fullmatch("[a-h][1-8][a-h][1-8][nbrq]?", m)]
@@ -261,30 +265,70 @@ def report():
         f"The distinct corpora contain {totals['games']:,} self-play games and "
         f"{totals['samples']:,} sampled positions. Reusing a corpus in a later fit counts it once here.",
     ]
+    audit = RESULTS / "training-audit.json"
+    probe = (
+        json.loads(audit.read_text()).get("common_holdout") if audit.exists() else None
+    )
+    if probe:
+        lines += [
+            "",
+            "### Predicting the same held-out positions",
+            "",
+            f"Every evaluator below scored the same {probe['positions']} positions from {probe['games']} held-out "
+            f"games in the {probe['source']} corpus. The audit takes the first, middle and last available "
+            "sample of each game and compares the engine's prediction with the self-play training target. "
+            "Lower mean squared error indicates a closer fit. The promotion tests use game scores.",
+            "",
+            "| Evaluator | Mean squared error |",
+            "|---|---:|",
+            *(f"| {name(k)} | {v:.4f} |" for k, v in probe["mse"].items()),
+        ]
     summary = dict(matches=fixed_rows, gates=gates, datasets=datasets, totals=totals)
     save(RESULTS / "strength.json", summary)
     site = ROOT / "web"
     site.mkdir(exist_ok=True)
     curve = [
         dict(title=name(r["candidate"]), **r)
-        for k, r in fixed_rows.items()
-        if k.startswith("curve")
+        for k, r in sorted(
+            fixed_rows.items(),
+            key=lambda item: (item[1]["candidate"][:2], item[1]["candidate"]),
+        )
+        if curve_point(k)
     ]
-    (site / "data.js").write_text(
-        "const study = "
-        + json.dumps(dict(curve=curve, games=replays), ensure_ascii=True)
-        + ";\n"
-    )
     from headline import build
 
     timed = build(manifests)
+    ratings = json.loads((RESULTS / "timed-rating.json").read_text())
+    for rating in ratings:
+        rating["opponents"] = [name(label) for label in rating["opponents"]]
+    (site / "data.js").write_text(
+        "const study = "
+        + json.dumps(
+            dict(curve=curve, games=replays, ratings=ratings), ensure_ascii=True
+        )
+        + ";\n"
+    )
     readme = [
         "## Measured strength",
         "",
         *timed[2:],
         "",
-        *change_table(r for k, r in fixed_rows.items() if k.startswith("curve")),
+        "Both players use the same search within each row. Each generation faces a material counter with quiescence switched on or off for both sides.",
+        "",
+        *change_table(curve),
     ]
+    if "matched3" in fixed_rows and "curve3q" in fixed_rows:
+        equal = fixed_rows["matched3"]
+        simple = fixed_rows["curve3q"]
+        readme += [
+            "",
+            f"At {equal['nodes']} nodes per move, generation three scored {display(equal)} Elo "
+            f"against material when both searched tactical continuations. Against material with "
+            f"those continuations disabled, the same release scored {display(simple)} Elo "
+            f"({simple['games']} games per comparison).",
+        ]
+        if equal["interval"][0] < 0 < equal["interval"][1]:
+            readme[-1] += " The matched-search interval spans zero."
     update_block(ROOT / "README.md", readme)
     update_block(
         ROOT / "docs/TOUR.md",

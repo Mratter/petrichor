@@ -11,18 +11,15 @@ h2{font-size:clamp(2rem,4vw,3rem);margin:0 0 1rem}
 .kicker{color:var(--accent);font-weight:bold}
 section{padding:2.5rem 0;border-bottom:1px solid var(--rule)}
 #curve{margin-top:1.5rem}
-.chart-row{display:grid;grid-template-columns:minmax(8rem,1.1fr) minmax(9rem,2fr) minmax(8rem,1fr);gap:1rem;align-items:center;margin:.9rem 0}
-.track{position:relative;height:1.3rem;border-bottom:1px solid var(--rule);background:linear-gradient(90deg,transparent 49.7%,#a9afa4 49.7%,#a9afa4 50%,transparent 50%)}
-.interval{background:var(--green);height:3px;position:absolute;top:48%}
-.mark{position:absolute;width:.7rem;height:.7rem;border-radius:50%;background:var(--accent);top:calc(48% - .27rem);transform:translateX(-50%)}
+.chart-row{display:grid;grid-template-columns:minmax(8rem,1.3fr) minmax(9rem,1.2fr) minmax(8rem,1fr);gap:1rem;align-items:center;margin:.9rem 0}
 .metric{font-family:"IBM Plex Mono",Consolas,monospace;font-size:.86rem}
 .replay{display:grid;grid-template-columns:1fr 1.25fr;gap:3rem}
 .replay p{max-width:36ch}
 label{display:block;font-weight:bold}
 select,button{font:inherit;background:var(--paper);color:var(--ink);border:1px solid var(--rule);padding:.5rem}
 select{max-width:100%}
-#board{display:grid;grid-template-columns:repeat(8,1fr);aspect-ratio:1;border:1px solid var(--ink)}
-.square{display:grid;place-items:center;position:relative;line-height:1;font:clamp(1.45rem,4.7vw,3rem)/1 "Segoe UI Symbol","DejaVu Sans",serif;background:#dfddc6}
+#board{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));grid-template-rows:repeat(8,minmax(0,1fr));aspect-ratio:1;border:1px solid var(--ink)}
+.square{min-height:0;display:grid;place-items:center;position:relative;line-height:1;font:clamp(1.45rem,4.7vw,3rem)/1 "Segoe UI Symbol","DejaVu Sans",serif;background:#dfddc6}
 .dark{background:#819584}
 .square small{position:absolute;bottom:2px;left:3px;font:9px/1 Arial;color:#192920}
 .square.last{box-shadow:inset 0 0 0 3px #c6943c}
@@ -32,3 +29,5 @@ a{color:var(--green)}footer{margin-top:1.2rem}
 @media(max-width:650px){main{padding-top:1.5rem}.replay{grid-template-columns:1fr;gap:1rem}.chart-row{grid-template-columns:1.1fr 1fr;gap:.3rem}.metric{grid-column:1/-1}.square{font-size:clamp(1.9rem,8vw,3rem)}}
 
 .replay > div {min-width:0} select {width:100%}
+#rating-plot{display:block;width:100%;height:260px;margin-top:1.5rem}
+.legend{display:flex;gap:1.4rem;font-size:.85rem}.legend span:before{content:"";display:inline-block;width:1.1rem;height:3px;background:var(--green);margin-right:.4rem;vertical-align:middle}.legend span+span:before{background:var(--accent)}

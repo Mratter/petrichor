@@ -1,0 +1,172 @@
+{
+  "curve0": {
+    "games_replayed": 80,
+    "rules_terminal": 80,
+    "clock_endings": 0
+  },
+  "curve1": {
+    "games_replayed": 80,
+    "rules_terminal": 80,
+    "clock_endings": 0
+  },
+  "curve1q": {
+    "games_replayed": 80,
+    "rules_terminal": 80,
+    "clock_endings": 0
+  },
+  "curve2": {
+    "games_replayed": 80,
+    "rules_terminal": 80,
+    "clock_endings": 0
+  },
+  "curve2q": {
+    "games_replayed": 80,
+    "rules_terminal": 80,
+    "clock_endings": 0
+  },
+  "curve3": {
+    "games_replayed": 80,
+    "rules_terminal": 80,
+    "clock_endings": 0
+  },
+  "curve3q": {
+    "games_replayed": 80,
+    "rules_terminal": 80,
+    "clock_endings": 0
+  },
+  "delta1": {
+    "games_replayed": 80,
+    "rules_terminal": 80,
+    "clock_endings": 0
+  },
+  "delta2": {
+    "games_replayed": 80,
+    "rules_terminal": 80,
+    "clock_endings": 0
+  },
+  "delta3": {
+    "games_replayed": 80,
+    "rules_terminal": 80,
+    "clock_endings": 0
+  },
+  "deltaq": {
+    "games_replayed": 80,
+    "rules_terminal": 80,
+    "clock_endings": 0
+  },
+  "dev3-blunder": {
+    "games_replayed": 32,
+    "rules_terminal": 32,
+    "clock_endings": 0
+  },
+  "dev3-minimal": {
+    "games_replayed": 32,
+    "rules_terminal": 32,
+    "clock_endings": 0
+  },
+  "devblunder": {
+    "games_replayed": 32,
+    "rules_terminal": 32,
+    "clock_endings": 0
+  },
+  "devmaterial": {
+    "games_replayed": 2,
+    "rules_terminal": 2,
+    "clock_endings": 0
+  },
+  "devminimal": {
+    "games_replayed": 32,
+    "rules_terminal": 32,
+    "clock_endings": 0
+  },
+  "gate1": {
+    "games_replayed": 62,
+    "rules_terminal": 62,
+    "clock_endings": 0
+  },
+  "gate2": {
+    "games_replayed": 292,
+    "rules_terminal": 292,
+    "clock_endings": 0
+  },
+  "gate3": {
+    "games_replayed": 106,
+    "rules_terminal": 106,
+    "clock_endings": 0
+  },
+  "gateq1": {
+    "games_replayed": 62,
+    "rules_terminal": 62,
+    "clock_endings": 0
+  },
+  "headline-blunder": {
+    "games_replayed": 16,
+    "rules_terminal": 16,
+    "clock_endings": 0
+  },
+  "headline-minimal": {
+    "games_replayed": 16,
+    "rules_terminal": 16,
+    "clock_endings": 0
+  },
+  "headline-weiss": {
+    "games_replayed": 14,
+    "rules_terminal": 14,
+    "clock_endings": 0
+  },
+  "matched0": {
+    "games_replayed": 80,
+    "rules_terminal": 80,
+    "clock_endings": 0
+  },
+  "matched1": {
+    "games_replayed": 80,
+    "rules_terminal": 80,
+    "clock_endings": 0
+  },
+  "matched2": {
+    "games_replayed": 80,
+    "rules_terminal": 80,
+    "clock_endings": 0
+  },
+  "matched3": {
+    "games_replayed": 80,
+    "rules_terminal": 80,
+    "clock_endings": 0
+  },
+  "q-material": {
+    "games_replayed": 62,
+    "rules_terminal": 62,
+    "clock_endings": 0
+  },
+  "timed1-blunder": {
+    "games_replayed": 0,
+    "rules_terminal": 0,
+    "clock_endings": 0
+  },
+  "timed1-minimal": {
+    "games_replayed": 2,
+    "rules_terminal": 2,
+    "clock_endings": 0
+  },
+  "timed1-weiss": {
+    "games_replayed": 6,
+    "rules_terminal": 6,
+    "clock_endings": 0
+  },
+  "timed2-blunder": {
+    "games_replayed": 6,
+    "rules_terminal": 6,
+    "clock_endings": 0
+  },
+  "timed2-minimal": {
+    "games_replayed": 6,
+    "rules_terminal": 6,
+    "clock_endings": 0
+  },
+  "timed2-weiss": {
+    "games_replayed": 6,
+    "rules_terminal": 6,
+    "clock_endings": 0
+  }
+}

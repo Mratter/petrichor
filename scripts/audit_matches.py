@@ -19,6 +19,7 @@ def check():
             raise ValueError("book changed")
         schedule = random.Random(plan["seed"]).sample(range(len(book)), plan["pairs"])
         pairs = []
+        timed_finishes = {}
         if plan["sprt"]:
             pgn = folder / "games.pgn.gz"
             if not pgn.exists():
@@ -31,6 +32,15 @@ def check():
                 row = json.loads(file.read_text())
                 if row["opening_index"] != schedule[i]:
                     raise ValueError("scheduled opening mismatch")
+                if plan["tc"]:
+                    finishes = re.findall(
+                        r"^Finished game \d+ \(.+?\): (\S+) \{([^}]+)\}",
+                        row["runner"],
+                        re.M,
+                    )
+                    if len(finishes) != 2:
+                        raise ValueError(f"missing timed referee records in {file}")
+                    timed_finishes[i] = finishes
                 pairs.append((i, read_games(row["pgn"])))
         lines = []
         declared = []
@@ -40,7 +50,7 @@ def check():
                 plan["opponent"],
             }:
                 raise ValueError("invalid color-swap pair")
-            for tags, body in games:
+            for color_order, (tags, body) in enumerate(games):
                 if tags["FEN"] != book[schedule[i]]:
                     raise ValueError(
                         f"referee opened from a different position in {folder.name}"
@@ -49,19 +59,30 @@ def check():
                     m for m in body if re.fullmatch(r"[a-h][1-8][a-h][1-8][nbrq]?", m)
                 ]
                 lines.append(tags["FEN"] + "\t" + " ".join(moves))
-                declared.append(tags["Result"])
+                result = tags["Result"]
+                reason = None
+                if plan["tc"]:
+                    runner_result, reason = timed_finishes[i][color_order]
+                    if runner_result != result:
+                        raise ValueError(f"PGN and referee disagree in {folder.name}")
+                declared.append((result, reason))
         ends = subprocess.check_output(
             [ENGINE, "verify-games"], text=True, input="\n".join(lines)
         ).splitlines()
-        for end, expected in zip(ends, declared, strict=True):
-            if end != expected and not (end == "ongoing" and plan["tc"]):
+        for end, (expected, reason) in zip(ends, declared, strict=True):
+            if end == "ongoing" and reason in (
+                "White loses on time",
+                "Black loses on time",
+            ):
+                end = "0-1" if reason.startswith("White") else "1-0"
+            if end != expected:
                 raise ValueError(
                     f"{folder.name}: referee reported {expected}, board gave {end}"
                 )
         evidence[folder.name] = dict(
             games_replayed=len(ends),
             rules_terminal=len(ends) - ends.count("ongoing"),
-            clock_or_other_endings=ends.count("ongoing"),
+            clock_endings=ends.count("ongoing"),
         )
     save(RESULTS / "match-audit.json", evidence)
 

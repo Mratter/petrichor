@@ -3,6 +3,7 @@
 import gzip
 import hashlib
 import json
+import math
 import struct
 import statistics
 import subprocess
@@ -39,6 +40,8 @@ def check():
     evidence = {}
     fingerprints = {}
     held_out = {}
+    probe = []
+    probe_games = 0
     seeds = set()
     verify_fen = "5rk1/3p1p2/1p2p1p1/p1n1P2p/2P2P2/P1N1K1P1/7P/3R4 b - - 4 37"
     features = active(
@@ -66,6 +69,16 @@ def check():
             seeds.add(g["seed"])
             if g["seed"] % 8 == 0:
                 held_out[folder.name].extend(row[2] for row in g["samples"][:2])
+                if folder.name == "learned2" and g["samples"]:
+                    probe_games += 1
+                    n = len(g["samples"])
+                    for i in sorted({0, n // 2, n - 1}):
+                        _, cp, features = g["samples"][i]
+                        weight = 0 if g["reason"] == "truncated" else 0.35
+                        target = (1 - weight) * math.tanh(cp / 400) + weight * g[
+                            "result"
+                        ]
+                        probe.append((target, features))
             if idx == 0:
                 net = (
                     "material"
@@ -122,6 +135,32 @@ def check():
         for label, sha in model.get("data", {}).items():
             if fingerprints.get(label) != sha:
                 raise ValueError(f"training input changed for {path.name}")
+    if probe:
+        losses = {}
+        for player in ("material", "g0", "g1early", "g2", "g3"):
+            if player == "material":
+                costs = (100, 320, 330, 500, 900, 0)
+                cp = [
+                    sum(costs[f // 64 % 6] * (1 if f < 384 else -1) for f in features)
+                    for _, features in probe
+                ]
+            else:
+                nn = RESULTS / "models" / (player + ".nn")
+                if not nn.exists():
+                    continue
+                vals = struct.unpack("<" + "h" * (770 * 16), nn.read_bytes()[8:])
+                cp = [int(value(vals, features, 256)) for _, features in probe]
+            losses[player] = statistics.mean(
+                (math.tanh(score / 400) - target) ** 2
+                for score, (target, _) in zip(cp, probe, strict=True)
+            )
+        evidence["common_holdout"] = dict(
+            source="learned2",
+            games=probe_games,
+            positions=len(probe),
+            mse=losses,
+            sampling="First, middle and last distinct sample indices of each held-out game",
+        )
     save(RESULTS / "training-audit.json", evidence)
 
 

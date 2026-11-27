@@ -3,14 +3,14 @@
   "cases": [
     {
       "width": 1100,
-      "games": 3,
-      "curve_points": 3,
+      "games": 8,
+      "curve_points": 8,
       "errors": []
     },
     {
       "width": 375,
-      "games": 3,
-      "curve_points": 3,
+      "games": 8,
+      "curve_points": 8,
       "errors": []
     }
   ]
