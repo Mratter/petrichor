@@ -1,0 +1,22 @@
+{
+  "candidate": "g0",
+  "opponent": "material",
+  "pairs": 40,
+  "seed": 79231,
+  "nodes": 512,
+  "tc": null,
+  "opening_sha256": "dc91f225bc93e7ec091095bf8264595da33d36b9d3ac97ddd2dd54bc3a094fa4",
+  "runner_sha256": "a7aa6762058e1f699809e9f3d1a35b609e90dbb2c3dde32d99099d641780eb9b",
+  "sprt": null,
+  "cpu_max_mean": null,
+  "cpu_max_sample": null,
+  "engines": [
+    "-engine",
+    "cmd=E:\\Flagships\\chess\\.cache\\fbd57f5a959bd874ad468d007bbef60055d45c6eb6a4a081873596d395a791af.exe",
+    "name=g0",
+    "option.EvalFile=E:\\Flagships\\chess\\.cache\\88032a7008b08d9ee0eb64790c6b3c97941445136d41b69f48f564878cf69b7b.nn",
+    "-engine",
+    "cmd=E:\\Flagships\\chess\\.cache\\fbd57f5a959bd874ad468d007bbef60055d45c6eb6a4a081873596d395a791af.exe",
+    "name=material"
+  ]
+}

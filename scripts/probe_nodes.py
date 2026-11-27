@@ -9,7 +9,7 @@ import time
 def probe(tool: Path, budget: int | None = None):
     env = dict(os.environ, DOTNET_BUNDLE_EXTRACT_BASE_DIR=str(tool.parent / "dotnet"))
     with subprocess.Popen([tool], cwd=tool.parent, stdin=subprocess.PIPE, stdout=subprocess.PIPE,
-                          stderr=subprocess.DEVNULL, text=True, env=env) as engine:
+                          stderr=subprocess.DEVNULL, text=True, env=env, creationflags=subprocess.CREATE_NO_WINDOW) as engine:
         output = Queue()
 
         def read():
@@ -33,7 +33,7 @@ def probe(tool: Path, budget: int | None = None):
             handshake = []
             for command, expected in [("uci", "uciok"), ("isready", "readyok")]:
                 send(command)
-                deadline = time.monotonic() + 15
+                deadline = time.monotonic() + 60
                 while True:
                     reply = line_before(deadline)
                     if reply.startswith("id name ") or reply == expected:

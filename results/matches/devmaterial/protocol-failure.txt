@@ -1,0 +1,16 @@
+Started game 1 of 2 (material vs minimal041)
+Finished game 1 (material vs minimal041): 0-1 {Black mates}
+Started game 2 of 2 (minimal041 vs material)
+Warning; Move does not match uci move format, lowercase and 4/5 chars. Move c7c8Q played by minimal041
+Warning; Illegal move c7c8Q played by minimal041
+Finished game 2 (minimal041 vs material): 0-1 {White makes an illegal move}
+--------------------------------------------------
+Results of material vs minimal041 (2048 nodes, NULL, NULL, selected.epd):
+Elo: -0.00 +/- 0.00, nElo: -nan +/- -nan
+LOS: -nan %, DrawRatio: 100.00 %, PairsRatio: -nan
+Games: 2, Wins: 1, Losses: 1, Draws: 0, Points: 1.0 (50.00 %)
+Ptnml(0-2): [0, 0, 1, 0, 0], WL/DD Ratio: inf
+--------------------------------------------------
+Finished match
+Total Time: 00:00:01 (hours:minutes:seconds)
+

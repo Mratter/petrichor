@@ -1,0 +1,28 @@
+{
+  "edition": "2026-11-21",
+  "list": "CCRL Blitz",
+  "source": "https://computerchess.org.uk/404/rating_list_all.html",
+  "rows": {
+    "minimal02": {
+      "name": "MinimalChess 0.2 64-bit",
+      "elo": 908,
+      "plus": 22,
+      "minus": 22,
+      "games": 1126
+    },
+    "blunder5": {
+      "name": "Blunder 5.0.0 64-bit",
+      "elo": 2016,
+      "plus": 20,
+      "minus": 20,
+      "games": 877
+    },
+    "weiss08": {
+      "name": "Weiss 0.8 64-bit",
+      "elo": 2608,
+      "plus": 17,
+      "minus": 17,
+      "games": 1096
+    }
+  }
+}

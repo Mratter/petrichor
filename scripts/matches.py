@@ -12,10 +12,10 @@ import statistics
 import subprocess
 import time
 
-from jobs import CACHE, ENGINE, RESULTS, digest, locked, save, snapshot
+from jobs import CACHE, ENGINE, RESULTS, digest, locked, save, snapshot, restore_pin
 
 EXTERNAL={"minimal041":"minimal041.exe","minimal02":"minimalchess.exe","blunder5":"blunder.exe",
-          "blunder8":"blunder8.exe","weiss07":"weiss.exe"}
+          "blunder8":"blunder8.exe","weiss07":"weiss.exe","weiss08":"weiss08.exe"}
 BOOK=CACHE/"openings.epd"
 
 
@@ -31,10 +31,11 @@ def load_since(prev,now):
 
 
 def engine_args(label):
-    exe=snapshot(CACHE/EXTERNAL[label] if label in EXTERNAL else ENGINE)
+    frozen=restore_pin("13cbfefaf045968da07cd3bbfbcf740f8e1b56aec03095f996d3162a4cc07573.exe")
+    exe=snapshot(CACHE/EXTERNAL[label]) if label in EXTERNAL else frozen
     args=["-engine",f"cmd={exe}",f"name={label}"]
     if label.startswith("minimal"):
-        relay=snapshot(ENGINE)
+        relay=frozen
         args=["-engine",f"cmd={relay}",f"args=relay {exe}",f"name={label}"]
     if label.endswith("-q"):
         label=label[:-2]
@@ -57,7 +58,7 @@ def read_games(text):
     return games
 
 
-def run(args):
+def run(args, single_pair=False):
     folder=RESULTS/"matches"/args.label
     folder.mkdir(parents=True,exist_ok=True)
     work=CACHE/("match-"+args.label)
@@ -77,11 +78,15 @@ def run(args):
     else:
         commands=engine_args(args.candidate)+engine_args(args.opponent)
         save(manifest,dict(**plan,engines=commands))
+    local=[]
     for arg in commands:
         if arg.startswith(("cmd=","option.EvalFile=")):
-            path=Path(arg.split("=",1)[1])
-            if digest(path)!=path.stem:
-                raise ValueError("engine or network changed")
+            key,value=arg.split("=",1)
+            arg=f"{key}={restore_pin(value)}"
+        elif arg.startswith("args=relay "):
+            arg="args=relay "+restore_pin(arg[11:]).as_posix()
+        local.append(arg)
+    commands=local
     base=[str(CACHE/"fastchess.exe"),*commands,"-each","tc="+(args.tc or "inf")]
     if not args.tc:
         base.append(f"nodes={args.nodes}")
@@ -167,7 +172,9 @@ def run(args):
                 print(json.dumps(dict(pair=pair,loads=loads)),file=out)
             return False
         save(dest,dict(opening_index=index,load=loads if args.tc else None,pgn=pgn.read_text(),runner=log))
-        print(f"pair {pair+1}/{args.pairs}",flush=True)
+        print(f"{args.label}: pair {pair+1}/{args.pairs}",flush=True)
+        if single_pair:
+            return True
     return True
 
 
