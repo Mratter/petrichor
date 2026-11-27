@@ -1,0 +1,41 @@
+{
+  "moves_and_results_match": true,
+  "games": [
+    {
+      "white": "material",
+      "fen": "rnbqkb1r/p1pppppp/7n/1p6/7P/7R/PPPPPPP1/RNBQKBN1 w Qkq - 0 3",
+      "result": "1-0",
+      "plies": 63
+    },
+    {
+      "white": "random",
+      "fen": "rnbqkb1r/p1pppppp/7n/1p6/7P/7R/PPPPPPP1/RNBQKBN1 w Qkq - 0 3",
+      "result": "0-1",
+      "plies": 8
+    },
+    {
+      "white": "material",
+      "fen": "rnbqkbnr/p1pp1ppp/8/1p2p3/1P6/4P3/P1PP1PPP/RNBQKBNR w KQkq - 0 3",
+      "result": "1/2-1/2",
+      "plies": 212
+    },
+    {
+      "white": "random",
+      "fen": "rnbqkbnr/p1pp1ppp/8/1p2p3/1P6/4P3/P1PP1PPP/RNBQKBNR w KQkq - 0 3",
+      "result": "0-1",
+      "plies": 14
+    },
+    {
+      "white": "material",
+      "fen": "rnbqkbnr/ppppp1p1/8/5p1p/1P6/N7/P1PPPPPP/R1BQKBNR w KQkq - 0 3",
+      "result": "1-0",
+      "plies": 531
+    },
+    {
+      "white": "random",
+      "fen": "rnbqkbnr/ppppp1p1/8/5p1p/1P6/N7/P1PPPPPP/R1BQKBNR w KQkq - 0 3",
+      "result": "0-1",
+      "plies": 460
+    }
+  ]
+}

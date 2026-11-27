@@ -2,7 +2,7 @@ import queue
 import subprocess
 import threading
 import time
-from jobs import ENGINE, RESULTS, save
+from jobs import CACHE, ENGINE, RESULTS, save
 
 
 def check():
@@ -72,6 +72,11 @@ def check():
         finally:
             send("quit")
             proc.wait(timeout=3)
+    native=subprocess.check_output([CACHE/"fastchess.exe","--compliance",ENGINE],cwd=CACHE,
+                                   text=True,stderr=subprocess.DEVNULL,timeout=90)
+    if "Engine passed all compliance checks." not in native:
+        raise AssertionError(native)
+    (RESULTS/"uci-compliance.txt").write_text(native)
     save(RESULTS/"uci.json",evidence)
 
 

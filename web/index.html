@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Self-play chess study</title><link rel="stylesheet" href="style.css">
+<script defer src="data.js"></script><script defer src="study.js"></script></head>
+<body><main>
+<header><p class="kicker">Computer chess / local experiments</p>
+<h1>What did the engine learn<br>from its own games?</h1>
+<p>A Rust search engine plays both sides. Each generation learns from those positions, then faces the same material evaluator across paired openings.</p></header>
+<section aria-labelledby="curve-heading"><h2 id="curve-heading">The learning curve</h2>
+<p id="method"></p><div id="curve"></div></section>
+<section aria-labelledby="replay-heading" class="replay"><div><h2 id="replay-heading">Game replay</h2>
+<p>Each example is the shortest win by the candidate in its baseline match, or the shortest game if it had no wins.</p>
+<label for="game">Choose a game</label><select id="game"></select>
+<p id="result"></p><p id="position" aria-live="polite"></p></div>
+<div class="viewer"><div id="board" role="img"></div><div class="controls">
+<button id="prev" aria-label="Previous move">←</button><input type="range" id="ply" min="0" value="0" aria-label="Game position"><button id="next" aria-label="Next move">→</button>
+</div></div></section><footer><a href="../RESULTS.md">Full results</a> · <a href="../docs/TOUR.md">Engine tour</a></footer></main></body></html>
+

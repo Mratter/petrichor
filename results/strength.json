@@ -1,0 +1,226 @@
+{
+  "matches": {
+    "curve0": {
+      "candidate": "g0",
+      "opponent": "material",
+      "games": 80,
+      "wdl": [
+        0,
+        0,
+        80
+      ],
+      "nodes": 512,
+      "tc": null,
+      "mean": 0,
+      "score_interval": [
+        0,
+        0.08809730287880246
+      ],
+      "elo": null,
+      "interval": [
+        null,
+        -405.99435505462964
+      ],
+      "pairs": 40
+    },
+    "curve1": {
+      "candidate": "g1early",
+      "opponent": "material",
+      "games": 80,
+      "wdl": [
+        16,
+        17,
+        47
+      ],
+      "nodes": 512,
+      "tc": null,
+      "mean": 0.30625,
+      "score_interval": [
+        0.1388965331422326,
+        0.5186329438162165
+      ],
+      "elo": -142.0507595032575,
+      "interval": [
+        -316.9455727401297,
+        12.953494084538764
+      ],
+      "pairs": 40
+    },
+    "curve1q": {
+      "candidate": "g1early-q",
+      "opponent": "material",
+      "games": 80,
+      "wdl": [
+        43,
+        25,
+        12
+      ],
+      "nodes": 512,
+      "tc": null,
+      "mean": 0.69375,
+      "score_interval": [
+        0.4813670561837835,
+        0.8611034668577673
+      ],
+      "elo": 142.05075950325747,
+      "interval": [
+        -12.95349408453878,
+        316.94557274012953
+      ],
+      "pairs": 40
+    },
+    "delta1": {
+      "candidate": "g1early",
+      "opponent": "g0",
+      "games": 80,
+      "wdl": [
+        80,
+        0,
+        0
+      ],
+      "nodes": 512,
+      "tc": null,
+      "mean": 1,
+      "score_interval": [
+        0.9119026971211975,
+        1
+      ],
+      "elo": null,
+      "interval": [
+        405.99435505462964,
+        null
+      ],
+      "pairs": 40
+    },
+    "deltaq": {
+      "candidate": "g1early-q",
+      "opponent": "g1early",
+      "games": 80,
+      "wdl": [
+        55,
+        18,
+        7
+      ],
+      "nodes": 512,
+      "tc": null,
+      "mean": 0.8,
+      "score_interval": [
+        0.5991545717980175,
+        0.9313409815098572
+      ],
+      "elo": 240.823996531185,
+      "interval": [
+        69.82477713949152,
+        452.9644491166443
+      ],
+      "pairs": 40
+    },
+    "devblunder": {
+      "candidate": "material",
+      "opponent": "blunder8",
+      "games": 32,
+      "wdl": [
+        1,
+        0,
+        31
+      ],
+      "nodes": 2048,
+      "tc": null,
+      "mean": 0.03125,
+      "score_interval": [
+        7.30115413095575e-06,
+        0.2893189761055309
+      ],
+      "elo": -596.5446775337091,
+      "interval": [
+        -2054.6421249718937,
+        -156.11911996132517
+      ],
+      "pairs": 16
+    },
+    "devminimal": {
+      "candidate": "material",
+      "opponent": "minimal041",
+      "games": 32,
+      "wdl": [
+        0,
+        0,
+        32
+      ],
+      "nodes": 2048,
+      "tc": null,
+      "mean": 0,
+      "score_interval": [
+        0,
+        0.20590721420782276
+      ],
+      "elo": null,
+      "interval": [
+        null,
+        -234.47987505038043
+      ],
+      "pairs": 16
+    }
+  },
+  "gates": {
+    "gate1": {
+      "games": 62,
+      "llr": 2.97,
+      "lo": -2.94,
+      "hi": 2.94,
+      "decision": "accept",
+      "candidate": "g1early",
+      "opponent": "g0",
+      "nodes": 512,
+      "sprt": 35
+    },
+    "gateq1": {
+      "games": 62,
+      "llr": 2.97,
+      "lo": -2.94,
+      "hi": 2.94,
+      "decision": "accept",
+      "candidate": "g1early-q",
+      "opponent": "g1early",
+      "nodes": 512,
+      "sprt": 35
+    },
+    "q-material": {
+      "games": 62,
+      "llr": 2.96,
+      "lo": -2.94,
+      "hi": 2.94,
+      "decision": "accept",
+      "candidate": "material-q",
+      "opponent": "material",
+      "nodes": 512,
+      "sprt": 35
+    }
+  },
+  "datasets": {
+    "bootstrap": {
+      "games": 320,
+      "samples": 12101,
+      "mates": 135,
+      "capped": 54,
+      "games_per_hour": 56050,
+      "workers": 3
+    },
+    "learned1": {
+      "games": 512,
+      "samples": 16316,
+      "mates": 399,
+      "capped": 30,
+      "games_per_hour": 55977,
+      "workers": 3
+    },
+    "random0": {
+      "games": 96,
+      "samples": 4169,
+      "mates": 12,
+      "capped": 17,
+      "games_per_hour": 38877,
+      "workers": 2
+    }
+  }
+}

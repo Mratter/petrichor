@@ -60,5 +60,15 @@
     "sha256": "dc91f225bc93e7ec091095bf8264595da33d36b9d3ac97ddd2dd54bc3a094fa4",
     "archive_sha256": "d816b8b97f2050ca728502f1dd84f556ee09c2e5b36527783de5930eaff39dd6",
     "positions": 40457
+  },
+  {
+    "file": "weiss08.exe",
+    "sha256": "975aebfcdd1e4075e05fa46c66846bbce83611557b46a113200310eb5436fbaf",
+    "archive_sha256": "f03ad46f8c7c395895f38e71e6f85cf27ee3d152654160c6f455536514d476d8",
+    "handshake": [
+      "id name weiss 0.8",
+      "uciok",
+      "readyok"
+    ]
   }
 ]

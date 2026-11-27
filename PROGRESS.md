@@ -1,38 +1,51 @@
 # Progress
 
-M0 is complete. M1 passes the full EngineTests EPD suite at every listed depth. The separate standard-position tables publish deeper records for the opening position and the middlegame. Those two rows are still open. The [generated results](RESULTS.md) show the highest contiguous depth verified for each position beside the highest published depth.
+The engine now plays through UCI with an embedded self-play network. The first learned weights passed the paired gate against random weights. A second gate accepted quiescence on the learned weights. The fixed-length matches and their uncertainty are in [the results](RESULTS.md). The public-scale estimate needs a complete load-qualified gauntlet.
 
-There is no rating estimate or error bar. The engine has played no rating games. Search, self-play, training and the Lichess bridge are ahead.
+The starting position matched depth eight. The remaining middlegame worker was stopped to free its core. Its partial branches are in the local perft checkpoint. The deep tables identify the frozen binary that did that work. The owner accepted the full EPD suite as the rules evidence and closed further deep-perft work.
 
-## Run the checks
+## What is running
 
-From PowerShell at the repository root, run `./scripts/check.ps1`. It finds the pinned Rust toolchain through rustup, builds offline, runs the unit tests, restores and verifies the match equipment, probes UCI node limits and checks the published perft fixtures. It regenerates the tables from measured counts. On a fresh checkout it needs the network for missing official archives. The reference binaries and opening suite live in `.cache`; the Rust engine never opens them.
+All launches below use the project's Windows detached launcher. It closes inherited handles, connects stdin to the null device and sends stdout and stderr to the named log. Run commands from the repository root. Use `Get-Content .cache/<job>.log -Tail 6` to inspect them. Locks prevent duplicate writers. The expensive work uses frozen inputs.
 
-The quick standard-position pass defaults to depth four. The EPD regression suite always covers every published depth. The check also imports completed, matching deep-run evidence. A fresh checkout can verify the committed root-move sums without the machine's cache. To repeat the direct standard pass at another depth, pass `-Depth`. Large depths can take far longer than a session.
+- `train2` fits the second generation. The trainer reads the GPU's free memory and utilization before each epoch, saves the optimizer and weights together, and releases its tensors between epochs. The Torch interpreter is an existing installation used read-only.
+- The three `timed1-*` jobs test the accepted first network with quiescence. Each game uses the same fixed clock. Each opponent sees the same sampled openings and plays both colors. The driver discards a whole pair on high load. The pair files in `results/matches` contain the accepted CPU readings and PGNs. Rejected readings are under `.cache/match-*/discarded.ndjson`.
+- `delta1` and `deltaq` independently measure the first accepted changes at a fixed sample size. They exit when their planned pairs finish.
+- The two bootstrap datasets and the first learned self-play dataset are complete. The logs are `bootstrap`, `randomgames` and `learn1`. The later epochs of the first fit were stopped after the early checkpoint passed its gate. The GPU budget went to games from the learned policy and its successor's training.
 
-## Background work
+## Check and resume
 
-One single-threaded perft worker is running the next tier, comprising the opening position at depth eight and the middlegame at depth seven. It exits after both jobs. It shares no search state with training or opponents. There are no matches or GPU jobs.
-
-Check `.cache/deep-next.log` and `.cache/deep-next.err`. The JSON file matching `.cache/perft-*.json` holds completed root moves, including moves from the current position. The worker computes a branch, writes a temporary file and replaces the checkpoint. An interruption costs at most the branch in flight. A file lock prevents two drivers from working the same queue. The worker uses its own copy of the release binary so rebuilding the project cannot change a run in progress.
-
-To resume after a reboot, run the check first, then run this command from the repository root. The command returns after starting the worker. Inspect the logs or the checkpoint after startup.
+Run `./scripts/check.ps1` to build the engine and regenerate the evidence. The local Rust build stays offline. Cached archives supply the official match equipment. There were no downloads over 20 MB this session. The CUDA runtime and browser were already on disk.
 
 ```powershell
-Start-Process -FilePath (Get-Command python.exe).Source -ArgumentList '-B','scripts/deep_perft.py','--max-nodes','300000000000' -WorkingDirectory (Get-Location).Path -WindowStyle Hidden -RedirectStandardOutput '.cache/deep-next.log' -RedirectStandardError '.cache/deep-next.err'
+$torchPython = 'E:/Alireza/sol-gpu-runtime/questions/Scripts/python.exe'
+python -B scripts/jobs.py train2 $torchPython -B scripts/train.py g2 g1early bootstrap learned1 --epochs 4 --seed 12802
+python -B scripts/jobs.py timed1-minimal python -B scripts/matches.py timed1-minimal g1early-q minimal02 --tc 10+0.1 --pairs 24 --seed 712530
+python -B scripts/jobs.py timed1-blunder python -B scripts/matches.py timed1-blunder g1early-q blunder5 --tc 10+0.1 --pairs 24 --seed 712530
+python -B scripts/jobs.py timed1-weiss python -B scripts/matches.py timed1-weiss g1early-q weiss08 --tc 10+0.1 --pairs 24 --seed 712530
 ```
 
-A missing cache starts a fresh calculation. The driver compares complete board positions when it reuses a subtree, omitting the halfmove clock because perft ignores draw claims. Its memory cache has a fixed entry limit. The maximum node count selects entire published test cases. It never truncates a count.
+The second generation starts from the committed early weights. The training receipt pins the corpus by the hash of its ordered game shards. A missing training checkpoint starts that fit from its recorded parent. A missing local match cache can be rebuilt from the frozen Rust executables, exported networks and pinned official releases. Each fixed-size job commits an opening pair atomically. SPRT uses Fastchess's pair checkpoint and keeps the PGN prefix included in its saved statistics.
+
+To reproduce a generation, use the label, model, seed, game count and node budget from its `plan.json`. For example, the learned-policy generation used the following command.
+
+```powershell
+python -B scripts/jobs.py learn1 python -B scripts/generate.py learned1 results/models/g1early.nn 30000 512 1024 --workers 3
+```
 
 ## Decisions and dead ends
 
-- The Cargo identifier is provisional. The owner can choose the displayed name when the UCI interface is added.
-- MinimalChess 0.2, Blunder 5.0.0 and Weiss 0.7 answer UCI but search past the requested node budgets. Weiss 2.0 also overshot during selection. Keep the older pins for timed testing. Use MinimalChess 0.4.1 and Blunder 8.5.5 for fixed-node development. The check records their responses in [the probe results](results/node-probes.json). The last completed iteration can report fewer nodes than the engine visited.
-- GitHub rate-limited unauthenticated release API requests. Its official release pages and asset links worked. The RoCE test site failed certificate verification. The EPD suite came from the pinned EngineTests publication.
-- The published record depths remain part of the target. The current worker has a finite ceiling so it yields the shared PC. Completing a smaller suite cannot certify those remaining rows.
+The random evaluator lost every fixed-budget baseline game. Report its one-sided upper limit. A finite point estimate would require evidence of some score. Compare all generations against the same material opponent, then use independent openings for promotion decisions.
+
+Fastchess caught MinimalChess emitting an uppercase promotion letter. Its first interrupted development run is retained under `devmaterial`. The replacement run uses the official executable behind a spelling adapter. The adapter lowercases only the bestmove line. The node-limited rig uses MinimalChess 0.4.1 and Blunder 8.5.5. Older releases exceeded their node limits in the probes and are used only with clocks.
+
+Windows interrupted two detached child self-play processes. Complete games survived. The driver now creates worker subprocesses without a console and resumes from the first missing game. The export of an intermediate trainer checkpoint uses the CPU copy of the tensors. Training itself ran on CUDA.
+
+The Lichess bridge completed its authenticated loopback mock. There is no online account, bot session or live rating.
 
 ## Next three steps
 
-1. Let the worker finish the opening and middlegame jobs. Rerun `./scripts/check.ps1` and commit the resulting deep counts.
-2. Use the recorded branch times to size another feasible perft tier. Keep outstanding record depths explicit.
-3. Build the M2 material baseline and UCI search with fixed-node and stop-command tests. Keep the first baseline binary for the learning curve.
+1. Finish the second GPU fit, run its paired gate against the accepted model, and measure its point on the learning curve.
+2. Finish the timed gauntlet on the final accepted version during low CPU load. Report the fitted rating, interval, conditions and opponents together.
+3. Rebuild the results, check the offline replay in a browser and record the final checkpoint.
+

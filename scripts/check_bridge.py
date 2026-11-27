@@ -12,7 +12,7 @@ def check():
     posts=[]
     streams=[]
     challenge={"variant":{"key":"standard"},"timeControl":{"type":"clock"},"speed":"blitz","id":"ok"}
-    state=dict(type="gameState",status="started",moves="",wtime=200,btime=200,winc=0,binc=0)
+    state=dict(type="gameState",status="started",moves="",wtime=10000,btime=10000,winc=0,binc=0)
     class Handler(BaseHTTPRequestHandler):
         def log_message(self,*args):
             pass

@@ -1,0 +1,17 @@
+{
+  "browser": "158.0.4370.45",
+  "cases": [
+    {
+      "width": 1100,
+      "games": 3,
+      "curve_points": 3,
+      "errors": []
+    },
+    {
+      "width": 375,
+      "games": 3,
+      "curve_points": 3,
+      "errors": []
+    }
+  ]
+}

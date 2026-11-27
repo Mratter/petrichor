@@ -17,3 +17,17 @@ Use the newer pinned MinimalChess and Blunder releases for fixed-node developmen
 [fixtures/perft.tsv](fixtures/perft.tsv) transcribes the six standard positions, the published mirror of the promotion position and their expected leaf totals. Each row starts at depth one. At depth zero the counter returns one for the current position. These fixtures are test inputs. [Perft Results](https://www.chessprogramming.org/Perft_Results)
 
 The additional EPD regression suite is the data file published by EngineTests. The check verifies its SHA-256 and compares every listed depth. [Pinned fixture](https://github.com/TerjeKir/EngineTests/blob/a3e8bf803ec4a97bb06ed0ff00611772a05c3b75/testfiles/perftsuite.epd)
+
+## Training and evaluation
+
+PyTorch supplies tensor operations, autograd, Adam and CUDA execution for the project-written trainer. The training receipts store its build version and each GPU epoch. The engine's inference code uses integer arithmetic in Rust. The self-play generator and training code read only project-produced positions, scores and weights. The driver queries the installed NVIDIA driver through nvidia-smi before every epoch. This PC already had the CUDA-enabled PyTorch interpreter recorded in PROGRESS.md. [Training code](scripts/train.py) · [Official PyTorch builds](https://pytorch.org/get-started/previous-versions/)
+
+Fastchess evaluates the pentanomial paired SPRT with the logistic Elo model. The fixed-length rating estimator and its opening-cluster intervals are project code. Weiss 0.8, Blunder 5.0.0 and MinimalChess 0.2 have published entries in the same edition of the CCRL Blitz list. The transcribed rows include the publisher's error bars. The MinimalChess adapter forwards the official executable's chosen move with lowercase UCI promotion spelling. [Pinned reference rows](fixtures/ccrl-blitz.tsv) · [CCRL Blitz](https://computerchess.org.uk/404/rating_list_all.html)
+
+The two archived Rust executables in results/engines are outputs of this project. The material and self-play baseline comes from commit 2756d63. The quiescence candidate and promotion adapter come from 9bfdffc. The filenames give their SHA-256 hashes. Match manifests pin both executables and networks before playing. Windows process control, locking and CPU load sampling use Python's standard library and the operating system.
+
+## Bridge and viewer
+
+The Lichess bridge uses Python's standard-library HTTP client and the Bot API. Its loopback test starts a local HTTP server and a real UCI engine. The owner alone can supply a bot account and start a live session. [Lichess Bot API](https://lichess-org.github.io/api/)
+
+The game viewer uses browser HTML, CSS and JavaScript. Rust computes every displayed board by replaying the recorded moves. The browser check uses the installed Python Playwright package and Microsoft Edge. It opens a local file and blocks network requests from that page.

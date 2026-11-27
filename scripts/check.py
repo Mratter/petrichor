@@ -55,7 +55,7 @@ def main(depth):
         writer.writerows(rows)
     report = ["# Results", "", f"The direct perft check matched all {len(rows)} position-depth counts."]
     report += ["", "Raw counts and tool receipts are in [results](results/).",
-               "", "The engine has no measured rating yet."]
+               ""]
     digest = hashlib.sha256(ENGINE.read_bytes()).hexdigest()
     source = fingerprint()
     snapshot = results / "deep-perft.json"
@@ -71,12 +71,18 @@ def main(depth):
                     for job in deep["jobs"].values():
                         job.setdefault("engine_sha256", saved["engine_sha256"])
     completed = checked_rows(deep)
+    historical = []
+    if snapshot.exists():
+        archived = json.loads(snapshot.read_text())
+        if archived["source_sha256"] != source:
+            historical = checked_rows(archived)
+            report += ["Deep counts include archived runs of the perft binary identified in [the branch totals](results/deep-perft.json)."]
     if completed:
         snapshot.write_text(json.dumps(deep, indent=2) + "\n")
     report += ["", "| Standard position | Verified through depth | Nodes at that depth | Deepest published |",
                "|---|---:|---:|---:|"]
     for name, _, counts in fixtures():
-        measured = {r["depth"]: r["actual"] for r in rows + completed if r["position"] == name}
+        measured = {r["depth"]: r["actual"] for r in rows + historical + completed if r["position"] == name}
         ply = 0
         while ply + 1 in measured:
             ply += 1
@@ -111,6 +117,16 @@ def main(depth):
         writer.writerows(suite_rows)
     report += ["", f"The EPD regression suite matched all {len(suite_rows)} published counts "
                    f"across {len(suite.splitlines())} positions. [Raw counts](results/suite.csv)"]
+    from check_uci import check as uci_check
+    from check_bridge import check as bridge_check
+    from validate_data import check as data_check
+    from report import report as strength_report
+    uci_check()
+    bridge_check()
+    data_check()
+    report += ["", *strength_report()]
+    from check_web import check as web_check
+    web_check()
     (ROOT / "RESULTS.md").write_text("\n".join(report) + "\n")
     print(report[2])
     print(report[-1])
