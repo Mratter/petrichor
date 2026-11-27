@@ -1,0 +1,23 @@
+{
+  "candidate": "g3-q",
+  "opponent": "blunder5",
+  "pairs": 24,
+  "seed": 712530,
+  "nodes": null,
+  "tc": "10+0.1",
+  "opening_sha256": "dc91f225bc93e7ec091095bf8264595da33d36b9d3ac97ddd2dd54bc3a094fa4",
+  "runner_sha256": "a7aa6762058e1f699809e9f3d1a35b609e90dbb2c3dde32d99099d641780eb9b",
+  "sprt": null,
+  "cpu_max_mean": 30,
+  "cpu_max_sample": 55,
+  "engines": [
+    "-engine",
+    "cmd=E:\\Flagships\\chess\\.cache\\13cbfefaf045968da07cd3bbfbcf740f8e1b56aec03095f996d3162a4cc07573.exe",
+    "name=g3-q",
+    "option.Quiescence=true",
+    "option.EvalFile=E:\\Flagships\\chess\\.cache\\7033300a67329ce11c52ee05e9863013f68185f74ff84f92b07dca5ecc8c2afa.nn",
+    "-engine",
+    "cmd=E:\\Flagships\\chess\\.cache\\715d196e0bb1cb04be8693c97c3f1680a8b16a8e2e9e7a74cda16c008e0ae923.exe",
+    "name=blunder5"
+  ]
+}

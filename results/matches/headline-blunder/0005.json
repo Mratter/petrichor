@@ -1,0 +1,32 @@
+{
+  "opening_index": 26128,
+  "load": [
+    6.34,
+    6.68,
+    6.03,
+    5.84,
+    6.01,
+    8.17,
+    7.35,
+    8.7,
+    9.82,
+    9.01,
+    6.33,
+    5.5,
+    6.21,
+    8.03,
+    7.17,
+    7.35,
+    19.88,
+    13.1,
+    15.38,
+    10.74,
+    13.28,
+    13.25,
+    11.95,
+    8.21,
+    5.72
+  ],
+  "pgn": "[Event \"Fastchess Tournament\"]\n[Site \"?\"]\n[Date \"2026.11.27\"]\n[Round \"1\"]\n[White \"g3-q\"]\n[Black \"blunder5\"]\n[Result \"0-1\"]\n[SetUp \"1\"]\n[FEN \"r1bqkbnr/1ppppppp/2n5/p7/5P2/8/PPPPP1PP/RNBQKBNR w KQkq - 0 3\"]\n\n3. g1f3 g8f6 4. d2d3 d7d5 5. h2h3 f6h5 6. e1f2 e7e6 7. g2g4 h5f6 8. c2c3 f8c5\n9. c1e3 c5e3 10. f2e3 d8d6 11. g4g5 f6h5 12. e3f2 d6f4 13. b1d2 f4g3 14. f2e3\nc6e7 15. d3d4 e7f5 16. e3d3 h5f4 17. d3c2 f5e3 18. c2b3 a5a4 19. b3b4 f4d3\n20. b4a3 g3d6 21. b2b4 a4b3 22. a3b3 a8a3 0-1\n\n[Event \"Fastchess Tournament\"]\n[Site \"?\"]\n[Date \"2026.11.27\"]\n[Round \"1\"]\n[White \"blunder5\"]\n[Black \"g3-q\"]\n[Result \"1-0\"]\n[SetUp \"1\"]\n[FEN \"r1bqkbnr/1ppppppp/2n5/p7/5P2/8/PPPPP1PP/RNBQKBNR w KQkq - 0 3\"]\n\n3. b1c3 h7h6 4. e2e4 g8f6 5. e4e5 f6h7 6. g1f3 d7d6 7. f1b5 c8e6 8. d2d4 d6e5\n9. d4d5 e6d7 10. d5c6 b7c6 11. b5c4 d8b8 12. f3e5 h7f6 13. c4f7 e8d8 14. e5c6\nd8c8 15. c6b8 c8b8 16. d1d3 d7g4 17. d3b5 b8c8 18. f4f5 e7e5 19. f7e6 c8d8\n20. b5b7 c7c6 21. b7a8 d8c7 22. c3b5 c7b6 23. a8a7 b6b5 24. a7b8 b5a4 25. e6b3\n1-0\n\n",
+  "runner": "Started game 1 of 2 (g3-q vs blunder5)\nFinished game 1 (g3-q vs blunder5): 0-1 {Black mates}\nStarted game 2 of 2 (blunder5 vs g3-q)\nFinished game 2 (blunder5 vs g3-q): 1-0 {White mates}\n--------------------------------------------------\nResults of g3-q vs blunder5 (10+0.1, NULL, NULL - 32MB, selected.epd):\nElo: -inf +/- -nan, nElo: -inf +/- -nan\nLOS: 0.00 %, DrawRatio: 0.00 %, PairsRatio: 0.00\nGames: 2, Wins: 0, Losses: 2, Draws: 0, Points: 0.0 (0.00 %)\nPtnml(0-2): [1, 0, 0, 0, 0], WL/DD Ratio: -nan\n--------------------------------------------------\nFinished match\nTotal Time: 00:00:24 (hours:minutes:seconds)\n\n"
+}
