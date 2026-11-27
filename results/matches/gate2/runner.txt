@@ -1,0 +1,1214 @@
+Started game 1 of 2048 (g2-q vs g1early-q)
+Finished game 1 (g2-q vs g1early-q): 0-1 {Black mates}
+Started game 2 of 2048 (g1early-q vs g2-q)
+Warning; No info line available to extract score from engine g2-q
+Finished game 2 (g1early-q vs g2-q): 1-0 {White mates}
+Started game 3 of 2048 (g2-q vs g1early-q)
+Warning; No info line available to extract score from engine g2-q
+Finished game 3 (g2-q vs g1early-q): 0-1 {Black mates}
+Started game 4 of 2048 (g1early-q vs g2-q)
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Finished game 4 (g1early-q vs g2-q): 1-0 {White mates}
+Started game 5 of 2048 (g2-q vs g1early-q)
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g2-q
+Finished game 5 (g2-q vs g1early-q): 1-0 {White mates}
+Started game 6 of 2048 (g1early-q vs g2-q)
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Finished game 6 (g1early-q vs g2-q): 1-0 {White mates}
+Started game 7 of 2048 (g2-q vs g1early-q)
+Finished game 7 (g2-q vs g1early-q): 0-1 {Black mates}
+Started game 8 of 2048 (g1early-q vs g2-q)
+Finished game 8 (g1early-q vs g2-q): 0-1 {Black mates}
+Started game 9 of 2048 (g2-q vs g1early-q)
+Warning; No info line available to extract score from engine g2-q
+Finished game 9 (g2-q vs g1early-q): 0-1 {Black mates}
+Started game 10 of 2048 (g1early-q vs g2-q)
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g1early-q
+Finished game 10 (g1early-q vs g2-q): 1-0 {White mates}
+Started game 11 of 2048 (g2-q vs g1early-q)
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g1early-q
+Finished game 11 (g2-q vs g1early-q): 1-0 {White mates}
+Started game 12 of 2048 (g1early-q vs g2-q)
+Warning; No info line available to extract score from engine g1early-q
+Finished game 12 (g1early-q vs g2-q): 0-1 {Black mates}
+Started game 13 of 2048 (g2-q vs g1early-q)
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Finished game 13 (g2-q vs g1early-q): 1-0 {White mates}
+Started game 14 of 2048 (g1early-q vs g2-q)
+Finished game 14 (g1early-q vs g2-q): 0-1 {Black mates}
+Started game 15 of 2048 (g2-q vs g1early-q)
+Finished game 15 (g2-q vs g1early-q): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 16 of 2048 (g1early-q vs g2-q)
+Finished game 16 (g1early-q vs g2-q): 0-1 {Black mates}
+Started game 17 of 2048 (g2-q vs g1early-q)
+Finished game 17 (g2-q vs g1early-q): 1-0 {White mates}
+Started game 18 of 2048 (g1early-q vs g2-q)
+Warning; No info line available to extract score from engine g1early-q
+Finished game 18 (g1early-q vs g2-q): 0-1 {Black mates}
+Started game 19 of 2048 (g2-q vs g1early-q)
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g1early-q
+Finished game 19 (g2-q vs g1early-q): 1-0 {White mates}
+Started game 20 of 2048 (g1early-q vs g2-q)
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g1early-q
+Finished game 20 (g1early-q vs g2-q): 1/2-1/2 {Draw by 3-fold repetition}
+--------------------------------------------------
+Results of g2-q vs g1early-q (512 nodes, NULL, NULL, selected.epd):
+Elo: 34.86 +/- 192.02, nElo: 30.71 +/- 152.27
+LOS: 65.37 %, DrawRatio: 20.00 %, PairsRatio: 1.67
+Games: 20, Wins: 10, Losses: 8, Draws: 2, Points: 11.0 (55.00 %)
+Ptnml(0-2): [3, 0, 2, 2, 3], WL/DD Ratio: inf
+LLR: 0.08 (2.6%) (-2.94, 2.94) [0.00, 35.00]
+--------------------------------------------------
+Started game 21 of 2048 (g2-q vs g1early-q)
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g1early-q
+Finished game 21 (g2-q vs g1early-q): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 22 of 2048 (g1early-q vs g2-q)
+Finished game 22 (g1early-q vs g2-q): 1-0 {White mates}
+Started game 23 of 2048 (g2-q vs g1early-q)
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g1early-q
+Finished game 23 (g2-q vs g1early-q): 1-0 {White mates}
+Started game 24 of 2048 (g1early-q vs g2-q)
+Finished game 24 (g1early-q vs g2-q): 0-1 {Black mates}
+Started game 25 of 2048 (g2-q vs g1early-q)
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g1early-q
+Finished game 25 (g2-q vs g1early-q): 0-1 {Black mates}
+Started game 26 of 2048 (g1early-q vs g2-q)
+Warning; No info line available to extract score from engine g2-q
+Finished game 26 (g1early-q vs g2-q): 1-0 {White mates}
+Started game 27 of 2048 (g2-q vs g1early-q)
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g2-q
+Finished game 27 (g2-q vs g1early-q): 0-1 {Black mates}
+Started game 28 of 2048 (g1early-q vs g2-q)
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g1early-q
+Finished game 28 (g1early-q vs g2-q): 0-1 {Black mates}
+Started game 29 of 2048 (g2-q vs g1early-q)
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g2-q
+Finished game 29 (g2-q vs g1early-q): 1/2-1/2 {Draw by fifty moves rule}
+Started game 30 of 2048 (g1early-q vs g2-q)
+Warning; No info line available to extract score from engine g2-q
+Finished game 30 (g1early-q vs g2-q): 1-0 {White mates}
+Started game 31 of 2048 (g2-q vs g1early-q)
+Finished game 31 (g2-q vs g1early-q): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 32 of 2048 (g1early-q vs g2-q)
+Finished game 32 (g1early-q vs g2-q): 1-0 {White mates}
+Started game 33 of 2048 (g2-q vs g1early-q)
+Finished game 33 (g2-q vs g1early-q): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 34 of 2048 (g1early-q vs g2-q)
+Finished game 34 (g1early-q vs g2-q): 0-1 {Black mates}
+Started game 35 of 2048 (g2-q vs g1early-q)
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g1early-q
+Finished game 35 (g2-q vs g1early-q): 0-1 {Black mates}
+Started game 36 of 2048 (g1early-q vs g2-q)
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g1early-q
+Finished game 36 (g1early-q vs g2-q): 1/2-1/2 {Draw by fifty moves rule}
+Started game 37 of 2048 (g2-q vs g1early-q)
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g1early-q
+Finished game 37 (g2-q vs g1early-q): 1-0 {White mates}
+Started game 38 of 2048 (g1early-q vs g2-q)
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g1early-q
+Finished game 38 (g1early-q vs g2-q): 0-1 {Black mates}
+Started game 39 of 2048 (g2-q vs g1early-q)
+Finished game 39 (g2-q vs g1early-q): 0-1 {Black mates}
+Started game 40 of 2048 (g1early-q vs g2-q)
+Finished game 40 (g1early-q vs g2-q): 0-1 {Black mates}
+--------------------------------------------------
+Results of g2-q vs g1early-q (512 nodes, NULL, NULL, selected.epd):
+Elo: 8.69 +/- 115.75, nElo: 8.38 +/- 107.67
+LOS: 56.06 %, DrawRatio: 20.00 %, PairsRatio: 1.00
+Games: 40, Wins: 17, Losses: 16, Draws: 7, Points: 20.5 (51.25 %)
+Ptnml(0-2): [4, 4, 4, 3, 5], WL/DD Ratio: inf
+LLR: -0.09 (-3.2%) (-2.94, 2.94) [0.00, 35.00]
+--------------------------------------------------
+Started game 41 of 2048 (g2-q vs g1early-q)
+Finished game 41 (g2-q vs g1early-q): 0-1 {Black mates}
+Started game 42 of 2048 (g1early-q vs g2-q)
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g1early-q
+Finished game 42 (g1early-q vs g2-q): 0-1 {Black mates}
+Started game 43 of 2048 (g2-q vs g1early-q)
+Warning; No info line available to extract score from engine g2-q
+Finished game 43 (g2-q vs g1early-q): 0-1 {Black mates}
+Started game 44 of 2048 (g1early-q vs g2-q)
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g1early-q
+Finished game 44 (g1early-q vs g2-q): 1-0 {White mates}
+Started game 45 of 2048 (g2-q vs g1early-q)
+Warning; No info line available to extract score from engine g2-q
+Finished game 45 (g2-q vs g1early-q): 0-1 {Black mates}
+Started game 46 of 2048 (g1early-q vs g2-q)
+Warning; No info line available to extract score from engine g2-q
+Finished game 46 (g1early-q vs g2-q): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 47 of 2048 (g2-q vs g1early-q)
+Warning; No info line available to extract score from engine g1early-q
+Finished game 47 (g2-q vs g1early-q): 0-1 {Black mates}
+Started game 48 of 2048 (g1early-q vs g2-q)
+Finished game 48 (g1early-q vs g2-q): 0-1 {Black mates}
+Started game 49 of 2048 (g2-q vs g1early-q)
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g1early-q
+Finished game 49 (g2-q vs g1early-q): 1-0 {White mates}
+Started game 50 of 2048 (g1early-q vs g2-q)
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Finished game 50 (g1early-q vs g2-q): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 51 of 2048 (g2-q vs g1early-q)
+Warning; No info line available to extract score from engine g1early-q
+Finished game 51 (g2-q vs g1early-q): 0-1 {Black mates}
+Started game 52 of 2048 (g1early-q vs g2-q)
+Warning; No info line available to extract score from engine g2-q
+Finished game 52 (g1early-q vs g2-q): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 53 of 2048 (g2-q vs g1early-q)
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g1early-q
+Finished game 53 (g2-q vs g1early-q): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 54 of 2048 (g1early-q vs g2-q)
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Finished game 54 (g1early-q vs g2-q): 1/2-1/2 {Draw by insufficient mating material}
+Started game 55 of 2048 (g2-q vs g1early-q)
+Finished game 55 (g2-q vs g1early-q): 1-0 {White mates}
+Started game 56 of 2048 (g1early-q vs g2-q)
+Warning; No info line available to extract score from engine g1early-q
+Finished game 56 (g1early-q vs g2-q): 1-0 {White mates}
+Started game 57 of 2048 (g2-q vs g1early-q)
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g1early-q
+Finished game 57 (g2-q vs g1early-q): 1-0 {White mates}
+Started game 58 of 2048 (g1early-q vs g2-q)
+Finished game 58 (g1early-q vs g2-q): 0-1 {Black mates}
+Started game 59 of 2048 (g2-q vs g1early-q)
+Finished game 59 (g2-q vs g1early-q): 0-1 {Black mates}
+Started game 60 of 2048 (g1early-q vs g2-q)
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g2-q
+Finished game 60 (g1early-q vs g2-q): 0-1 {Black mates}
+--------------------------------------------------
+Results of g2-q vs g1early-q (512 nodes, NULL, NULL, selected.epd):
+Elo: 0.00 +/- 85.06, nElo: 0.00 +/- 87.91
+LOS: 50.00 %, DrawRatio: 30.00 %, PairsRatio: 0.91
+Games: 60, Wins: 24, Losses: 24, Draws: 12, Points: 30.0 (50.00 %)
+Ptnml(0-2): [5, 6, 9, 4, 6], WL/DD Ratio: 8.00
+LLR: -0.33 (-11.3%) (-2.94, 2.94) [0.00, 35.00]
+--------------------------------------------------
+Started game 61 of 2048 (g2-q vs g1early-q)
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Finished game 61 (g2-q vs g1early-q): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 62 of 2048 (g1early-q vs g2-q)
+Warning; No info line available to extract score from engine g2-q
+Finished game 62 (g1early-q vs g2-q): 1-0 {White mates}
+Started game 63 of 2048 (g2-q vs g1early-q)
+Finished game 63 (g2-q vs g1early-q): 1-0 {White mates}
+Started game 64 of 2048 (g1early-q vs g2-q)
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Finished game 64 (g1early-q vs g2-q): 1-0 {White mates}
+Started game 65 of 2048 (g2-q vs g1early-q)
+Finished game 65 (g2-q vs g1early-q): 1-0 {White mates}
+Started game 66 of 2048 (g1early-q vs g2-q)
+Finished game 66 (g1early-q vs g2-q): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 67 of 2048 (g2-q vs g1early-q)
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g1early-q
+Finished game 67 (g2-q vs g1early-q): 1/2-1/2 {Draw by fifty moves rule}
+Started game 68 of 2048 (g1early-q vs g2-q)
+Warning; No info line available to extract score from engine g2-q
+Finished game 68 (g1early-q vs g2-q): 1-0 {White mates}
+Started game 69 of 2048 (g2-q vs g1early-q)
+Warning; No info line available to extract score from engine g1early-q
+Finished game 69 (g2-q vs g1early-q): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 70 of 2048 (g1early-q vs g2-q)
+Warning; No info line available to extract score from engine g1early-q
+Finished game 70 (g1early-q vs g2-q): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 71 of 2048 (g2-q vs g1early-q)
+Warning; No info line available to extract score from engine g1early-q
+Finished game 71 (g2-q vs g1early-q): 1-0 {White mates}
+Started game 72 of 2048 (g1early-q vs g2-q)
+Warning; No info line available to extract score from engine g1early-q
+Finished game 72 (g1early-q vs g2-q): 0-1 {Black mates}
+Started game 73 of 2048 (g2-q vs g1early-q)
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Finished game 73 (g2-q vs g1early-q): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 74 of 2048 (g1early-q vs g2-q)
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g1early-q
+Finished game 74 (g1early-q vs g2-q): 0-1 {Black mates}
+Started game 75 of 2048 (g2-q vs g1early-q)
+Finished game 75 (g2-q vs g1early-q): 1-0 {White mates}
+Started game 76 of 2048 (g1early-q vs g2-q)
+Finished game 76 (g1early-q vs g2-q): 1-0 {White mates}
+Started game 77 of 2048 (g2-q vs g1early-q)
+Finished game 77 (g2-q vs g1early-q): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 78 of 2048 (g1early-q vs g2-q)
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g1early-q
+Finished game 78 (g1early-q vs g2-q): 0-1 {Black mates}
+Started game 79 of 2048 (g2-q vs g1early-q)
+Finished game 79 (g2-q vs g1early-q): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 80 of 2048 (g1early-q vs g2-q)
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g1early-q
+Finished game 80 (g1early-q vs g2-q): 1-0 {White mates}
+--------------------------------------------------
+Results of g2-q vs g1early-q (512 nodes, NULL, NULL, selected.epd):
+Elo: 8.69 +/- 68.98, nElo: 9.72 +/- 76.13
+LOS: 59.88 %, DrawRatio: 30.00 %, PairsRatio: 1.00
+Games: 80, Wins: 31, Losses: 29, Draws: 20, Points: 41.0 (51.25 %)
+Ptnml(0-2): [5, 9, 12, 7, 7], WL/DD Ratio: 5.00
+LLR: -0.25 (-8.6%) (-2.94, 2.94) [0.00, 35.00]
+--------------------------------------------------
+Started game 81 of 2048 (g2-q vs g1early-q)
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Finished game 81 (g2-q vs g1early-q): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 82 of 2048 (g1early-q vs g2-q)
+Finished game 82 (g1early-q vs g2-q): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 83 of 2048 (g2-q vs g1early-q)
+Finished game 83 (g2-q vs g1early-q): 1-0 {White mates}
+Started game 84 of 2048 (g1early-q vs g2-q)
+Finished game 84 (g1early-q vs g2-q): 0-1 {Black mates}
+Started game 85 of 2048 (g2-q vs g1early-q)
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g1early-q
+Finished game 85 (g2-q vs g1early-q): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 86 of 2048 (g1early-q vs g2-q)
+Finished game 86 (g1early-q vs g2-q): 0-1 {Black mates}
+Started game 87 of 2048 (g2-q vs g1early-q)
+Warning; No info line available to extract score from engine g2-q
+Finished game 87 (g2-q vs g1early-q): 1/2-1/2 {Draw by insufficient mating material}
+Started game 88 of 2048 (g1early-q vs g2-q)
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g1early-q
+Finished game 88 (g1early-q vs g2-q): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 89 of 2048 (g2-q vs g1early-q)
+Finished game 89 (g2-q vs g1early-q): 0-1 {Black mates}
+Started game 90 of 2048 (g1early-q vs g2-q)
+Finished game 90 (g1early-q vs g2-q): 1-0 {White mates}
+Started game 91 of 2048 (g2-q vs g1early-q)
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g1early-q
+Finished game 91 (g2-q vs g1early-q): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 92 of 2048 (g1early-q vs g2-q)
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g1early-q
+Finished game 92 (g1early-q vs g2-q): 1-0 {White mates}
+Started game 93 of 2048 (g2-q vs g1early-q)
+Warning; No info line available to extract score from engine g1early-q
+Finished game 93 (g2-q vs g1early-q): 0-1 {Black mates}
+Started game 94 of 2048 (g1early-q vs g2-q)
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g1early-q
+Finished game 94 (g1early-q vs g2-q): 0-1 {Black mates}
+Started game 95 of 2048 (g2-q vs g1early-q)
+Finished game 95 (g2-q vs g1early-q): 1-0 {White mates}
+Started game 96 of 2048 (g1early-q vs g2-q)
+Warning; No info line available to extract score from engine g2-q
+Finished game 96 (g1early-q vs g2-q): 1-0 {White mates}
+Started game 97 of 2048 (g2-q vs g1early-q)
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g1early-q
+Finished game 97 (g2-q vs g1early-q): 0-1 {Black mates}
+Started game 98 of 2048 (g1early-q vs g2-q)
+Finished game 98 (g1early-q vs g2-q): 0-1 {Black mates}
+Started game 99 of 2048 (g2-q vs g1early-q)
+Finished game 99 (g2-q vs g1early-q): 0-1 {Black mates}
+Started game 100 of 2048 (g1early-q vs g2-q)
+Finished game 100 (g1early-q vs g2-q): 0-1 {Black mates}
+--------------------------------------------------
+Results of g2-q vs g1early-q (512 nodes, NULL, NULL, selected.epd):
+Elo: 6.95 +/- 59.14, nElo: 8.08 +/- 68.10
+LOS: 59.20 %, DrawRatio: 36.00 %, PairsRatio: 1.00
+Games: 100, Wins: 38, Losses: 36, Draws: 26, Points: 51.0 (51.00 %)
+Ptnml(0-2): [6, 10, 18, 8, 8], WL/DD Ratio: 3.50
+LLR: -0.41 (-13.8%) (-2.94, 2.94) [0.00, 35.00]
+--------------------------------------------------
+Started game 101 of 2048 (g2-q vs g1early-q)
+Warning; No info line available to extract score from engine g1early-q
+Finished game 101 (g2-q vs g1early-q): 1-0 {White mates}
+Started game 102 of 2048 (g1early-q vs g2-q)
+Finished game 102 (g1early-q vs g2-q): 1-0 {White mates}
+Started game 103 of 2048 (g2-q vs g1early-q)
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g1early-q
+Finished game 103 (g2-q vs g1early-q): 1-0 {White mates}
+Started game 104 of 2048 (g1early-q vs g2-q)
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Finished game 104 (g1early-q vs g2-q): 1-0 {White mates}
+Started game 105 of 2048 (g2-q vs g1early-q)
+Finished game 105 (g2-q vs g1early-q): 1-0 {White mates}
+Started game 106 of 2048 (g1early-q vs g2-q)
+Finished game 106 (g1early-q vs g2-q): 1/2-1/2 {Draw by fifty moves rule}
+Started game 107 of 2048 (g2-q vs g1early-q)
+Finished game 107 (g2-q vs g1early-q): 1-0 {White mates}
+Started game 108 of 2048 (g1early-q vs g2-q)
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g1early-q
+Finished game 108 (g1early-q vs g2-q): 0-1 {Black mates}
+Started game 109 of 2048 (g2-q vs g1early-q)
+Warning; No info line available to extract score from engine g2-q
+Finished game 109 (g2-q vs g1early-q): 0-1 {Black mates}
+Started game 110 of 2048 (g1early-q vs g2-q)
+Warning; No info line available to extract score from engine g2-q
+Finished game 110 (g1early-q vs g2-q): 1-0 {White mates}
+Started game 111 of 2048 (g2-q vs g1early-q)
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Finished game 111 (g2-q vs g1early-q): 1-0 {White mates}
+Started game 112 of 2048 (g1early-q vs g2-q)
+Warning; No info line available to extract score from engine g2-q
+Finished game 112 (g1early-q vs g2-q): 1-0 {White mates}
+Started game 113 of 2048 (g2-q vs g1early-q)
+Finished game 113 (g2-q vs g1early-q): 1-0 {White mates}
+Started game 114 of 2048 (g1early-q vs g2-q)
+Finished game 114 (g1early-q vs g2-q): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 115 of 2048 (g2-q vs g1early-q)
+Warning; No info line available to extract score from engine g2-q
+Finished game 115 (g2-q vs g1early-q): 1-0 {White mates}
+Started game 116 of 2048 (g1early-q vs g2-q)
+Finished game 116 (g1early-q vs g2-q): 0-1 {Black mates}
+Started game 117 of 2048 (g2-q vs g1early-q)
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g1early-q
+Finished game 117 (g2-q vs g1early-q): 1-0 {White mates}
+Started game 118 of 2048 (g1early-q vs g2-q)
+Finished game 118 (g1early-q vs g2-q): 0-1 {Black mates}
+Started game 119 of 2048 (g2-q vs g1early-q)
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g2-q
+Finished game 119 (g2-q vs g1early-q): 1-0 {White mates}
+Started game 120 of 2048 (g1early-q vs g2-q)
+Warning; No info line available to extract score from engine g2-q
+Finished game 120 (g1early-q vs g2-q): 1-0 {White mates}
+--------------------------------------------------
+Results of g2-q vs g1early-q (512 nodes, NULL, NULL, selected.epd):
+Elo: 23.20 +/- 54.81, nElo: 26.61 +/- 62.16
+LOS: 79.92 %, DrawRatio: 36.67 %, PairsRatio: 1.24
+Games: 120, Wins: 50, Losses: 42, Draws: 28, Points: 64.0 (53.33 %)
+Ptnml(0-2): [7, 10, 22, 10, 11], WL/DD Ratio: 4.50
+LLR: 0.26 (8.8%) (-2.94, 2.94) [0.00, 35.00]
+--------------------------------------------------
+Started game 121 of 2048 (g2-q vs g1early-q)
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g1early-q
+Finished game 121 (g2-q vs g1early-q): 1-0 {White mates}
+Started game 122 of 2048 (g1early-q vs g2-q)
+Finished game 122 (g1early-q vs g2-q): 1-0 {White mates}
+Started game 123 of 2048 (g2-q vs g1early-q)
+Finished game 123 (g2-q vs g1early-q): 0-1 {Black mates}
+Started game 124 of 2048 (g1early-q vs g2-q)
+Warning; No info line available to extract score from engine g1early-q
+Finished game 124 (g1early-q vs g2-q): 0-1 {Black mates}
+Started game 125 of 2048 (g2-q vs g1early-q)
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g1early-q
+Finished game 125 (g2-q vs g1early-q): 0-1 {Black mates}
+Started game 126 of 2048 (g1early-q vs g2-q)
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g2-q
+Finished game 126 (g1early-q vs g2-q): 0-1 {Black mates}
+Started game 127 of 2048 (g2-q vs g1early-q)
+Warning; No info line available to extract score from engine g1early-q
+Finished game 127 (g2-q vs g1early-q): 1-0 {White mates}
+Started game 128 of 2048 (g1early-q vs g2-q)
+Finished game 128 (g1early-q vs g2-q): 1-0 {White mates}
+Started game 129 of 2048 (g2-q vs g1early-q)
+Warning; No info line available to extract score from engine g2-q
+Finished game 129 (g2-q vs g1early-q): 0-1 {Black mates}
+Started game 130 of 2048 (g1early-q vs g2-q)
+Warning; No info line available to extract score from engine g2-q
+Finished game 130 (g1early-q vs g2-q): 0-1 {Black mates}
+Started game 131 of 2048 (g2-q vs g1early-q)
+Finished game 131 (g2-q vs g1early-q): 1-0 {White mates}
+Started game 132 of 2048 (g1early-q vs g2-q)
+Warning; No info line available to extract score from engine g1early-q
+Finished game 132 (g1early-q vs g2-q): 1-0 {White mates}
+Started game 133 of 2048 (g2-q vs g1early-q)
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g1early-q
+Finished game 133 (g2-q vs g1early-q): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 134 of 2048 (g1early-q vs g2-q)
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Finished game 134 (g1early-q vs g2-q): 0-1 {Black mates}
+Started game 135 of 2048 (g2-q vs g1early-q)
+Finished game 135 (g2-q vs g1early-q): 1-0 {White mates}
+Started game 136 of 2048 (g1early-q vs g2-q)
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g1early-q
+Finished game 136 (g1early-q vs g2-q): 0-1 {Black mates}
+Started game 137 of 2048 (g2-q vs g1early-q)
+Warning; No info line available to extract score from engine g1early-q
+Finished game 137 (g2-q vs g1early-q): 1-0 {White mates}
+Started game 138 of 2048 (g1early-q vs g2-q)
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g1early-q
+Finished game 138 (g1early-q vs g2-q): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 139 of 2048 (g2-q vs g1early-q)
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g1early-q
+Finished game 139 (g2-q vs g1early-q): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 140 of 2048 (g1early-q vs g2-q)
+Finished game 140 (g1early-q vs g2-q): 0-1 {Black mates}
+--------------------------------------------------
+Results of g2-q vs g1early-q (512 nodes, NULL, NULL, selected.epd):
+Elo: 32.36 +/- 48.54, nElo: 38.84 +/- 57.55
+LOS: 90.70 %, DrawRatio: 40.00 %, PairsRatio: 1.47
+Games: 140, Wins: 61, Losses: 48, Draws: 31, Points: 76.5 (54.64 %)
+Ptnml(0-2): [7, 10, 28, 13, 12], WL/DD Ratio: 6.00
+LLR: 0.86 (29.1%) (-2.94, 2.94) [0.00, 35.00]
+--------------------------------------------------
+Started game 141 of 2048 (g2-q vs g1early-q)
+Finished game 141 (g2-q vs g1early-q): 1-0 {White mates}
+Started game 142 of 2048 (g1early-q vs g2-q)
+Finished game 142 (g1early-q vs g2-q): 1/2-1/2 {Draw by fifty moves rule}
+Started game 143 of 2048 (g2-q vs g1early-q)
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g2-q
+Finished game 143 (g2-q vs g1early-q): 0-1 {Black mates}
+Started game 144 of 2048 (g1early-q vs g2-q)
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g1early-q
+Finished game 144 (g1early-q vs g2-q): 0-1 {Black mates}
+Started game 145 of 2048 (g2-q vs g1early-q)
+Finished game 145 (g2-q vs g1early-q): 1-0 {White mates}
+Started game 146 of 2048 (g1early-q vs g2-q)
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g1early-q
+Finished game 146 (g1early-q vs g2-q): 0-1 {Black mates}
+Started game 147 of 2048 (g2-q vs g1early-q)
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g1early-q
+Finished game 147 (g2-q vs g1early-q): 1-0 {White mates}
+Started game 148 of 2048 (g1early-q vs g2-q)
+Finished game 148 (g1early-q vs g2-q): 0-1 {Black mates}
+Started game 149 of 2048 (g2-q vs g1early-q)
+Warning; No info line available to extract score from engine g1early-q
+Finished game 149 (g2-q vs g1early-q): 0-1 {Black mates}
+Started game 150 of 2048 (g1early-q vs g2-q)
+Finished game 150 (g1early-q vs g2-q): 1-0 {White mates}
+Started game 151 of 2048 (g2-q vs g1early-q)
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g2-q
+Finished game 151 (g2-q vs g1early-q): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 152 of 2048 (g1early-q vs g2-q)
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g1early-q
+Finished game 152 (g1early-q vs g2-q): 0-1 {Black mates}
+Started game 153 of 2048 (g2-q vs g1early-q)
+Warning; No info line available to extract score from engine g1early-q
+Finished game 153 (g2-q vs g1early-q): 1-0 {White mates}
+Started game 154 of 2048 (g1early-q vs g2-q)
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Finished game 154 (g1early-q vs g2-q): 1-0 {White mates}
+Started game 155 of 2048 (g2-q vs g1early-q)
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g1early-q
+Finished game 155 (g2-q vs g1early-q): 1-0 {White mates}
+Started game 156 of 2048 (g1early-q vs g2-q)
+Finished game 156 (g1early-q vs g2-q): 0-1 {Black mates}
+Started game 157 of 2048 (g2-q vs g1early-q)
+Finished game 157 (g2-q vs g1early-q): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 158 of 2048 (g1early-q vs g2-q)
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Finished game 158 (g1early-q vs g2-q): 1-0 {White mates}
+Started game 159 of 2048 (g2-q vs g1early-q)
+Finished game 159 (g2-q vs g1early-q): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 160 of 2048 (g1early-q vs g2-q)
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Finished game 160 (g1early-q vs g2-q): 1-0 {White mates}
+--------------------------------------------------
+Results of g2-q vs g1early-q (512 nodes, NULL, NULL, selected.epd):
+Elo: 37.05 +/- 46.52, nElo: 43.47 +/- 53.83
+LOS: 94.32 %, DrawRatio: 37.50 %, PairsRatio: 1.50
+Games: 160, Wins: 71, Losses: 54, Draws: 35, Points: 88.5 (55.31 %)
+Ptnml(0-2): [8, 12, 30, 15, 15], WL/DD Ratio: 6.50
+LLR: 1.23 (41.7%) (-2.94, 2.94) [0.00, 35.00]
+--------------------------------------------------
+Started game 161 of 2048 (g2-q vs g1early-q)
+Finished game 161 (g2-q vs g1early-q): 1-0 {White mates}
+Started game 162 of 2048 (g1early-q vs g2-q)
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g1early-q
+Finished game 162 (g1early-q vs g2-q): 0-1 {Black mates}
+Started game 163 of 2048 (g2-q vs g1early-q)
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Finished game 163 (g2-q vs g1early-q): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 164 of 2048 (g1early-q vs g2-q)
+Finished game 164 (g1early-q vs g2-q): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 165 of 2048 (g2-q vs g1early-q)
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Finished game 165 (g2-q vs g1early-q): 0-1 {Black mates}
+Started game 166 of 2048 (g1early-q vs g2-q)
+Warning; No info line available to extract score from engine g1early-q
+Finished game 166 (g1early-q vs g2-q): 0-1 {Black mates}
+Started game 167 of 2048 (g2-q vs g1early-q)
+Warning; No info line available to extract score from engine g2-q
+Finished game 167 (g2-q vs g1early-q): 0-1 {Black mates}
+Started game 168 of 2048 (g1early-q vs g2-q)
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g1early-q
+Finished game 168 (g1early-q vs g2-q): 1/2-1/2 {Draw by insufficient mating material}
+Started game 169 of 2048 (g2-q vs g1early-q)
+Finished game 169 (g2-q vs g1early-q): 1-0 {White mates}
+Started game 170 of 2048 (g1early-q vs g2-q)
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g1early-q
+Finished game 170 (g1early-q vs g2-q): 1-0 {White mates}
+Started game 171 of 2048 (g2-q vs g1early-q)
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g2-q
+Finished game 171 (g2-q vs g1early-q): 1-0 {White mates}
+Started game 172 of 2048 (g1early-q vs g2-q)
+Warning; No info line available to extract score from engine g1early-q
+Finished game 172 (g1early-q vs g2-q): 1-0 {White mates}
+Started game 173 of 2048 (g2-q vs g1early-q)
+Finished game 173 (g2-q vs g1early-q): 0-1 {Black mates}
+Started game 174 of 2048 (g1early-q vs g2-q)
+Finished game 174 (g1early-q vs g2-q): 0-1 {Black mates}
+Started game 175 of 2048 (g2-q vs g1early-q)
+Finished game 175 (g2-q vs g1early-q): 0-1 {Black mates}
+Started game 176 of 2048 (g1early-q vs g2-q)
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Finished game 176 (g1early-q vs g2-q): 1-0 {White mates}
+Started game 177 of 2048 (g2-q vs g1early-q)
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g1early-q
+Finished game 177 (g2-q vs g1early-q): 1-0 {White mates}
+Started game 178 of 2048 (g1early-q vs g2-q)
+Warning; No info line available to extract score from engine g1early-q
+Finished game 178 (g1early-q vs g2-q): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 179 of 2048 (g2-q vs g1early-q)
+Finished game 179 (g2-q vs g1early-q): 1-0 {White mates}
+Started game 180 of 2048 (g1early-q vs g2-q)
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Finished game 180 (g1early-q vs g2-q): 1-0 {White mates}
+--------------------------------------------------
+Results of g2-q vs g1early-q (512 nodes, NULL, NULL, selected.epd):
+Elo: 32.91 +/- 43.04, nElo: 39.25 +/- 50.76
+LOS: 93.52 %, DrawRatio: 40.00 %, PairsRatio: 1.45
+Games: 180, Wins: 79, Losses: 62, Draws: 39, Points: 98.5 (54.72 %)
+Ptnml(0-2): [9, 13, 36, 16, 16], WL/DD Ratio: 6.20
+LLR: 1.13 (38.3%) (-2.94, 2.94) [0.00, 35.00]
+--------------------------------------------------
+Started game 181 of 2048 (g2-q vs g1early-q)
+Finished game 181 (g2-q vs g1early-q): 1-0 {White mates}
+Started game 182 of 2048 (g1early-q vs g2-q)
+Finished game 182 (g1early-q vs g2-q): 0-1 {Black mates}
+Started game 183 of 2048 (g2-q vs g1early-q)
+Finished game 183 (g2-q vs g1early-q): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 184 of 2048 (g1early-q vs g2-q)
+Finished game 184 (g1early-q vs g2-q): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 185 of 2048 (g2-q vs g1early-q)
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g1early-q
+Finished game 185 (g2-q vs g1early-q): 0-1 {Black mates}
+Started game 186 of 2048 (g1early-q vs g2-q)
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g1early-q
+Finished game 186 (g1early-q vs g2-q): 1-0 {White mates}
+Started game 187 of 2048 (g2-q vs g1early-q)
+Finished game 187 (g2-q vs g1early-q): 1-0 {White mates}
+Started game 188 of 2048 (g1early-q vs g2-q)
+Warning; No info line available to extract score from engine g2-q
+Finished game 188 (g1early-q vs g2-q): 1-0 {White mates}
+Started game 189 of 2048 (g2-q vs g1early-q)
+Finished game 189 (g2-q vs g1early-q): 1-0 {White mates}
+Started game 190 of 2048 (g1early-q vs g2-q)
+Finished game 190 (g1early-q vs g2-q): 1-0 {White mates}
+Started game 191 of 2048 (g2-q vs g1early-q)
+Finished game 191 (g2-q vs g1early-q): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 192 of 2048 (g1early-q vs g2-q)
+Finished game 192 (g1early-q vs g2-q): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 193 of 2048 (g2-q vs g1early-q)
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g1early-q
+Finished game 193 (g2-q vs g1early-q): 1-0 {White mates}
+Started game 194 of 2048 (g1early-q vs g2-q)
+Finished game 194 (g1early-q vs g2-q): 0-1 {Black mates}
+Started game 195 of 2048 (g2-q vs g1early-q)
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g1early-q
+Finished game 195 (g2-q vs g1early-q): 1-0 {White mates}
+Started game 196 of 2048 (g1early-q vs g2-q)
+Finished game 196 (g1early-q vs g2-q): 1-0 {White mates}
+Started game 197 of 2048 (g2-q vs g1early-q)
+Finished game 197 (g2-q vs g1early-q): 0-1 {Black mates}
+Started game 198 of 2048 (g1early-q vs g2-q)
+Finished game 198 (g1early-q vs g2-q): 1-0 {White mates}
+Started game 199 of 2048 (g2-q vs g1early-q)
+Finished game 199 (g2-q vs g1early-q): 0-1 {Black mates}
+Started game 200 of 2048 (g1early-q vs g2-q)
+Finished game 200 (g1early-q vs g2-q): 1-0 {White mates}
+--------------------------------------------------
+Results of g2-q vs g1early-q (512 nodes, NULL, NULL, selected.epd):
+Elo: 26.11 +/- 41.68, nElo: 30.42 +/- 48.15
+LOS: 89.22 %, DrawRatio: 41.00 %, PairsRatio: 1.36
+Games: 200, Wins: 86, Losses: 71, Draws: 43, Points: 107.5 (53.75 %)
+Ptnml(0-2): [12, 13, 41, 16, 18], WL/DD Ratio: 4.86
+LLR: 0.67 (22.8%) (-2.94, 2.94) [0.00, 35.00]
+--------------------------------------------------
+Started game 201 of 2048 (g2-q vs g1early-q)
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g2-q
+Finished game 201 (g2-q vs g1early-q): 1-0 {White mates}
+Started game 202 of 2048 (g1early-q vs g2-q)
+Finished game 202 (g1early-q vs g2-q): 0-1 {Black mates}
+Started game 203 of 2048 (g2-q vs g1early-q)
+Finished game 203 (g2-q vs g1early-q): 0-1 {Black mates}
+Started game 204 of 2048 (g1early-q vs g2-q)
+Finished game 204 (g1early-q vs g2-q): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 205 of 2048 (g2-q vs g1early-q)
+Finished game 205 (g2-q vs g1early-q): 0-1 {Black mates}
+Started game 206 of 2048 (g1early-q vs g2-q)
+Finished game 206 (g1early-q vs g2-q): 1-0 {White mates}
+Started game 207 of 2048 (g2-q vs g1early-q)
+Finished game 207 (g2-q vs g1early-q): 1-0 {White mates}
+Started game 208 of 2048 (g1early-q vs g2-q)
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g1early-q
+Finished game 208 (g1early-q vs g2-q): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 209 of 2048 (g2-q vs g1early-q)
+Finished game 209 (g2-q vs g1early-q): 0-1 {Black mates}
+Started game 210 of 2048 (g1early-q vs g2-q)
+Finished game 210 (g1early-q vs g2-q): 1-0 {White mates}
+Started game 211 of 2048 (g2-q vs g1early-q)
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g2-q
+Finished game 211 (g2-q vs g1early-q): 1/2-1/2 {Draw by fifty moves rule}
+Started game 212 of 2048 (g1early-q vs g2-q)
+Finished game 212 (g1early-q vs g2-q): 0-1 {Black mates}
+Started game 213 of 2048 (g2-q vs g1early-q)
+Finished game 213 (g2-q vs g1early-q): 0-1 {Black mates}
+Started game 214 of 2048 (g1early-q vs g2-q)
+Finished game 214 (g1early-q vs g2-q): 0-1 {Black mates}
+Started game 215 of 2048 (g2-q vs g1early-q)
+Warning; No info line available to extract score from engine g2-q
+Finished game 215 (g2-q vs g1early-q): 1/2-1/2 {Draw by fifty moves rule}
+Started game 216 of 2048 (g1early-q vs g2-q)
+Finished game 216 (g1early-q vs g2-q): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 217 of 2048 (g2-q vs g1early-q)
+Finished game 217 (g2-q vs g1early-q): 1-0 {White mates}
+Started game 218 of 2048 (g1early-q vs g2-q)
+Warning; No info line available to extract score from engine g2-q
+Finished game 218 (g1early-q vs g2-q): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 219 of 2048 (g2-q vs g1early-q)
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g1early-q
+Finished game 219 (g2-q vs g1early-q): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 220 of 2048 (g1early-q vs g2-q)
+Finished game 220 (g1early-q vs g2-q): 1-0 {White mates}
+--------------------------------------------------
+Results of g2-q vs g1early-q (512 nodes, NULL, NULL, selected.epd):
+Elo: 22.14 +/- 40.00, nElo: 25.59 +/- 45.91
+LOS: 86.27 %, DrawRatio: 39.09 %, PairsRatio: 1.31
+Games: 220, Wins: 92, Losses: 78, Draws: 50, Points: 117.0 (53.18 %)
+Ptnml(0-2): [14, 15, 43, 19, 19], WL/DD Ratio: 4.38
+LLR: 0.39 (13.3%) (-2.94, 2.94) [0.00, 35.00]
+--------------------------------------------------
+Started game 221 of 2048 (g2-q vs g1early-q)
+Finished game 221 (g2-q vs g1early-q): 1-0 {White mates}
+Started game 222 of 2048 (g1early-q vs g2-q)
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g1early-q
+Finished game 222 (g1early-q vs g2-q): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 223 of 2048 (g2-q vs g1early-q)
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g1early-q
+Finished game 223 (g2-q vs g1early-q): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 224 of 2048 (g1early-q vs g2-q)
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Finished game 224 (g1early-q vs g2-q): 1-0 {White mates}
+Started game 225 of 2048 (g2-q vs g1early-q)
+Finished game 225 (g2-q vs g1early-q): 1-0 {White mates}
+Started game 226 of 2048 (g1early-q vs g2-q)
+Finished game 226 (g1early-q vs g2-q): 0-1 {Black mates}
+Started game 227 of 2048 (g2-q vs g1early-q)
+Finished game 227 (g2-q vs g1early-q): 1-0 {White mates}
+Started game 228 of 2048 (g1early-q vs g2-q)
+Warning; No info line available to extract score from engine g2-q
+Finished game 228 (g1early-q vs g2-q): 1-0 {White mates}
+Started game 229 of 2048 (g2-q vs g1early-q)
+Finished game 229 (g2-q vs g1early-q): 1-0 {White mates}
+Started game 230 of 2048 (g1early-q vs g2-q)
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g1early-q
+Finished game 230 (g1early-q vs g2-q): 0-1 {Black mates}
+Started game 231 of 2048 (g2-q vs g1early-q)
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g1early-q
+Finished game 231 (g2-q vs g1early-q): 0-1 {Black mates}
+Started game 232 of 2048 (g1early-q vs g2-q)
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g1early-q
+Finished game 232 (g1early-q vs g2-q): 0-1 {Black mates}
+Started game 233 of 2048 (g2-q vs g1early-q)
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g2-q
+Finished game 233 (g2-q vs g1early-q): 1-0 {White mates}
+Started game 234 of 2048 (g1early-q vs g2-q)
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g1early-q
+Finished game 234 (g1early-q vs g2-q): 0-1 {Black mates}
+Started game 235 of 2048 (g2-q vs g1early-q)
+Warning; No info line available to extract score from engine g2-q
+Finished game 235 (g2-q vs g1early-q): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 236 of 2048 (g1early-q vs g2-q)
+Finished game 236 (g1early-q vs g2-q): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 237 of 2048 (g2-q vs g1early-q)
+Finished game 237 (g2-q vs g1early-q): 1-0 {White mates}
+Started game 238 of 2048 (g1early-q vs g2-q)
+Warning; No info line available to extract score from engine g1early-q
+Finished game 238 (g1early-q vs g2-q): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 239 of 2048 (g2-q vs g1early-q)
+Finished game 239 (g2-q vs g1early-q): 1/2-1/2 {Draw by insufficient mating material}
+Started game 240 of 2048 (g1early-q vs g2-q)
+Finished game 240 (g1early-q vs g2-q): 0-1 {Black mates}
+--------------------------------------------------
+Results of g2-q vs g1early-q (512 nodes, NULL, NULL, selected.epd):
+Elo: 31.94 +/- 38.33, nElo: 36.98 +/- 43.96
+LOS: 95.04 %, DrawRatio: 38.33 %, PairsRatio: 1.47
+Games: 240, Wins: 103, Losses: 81, Draws: 56, Points: 131.0 (54.58 %)
+Ptnml(0-2): [14, 16, 46, 22, 22], WL/DD Ratio: 4.11
+LLR: 1.33 (45.0%) (-2.94, 2.94) [0.00, 35.00]
+--------------------------------------------------
+Started game 241 of 2048 (g2-q vs g1early-q)
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g1early-q
+Finished game 241 (g2-q vs g1early-q): 1-0 {White mates}
+Started game 242 of 2048 (g1early-q vs g2-q)
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g1early-q
+Finished game 242 (g1early-q vs g2-q): 1-0 {White mates}
+Started game 243 of 2048 (g2-q vs g1early-q)
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g2-q
+Finished game 243 (g2-q vs g1early-q): 1-0 {White mates}
+Started game 244 of 2048 (g1early-q vs g2-q)
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g1early-q
+Finished game 244 (g1early-q vs g2-q): 0-1 {Black mates}
+Started game 245 of 2048 (g2-q vs g1early-q)
+Warning; No info line available to extract score from engine g2-q
+Finished game 245 (g2-q vs g1early-q): 0-1 {Black mates}
+Started game 246 of 2048 (g1early-q vs g2-q)
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g1early-q
+Finished game 246 (g1early-q vs g2-q): 1/2-1/2 {Draw by fifty moves rule}
+Started game 247 of 2048 (g2-q vs g1early-q)
+Warning; No info line available to extract score from engine g2-q
+Finished game 247 (g2-q vs g1early-q): 0-1 {Black mates}
+Started game 248 of 2048 (g1early-q vs g2-q)
+Finished game 248 (g1early-q vs g2-q): 0-1 {Black mates}
+Started game 249 of 2048 (g2-q vs g1early-q)
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g2-q
+Finished game 249 (g2-q vs g1early-q): 1-0 {White mates}
+Started game 250 of 2048 (g1early-q vs g2-q)
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g2-q
+Finished game 250 (g1early-q vs g2-q): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 251 of 2048 (g2-q vs g1early-q)
+Warning; No info line available to extract score from engine g2-q
+Finished game 251 (g2-q vs g1early-q): 1-0 {White mates}
+Started game 252 of 2048 (g1early-q vs g2-q)
+Warning; No info line available to extract score from engine g1early-q
+Finished game 252 (g1early-q vs g2-q): 0-1 {Black mates}
+Started game 253 of 2048 (g2-q vs g1early-q)
+Finished game 253 (g2-q vs g1early-q): 1-0 {White mates}
+Started game 254 of 2048 (g1early-q vs g2-q)
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g1early-q
+Finished game 254 (g1early-q vs g2-q): 0-1 {Black mates}
+Started game 255 of 2048 (g2-q vs g1early-q)
+Warning; No info line available to extract score from engine g1early-q
+Finished game 255 (g2-q vs g1early-q): 1-0 {White mates}
+Started game 256 of 2048 (g1early-q vs g2-q)
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g1early-q
+Finished game 256 (g1early-q vs g2-q): 0-1 {Black mates}
+Started game 257 of 2048 (g2-q vs g1early-q)
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Finished game 257 (g2-q vs g1early-q): 1-0 {White mates}
+Started game 258 of 2048 (g1early-q vs g2-q)
+Finished game 258 (g1early-q vs g2-q): 1-0 {White mates}
+Started game 259 of 2048 (g2-q vs g1early-q)
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Finished game 259 (g2-q vs g1early-q): 0-1 {Black mates}
+Started game 260 of 2048 (g1early-q vs g2-q)
+Finished game 260 (g1early-q vs g2-q): 1-0 {White mates}
+--------------------------------------------------
+Results of g2-q vs g1early-q (512 nodes, NULL, NULL, selected.epd):
+Elo: 37.56 +/- 37.43, nElo: 42.88 +/- 42.23
+LOS: 97.67 %, DrawRatio: 37.69 %, PairsRatio: 1.53
+Games: 260, Wins: 115, Losses: 87, Draws: 58, Points: 144.0 (55.38 %)
+Ptnml(0-2): [15, 17, 49, 23, 26], WL/DD Ratio: 4.44
+LLR: 1.93 (65.6%) (-2.94, 2.94) [0.00, 35.00]
+--------------------------------------------------
+Started game 261 of 2048 (g2-q vs g1early-q)
+Finished game 261 (g2-q vs g1early-q): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 262 of 2048 (g1early-q vs g2-q)
+Finished game 262 (g1early-q vs g2-q): 1-0 {White mates}
+Started game 263 of 2048 (g2-q vs g1early-q)
+Finished game 263 (g2-q vs g1early-q): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 264 of 2048 (g1early-q vs g2-q)
+Finished game 264 (g1early-q vs g2-q): 0-1 {Black mates}
+Started game 265 of 2048 (g2-q vs g1early-q)
+Finished game 265 (g2-q vs g1early-q): 0-1 {Black mates}
+Started game 266 of 2048 (g1early-q vs g2-q)
+Warning; No info line available to extract score from engine g2-q
+Finished game 266 (g1early-q vs g2-q): 1-0 {White mates}
+Started game 267 of 2048 (g2-q vs g1early-q)
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g2-q
+Finished game 267 (g2-q vs g1early-q): 1-0 {White mates}
+Started game 268 of 2048 (g1early-q vs g2-q)
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g1early-q
+Finished game 268 (g1early-q vs g2-q): 0-1 {Black mates}
+Started game 269 of 2048 (g2-q vs g1early-q)
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g1early-q
+Finished game 269 (g2-q vs g1early-q): 1-0 {White mates}
+Started game 270 of 2048 (g1early-q vs g2-q)
+Finished game 270 (g1early-q vs g2-q): 1/2-1/2 {Draw by insufficient mating material}
+Started game 271 of 2048 (g2-q vs g1early-q)
+Finished game 271 (g2-q vs g1early-q): 1-0 {White mates}
+Started game 272 of 2048 (g1early-q vs g2-q)
+Warning; No info line available to extract score from engine g1early-q
+Finished game 272 (g1early-q vs g2-q): 0-1 {Black mates}
+Started game 273 of 2048 (g2-q vs g1early-q)
+Finished game 273 (g2-q vs g1early-q): 1-0 {White mates}
+Started game 274 of 2048 (g1early-q vs g2-q)
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g1early-q
+Finished game 274 (g1early-q vs g2-q): 1/2-1/2 {Draw by insufficient mating material}
+Started game 275 of 2048 (g2-q vs g1early-q)
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g1early-q
+Finished game 275 (g2-q vs g1early-q): 0-1 {Black mates}
+Started game 276 of 2048 (g1early-q vs g2-q)
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g1early-q
+Finished game 276 (g1early-q vs g2-q): 0-1 {Black mates}
+Started game 277 of 2048 (g2-q vs g1early-q)
+Warning; No info line available to extract score from engine g1early-q
+Finished game 277 (g2-q vs g1early-q): 0-1 {Black mates}
+Started game 278 of 2048 (g1early-q vs g2-q)
+Warning; No info line available to extract score from engine g2-q
+Finished game 278 (g1early-q vs g2-q): 0-1 {Black mates}
+Started game 279 of 2048 (g2-q vs g1early-q)
+Warning; No info line available to extract score from engine g1early-q
+Finished game 279 (g2-q vs g1early-q): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 280 of 2048 (g1early-q vs g2-q)
+Finished game 280 (g1early-q vs g2-q): 1/2-1/2 {Draw by 3-fold repetition}
+--------------------------------------------------
+Results of g2-q vs g1early-q (512 nodes, NULL, NULL, selected.epd):
+Elo: 39.88 +/- 36.07, nElo: 45.56 +/- 40.70
+LOS: 98.59 %, DrawRatio: 37.14 %, PairsRatio: 1.59
+Games: 280, Wins: 124, Losses: 92, Draws: 64, Points: 156.0 (55.71 %)
+Ptnml(0-2): [16, 18, 52, 26, 28], WL/DD Ratio: 4.20
+LLR: 2.32 (78.6%) (-2.94, 2.94) [0.00, 35.00]
+--------------------------------------------------
+Started game 281 of 2048 (g2-q vs g1early-q)
+Finished game 281 (g2-q vs g1early-q): 1-0 {White mates}
+Started game 282 of 2048 (g1early-q vs g2-q)
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Finished game 282 (g1early-q vs g2-q): 1-0 {White mates}
+Started game 283 of 2048 (g2-q vs g1early-q)
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g1early-q
+Finished game 283 (g2-q vs g1early-q): 1-0 {White mates}
+Started game 284 of 2048 (g1early-q vs g2-q)
+Finished game 284 (g1early-q vs g2-q): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 285 of 2048 (g2-q vs g1early-q)
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g2-q
+Finished game 285 (g2-q vs g1early-q): 1-0 {White mates}
+Started game 286 of 2048 (g1early-q vs g2-q)
+Warning; No info line available to extract score from engine g1early-q
+Finished game 286 (g1early-q vs g2-q): 0-1 {Black mates}
+Started game 287 of 2048 (g2-q vs g1early-q)
+Finished game 287 (g2-q vs g1early-q): 1-0 {White mates}
+Started game 288 of 2048 (g1early-q vs g2-q)
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g2-q
+Finished game 288 (g1early-q vs g2-q): 1-0 {White mates}
+Started game 289 of 2048 (g2-q vs g1early-q)
+Finished game 289 (g2-q vs g1early-q): 1-0 {White mates}
+Started game 290 of 2048 (g1early-q vs g2-q)
+Finished game 290 (g1early-q vs g2-q): 0-1 {Black mates}
+Started game 291 of 2048 (g2-q vs g1early-q)
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g2-q
+Finished game 291 (g2-q vs g1early-q): 1-0 {White mates}
+Started game 292 of 2048 (g1early-q vs g2-q)
+Warning; No info line available to extract score from engine g1early-q
+Warning; No info line available to extract score from engine g2-q
+Warning; No info line available to extract score from engine g1early-q
+Finished game 292 (g1early-q vs g2-q): 0-1 {Black mates}
+--------------------------------------------------
+Results of g2-q vs g1early-q (512 nodes, NULL, NULL, selected.epd):
+Elo: 46.68 +/- 35.55, nElo: 53.15 +/- 39.85
+LOS: 99.55 %, DrawRatio: 36.99 %, PairsRatio: 1.71
+Games: 292, Wins: 133, Losses: 94, Draws: 65, Points: 165.5 (56.68 %)
+Ptnml(0-2): [16, 18, 54, 27, 31], WL/DD Ratio: 4.40
+LLR: 3.10 (105.3%) (-2.94, 2.94) [0.00, 35.00]
+--------------------------------------------------
+SPRT ([0.00, 35.00]) completed - H1 was accepted
+Finished match
+Total Time: 00:00:44 (hours:minutes:seconds)
+

@@ -1,0 +1,45 @@
+{
+  "data": {
+    "bootstrap": "b06eb19c0e23e9e7299ca30ec516d98ba504bf4528d14c711ccec87cbb61a1a1",
+    "learned1": "f4e4bfb3640f2706fa43f65367312affd63394c1545644128f8ddca9fb769903"
+  },
+  "parent": "971d4cdef81b513d6a082d727dc1fe05ab2072cee7bce436d3631b8ed326ec53",
+  "seed": 12802,
+  "epochs": 4,
+  "train_rows": 24778,
+  "validation_rows": 3639,
+  "torch": "2.9.1+cu126",
+  "trainer": "c96c2f7db1db19558bd8e937489aa8378dba14200d6ab475e5aa7eee2e949c6d",
+  "history": [
+    {
+      "epoch": 1,
+      "validation_mse": 0.07186010479927063,
+      "free_mib_before": 3369,
+      "utilization_before": 1,
+      "seconds": 1.0310000000026776
+    },
+    {
+      "epoch": 2,
+      "validation_mse": 0.07240865379571915,
+      "free_mib_before": 4329,
+      "utilization_before": 11,
+      "seconds": 0.2969999999986612
+    },
+    {
+      "epoch": 3,
+      "validation_mse": 0.07101494073867798,
+      "free_mib_before": 4410,
+      "utilization_before": 0,
+      "seconds": 6.844000000004598
+    },
+    {
+      "epoch": 4,
+      "validation_mse": 0.0708918645977974,
+      "free_mib_before": 4546,
+      "utilization_before": 0,
+      "seconds": 0.31300000000192085
+    }
+  ],
+  "sha256": "29fed1387590f4597e23f866ee7e2bb8cbe439b1c9e49294bf96b90dd1f73a55",
+  "device": "NVIDIA GeForce RTX 3050"
+}
