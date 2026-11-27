@@ -15,7 +15,7 @@ const NONE: u8 = 255;
 #[derive(Clone, Copy, Eq, PartialEq, Hash)]
 pub struct Board {
     squares: [i8; 128],
-    side: i8,
+    pub side: i8,
     kings: [u8; 2],
     rights: u8,
     ep: u8,
@@ -24,9 +24,9 @@ pub struct Board {
 
 #[derive(Clone, Copy, PartialEq, Eq, Debug)]
 pub struct Move {
-    from: u8,
-    to: u8,
-    promotion: i8,
+    pub from: u8,
+    pub to: u8,
+    pub promotion: i8,
 }
 
 fn offset(square: u8, delta: i8) -> Option<u8> {
@@ -154,7 +154,7 @@ impl Board {
         Ok(board)
     }
 
-    fn at(&self, sq: u8) -> i8 {
+    pub fn at(&self, sq: u8) -> i8 {
         self.squares[sq as usize]
     }
 
@@ -184,6 +184,24 @@ impl Board {
             }
         }
         false
+    }
+
+    pub fn same_position(&self, other: &Board) -> bool {
+        if self.side != other.side || self.rights != other.rights || self.squares != other.squares {
+            return false;
+        }
+        let effective_ep = |b: &Board| {
+            if b.ep != NONE
+                && b.moves()
+                    .iter()
+                    .any(|(m, _)| m.to == b.ep && b.at(m.from).abs() == PAWN)
+            {
+                b.ep
+            } else {
+                NONE
+            }
+        };
+        self.ep == other.ep || effective_ep(self) == effective_ep(other)
     }
 
     pub fn in_check(&self) -> bool {

@@ -1,9 +1,27 @@
 mod board;
+mod eval;
+mod game;
+mod search;
+mod selfplay;
+mod uci;
 use board::Board;
 
 fn run() -> Result<(), String> {
     let args: Vec<_> = std::env::args().skip(1).collect();
     match args.as_slice() {
+        [] => return uci::run(),
+        [cmd, seed, nodes, path] if cmd == "selfplay" => {
+            let net = if path == "material" {
+                None
+            } else {
+                Some(eval::Network::load(std::path::Path::new(path))?)
+            };
+            selfplay::game(
+                seed.parse().map_err(|_| "bad seed")?,
+                nodes.parse().map_err(|_| "bad nodes")?,
+                net.as_ref(),
+            );
+        }
         [command, depth, fen] if command == "perft" => {
             let depth = depth.parse::<u8>().map_err(|_| "bad depth")?;
             println!("{}", Board::from_fen(fen)?.perft(depth));
