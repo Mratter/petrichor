@@ -250,6 +250,15 @@ impl Board {
     }
 
     pub fn legal_moves(&self, mut visit: impl FnMut(Move, Board)) {
+        self.generate(false, |m, b| {
+            visit(m, b);
+            false
+        });
+    }
+
+    /// Stop when the visitor accepts a legal child. Tactical mode includes
+    /// promotions and en passant, and skips constructing quiet children.
+    pub fn generate(&self, tactical: bool, mut accept: impl FnMut(Move, Board) -> bool) -> bool {
         let side = self.side;
         let mut emit = |from, to, promotion| {
             let m = Move {
@@ -257,10 +266,11 @@ impl Board {
                 to,
                 promotion,
             };
-            let child = self.apply(m);
-            if !child.attacked(child.kings[(side < 0) as usize], -side) {
-                visit(m, child)
+            if tactical && !self.tactical(m) {
+                return false;
             }
+            let child = self.apply(m);
+            !child.attacked(child.kings[(side < 0) as usize], -side) && accept(m, child)
         };
         for rank in 0..8 {
             for file in 0..8 {
@@ -283,7 +293,9 @@ impl Board {
                             if rank == if side == 1 { 1 } else { 6 } {
                                 let two = to.wrapping_add_signed(step);
                                 if self.at(two) == 0 {
-                                    emit(from, two, 0)
+                                    if emit(from, two, 0) {
+                                        return true;
+                                    }
                                 }
                             }
                         } else if (target >= 0 && to != self.ep) || target == -KING {
@@ -291,10 +303,14 @@ impl Board {
                         }
                         if to / 16 == 0 || to / 16 == 7 {
                             for promo in [QUEEN, ROOK, BISHOP, KNIGHT] {
-                                emit(from, to, promo)
+                                if emit(from, to, promo) {
+                                    return true;
+                                }
                             }
                         } else {
-                            emit(from, to, 0)
+                            if emit(from, to, 0) {
+                                return true;
+                            }
                         }
                     }
                     continue;
@@ -312,7 +328,9 @@ impl Board {
                         if target > 0 || target == -KING {
                             break;
                         }
-                        emit(from, to, 0);
+                        if emit(from, to, 0) {
+                            return true;
+                        }
                         if target != 0 || kind == KING || kind == KNIGHT {
                             break;
                         }
@@ -337,11 +355,20 @@ impl Board {
                         continue;
                     }
                     if !self.in_check() && !self.attacked(through, -side) {
-                        emit(from, to, 0)
+                        if emit(from, to, 0) {
+                            return true;
+                        }
                     }
                 }
             }
         }
+        false
+    }
+
+    pub fn tactical(&self, m: Move) -> bool {
+        m.promotion != 0
+            || self.at(m.to) != 0
+            || self.at(m.from).abs() == PAWN && m.from % 16 != m.to % 16
     }
 
     pub fn perft(&self, depth: u8) -> u128 {

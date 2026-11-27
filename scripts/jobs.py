@@ -78,14 +78,14 @@ def locked(name):
 
 
 @contextmanager
-def worker_slots(count):
+def worker_slots(count, *, selfplay=False):
     """Reserve a PC-wide project budget across concurrent drivers and retries."""
     if not 1 <= count <= 6:
         raise ValueError("worker count outside the six-slot budget")
     while True:
         handles = []
         try:
-            for slot in range(6):
+            for slot in ([6, 7, 8, 9, *range(6)] if selfplay else range(6)):
                 file = (CACHE / f"worker-{slot}.lock").open("a+b")
                 try:
                     file.seek(0)

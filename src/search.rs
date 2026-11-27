@@ -69,8 +69,31 @@ impl Tree<'_> {
         beta: i32,
     ) -> Option<i32> {
         self.visit()?;
-        let mut moves = b.moves();
-        if moves.is_empty() {
+        let check = b.in_check();
+        let stand = if depth == 0 {
+            a.score(self.net, b.side)
+        } else {
+            0
+        };
+        let leaf = depth == 0;
+        let static_leaf = leaf && (!self.limits.quiescence || ply >= self.horizon + 5);
+        let captures_only = leaf && !check;
+        // A stand-pat cutoff still needs a legal move to exclude stalemate.
+        if static_leaf || captures_only && stand >= beta {
+            return Some(if !b.generate(false, |_, _| true) {
+                if check { -MATE + i32::from(ply) } else { 0 }
+            } else if drawn(&b, &self.history) {
+                0
+            } else {
+                stand
+            });
+        }
+        let mut moves = Vec::with_capacity(if captures_only { 8 } else { 40 });
+        b.generate(captures_only, |m, child| {
+            moves.push((m, child));
+            false
+        });
+        if moves.is_empty() && (!captures_only || !b.generate(false, |_, _| true)) {
             return Some(if b.in_check() {
                 -MATE + i32::from(ply)
             } else {
@@ -81,23 +104,9 @@ impl Tree<'_> {
             return Some(0);
         }
         let mut best = -MATE;
-        if depth == 0 {
-            let stand = a.score(self.net, b.side);
-            if !self.limits.quiescence || ply >= self.horizon + 5 {
-                return Some(stand);
-            }
-            if !b.in_check() {
-                if stand >= beta {
-                    return Some(stand);
-                }
-                best = stand;
-                alpha = alpha.max(stand);
-                moves.retain(|(m, _)| {
-                    b.at(m.to) != 0
-                        || m.promotion != 0
-                        || b.at(m.from).abs() == 1 && m.from % 16 != m.to % 16
-                });
-            }
+        if captures_only {
+            best = stand;
+            alpha = alpha.max(stand);
         }
         order(&b, &mut moves, None);
         self.history.push(b);

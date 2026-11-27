@@ -1,0 +1,9 @@
+{
+  "label": "scale4",
+  "model": "7033300a67329ce11c52ee05e9863013f68185f74ff84f92b07dca5ecc8c2afa",
+  "engine": "d4f9b3106762c45792f315d40cd022963981b2efb178698ea4e0224fab02e7e4",
+  "seed": 1000000,
+  "nodes": 4096,
+  "games": 65536,
+  "quiescence": true
+}

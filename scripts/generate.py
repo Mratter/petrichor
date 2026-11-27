@@ -78,7 +78,7 @@ def run(args):
         if path.exists():
             return
         start = time.monotonic()
-        with worker_slots(1):
+        with worker_slots(1, selfplay=True):
             output = subprocess.check_output(
                 [
                     engine,
@@ -118,12 +118,13 @@ def run(args):
         for index, _ in enumerate(pool.map(game, range(args.games)), 1):
             if index % 32 == 0:
                 print(f"{index}/{args.games}", flush=True)
-    games = [
-        json.loads(gzip.decompress(p.read_bytes())) for p in sorted(shards.glob("*.gz"))
-    ]
+    files = sorted(shards.glob("*.gz"))
+    if len(files) != args.games:
+        raise ValueError("incomplete game set")
+    samples = sum(len(json.loads(gzip.decompress(path.read_bytes()))["samples"]) for path in files)
     elapsed = time.monotonic() - start
     rate = dict(
-        completed_this_run=len(games) - count, seconds=elapsed, workers=args.workers
+        completed_this_run=len(files) - count, seconds=elapsed, workers=args.workers
     )
     if args.packed:
         tmp = folder / "games.tmp"
@@ -135,7 +136,7 @@ def run(args):
         save(folder / "throughput.json", rate)
     if args.packed:
         release_shards(shards, folder / "games.zip")
-    print(sum(len(g["samples"]) for g in games), "training samples")
+    print(samples, "training samples")
 
 
 if __name__ == "__main__":
@@ -145,7 +146,7 @@ if __name__ == "__main__":
     parser.add_argument("seed", type=int)
     parser.add_argument("games", type=int)
     parser.add_argument("nodes", type=int)
-    parser.add_argument("--workers", type=int, choices=range(1, 7), default=3)
+    parser.add_argument("--workers", type=int, choices=range(1, 11), default=3)
     parser.add_argument("--quiescence", action="store_true")
     parser.add_argument("--packed", action="store_true")
     args = parser.parse_args()
