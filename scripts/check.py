@@ -121,15 +121,22 @@ def main(depth):
     from check_bridge import check as bridge_check
     from validate_data import check as data_check
     from report import report as strength_report
+    from check_match import check as match_check
+    from check_release import check as release_check
+    match_check()
+    release_check()
+    from audit_matches import check as audit_games
+    audit_games()
     uci_check()
     bridge_check()
     data_check()
     report += ["", *strength_report()]
     from check_web import check as web_check
     web_check()
-    (ROOT / "RESULTS.md").write_text("\n".join(report) + "\n")
+    (ROOT / "RESULTS.md").write_text("\n".join(report) + "\n", encoding="utf-8")
     print(report[2])
-    print(report[-1])
+    print(f"EPD suite: {len(suite_rows)} counts across {len(suite.splitlines())} positions.")
+    print("UCI, bridge, training data, match replay, release equivalence and browser checks passed.")
 
 
 if __name__ == "__main__":

@@ -3,11 +3,13 @@
   "posts": [
     "/api/challenge/bad/decline",
     "/api/challenge/ok/accept",
-    "/api/bot/game/local/move/g6g7"
+    "/api/bot/game/local/move/g6g7",
+    "/api/bot/game/black/move/d7d5"
   ],
   "streams": [
     "/api/stream/event",
     "/api/bot/game/stream/local",
-    "/api/bot/game/stream/local"
+    "/api/bot/game/stream/local",
+    "/api/bot/game/stream/black"
   ]
 }

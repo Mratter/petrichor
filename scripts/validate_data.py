@@ -1,95 +1,129 @@
 """Check game provenance, deterministic replay and integer inference from independent reads."""
+
 import gzip
 import hashlib
 import json
-from pathlib import Path
 import struct
 import statistics
 import subprocess
 
 from corpus import game_blobs
-from jobs import ENGINE, RESULTS, digest, save, restore_pin
+from jobs import ENGINE, RESULTS, save, restore_pin
 
-START="rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
-PIECES="PNBRQKpnbrqk"
+START = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+PIECES = "PNBRQKpnbrqk"
 
 
 def active(frame):
-    return sorted(64*PIECES.index(pc)+i for i,pc in enumerate(frame) if pc!=".")
+    return sorted(64 * PIECES.index(pc) + i for i, pc in enumerate(frame) if pc != ".")
 
 
-def value(vals,features,scale):
-    def hidden(indices,i):
-        return min(scale,max(0,vals[768*16+i]+sum(vals[f*16+i] for f in indices)))
-    flip=[((f//64+6)%12)*64+(f%64^56) for f in features]
-    return 400*sum((hidden(features,i)-hidden(flip,i))*vals[769*16+i] for i in range(16))/(scale*scale)
+def value(vals, features, scale):
+    def hidden(indices, i):
+        return min(
+            scale, max(0, vals[768 * 16 + i] + sum(vals[f * 16 + i] for f in indices))
+        )
+
+    flip = [((f // 64 + 6) % 12) * 64 + (f % 64 ^ 56) for f in features]
+    return (
+        400
+        * sum(
+            (hidden(features, i) - hidden(flip, i)) * vals[769 * 16 + i]
+            for i in range(16)
+        )
+        / (scale * scale)
+    )
 
 
 def check():
-    evidence={}
-    fingerprints={}
-    held_out={}
-    seeds=set()
-    verify_fen="5rk1/3p1p2/1p2p1p1/p1n1P2p/2P2P2/P1N1K1P1/7P/3R4 b - - 4 37"
-    features=active(subprocess.check_output([ENGINE,"replay",verify_fen],text=True).strip())
-    for model in sorted((RESULTS/"models").glob("*.nn")):
-        values=struct.unpack("<"+"h"*(770*16),model.read_bytes()[8:])
-        expected=-int(value(values,features,256))
-        actual=int(subprocess.check_output([ENGINE,"evaluate",model,verify_fen]))
-        if actual!=expected:
+    evidence = {}
+    fingerprints = {}
+    held_out = {}
+    seeds = set()
+    verify_fen = "5rk1/3p1p2/1p2p1p1/p1n1P2p/2P2P2/P1N1K1P1/7P/3R4 b - - 4 37"
+    features = active(
+        subprocess.check_output([ENGINE, "replay", verify_fen], text=True).strip()
+    )
+    for model in sorted((RESULTS / "models").glob("*.nn")):
+        values = struct.unpack("<" + "h" * (770 * 16), model.read_bytes()[8:])
+        expected = -int(value(values, features, 256))
+        actual = int(subprocess.check_output([ENGINE, "evaluate", model, verify_fen]))
+        if actual != expected:
             raise ValueError("integer inference differs from Python")
-        evidence[model.name]=dict(rust=actual,python=expected)
-    for folder in sorted((RESULTS/"selfplay").iterdir()):
-        if not (folder/"throughput.json").exists():
+        evidence[model.name] = dict(rust=actual, python=expected)
+    for folder in sorted((RESULTS / "selfplay").iterdir()):
+        if not (folder / "throughput.json").exists():
             continue
-        sha=hashlib.sha256()
-        plan=json.loads((folder/"plan.json").read_text())
-        count=0
-        held_out[folder.name]=[]
-        for idx,blob in enumerate(game_blobs(folder)):
+        sha = hashlib.sha256()
+        plan = json.loads((folder / "plan.json").read_text())
+        count = 0
+        held_out[folder.name] = []
+        for idx, blob in enumerate(game_blobs(folder)):
             sha.update(hashlib.sha256(blob).digest())
-            g=json.loads(gzip.decompress(blob))
-            if g["seed"] in seeds or g["seed"]!=plan["seed"]+idx:
+            g = json.loads(gzip.decompress(blob))
+            if g["seed"] in seeds or g["seed"] != plan["seed"] + idx:
                 raise ValueError("overlapping game seeds")
             seeds.add(g["seed"])
-            if g["seed"]%8==0:
+            if g["seed"] % 8 == 0:
                 held_out[folder.name].extend(row[2] for row in g["samples"][:2])
-            if idx==0:
-                net="material" if plan["model"]=="material" else restore_pin(plan["model"]+".nn")
-                engine=restore_pin(plan["engine"]+".exe")
-                args=[engine,"selfplay",str(g["seed"]),str(plan["nodes"]),net]
+            if idx == 0:
+                net = (
+                    "material"
+                    if plan["model"] == "material"
+                    else restore_pin(plan["model"] + ".nn")
+                )
+                engine = restore_pin(plan["engine"] + ".exe")
+                args = [engine, "selfplay", str(g["seed"]), str(plan["nodes"]), net]
                 if plan.get("quiescence"):
                     args.append("quiescence")
-                lines=subprocess.check_output(args,text=True).splitlines()
-                replay=[s[5:] for s in lines if s.startswith("move ")]
-                samples=[list(s.split()) for s in lines if s.startswith("sample ")]
-                samples=[[int(p),int(v),list(map(int,f.split(",")))] for _,p,v,f in samples]
-                if replay!=g["moves"] or samples!=g["samples"] or lines[-1]!=f'end {g["result"]} {g["reason"]}':
+                lines = subprocess.check_output(args, text=True).splitlines()
+                replay = [s[5:] for s in lines if s.startswith("move ")]
+                samples = [list(s.split()) for s in lines if s.startswith("sample ")]
+                samples = [
+                    [int(p), int(v), list(map(int, f.split(",")))]
+                    for _, p, v, f in samples
+                ]
+                if (
+                    replay != g["moves"]
+                    or samples != g["samples"]
+                    or lines[-1] != f"end {g['result']} {g['reason']}"
+                ):
                     raise ValueError("pinned self-play seed did not reproduce")
-            if idx%23==0:
-                frames=subprocess.check_output([ENGINE,"replay",START,*g["moves"]],text=True).splitlines()
-                for ply,_,features in g["samples"]:
-                    if active(frames[ply])!=sorted(features):
+            if idx % 23 == 0:
+                frames = subprocess.check_output(
+                    [ENGINE, "replay", START, *g["moves"]], text=True
+                ).splitlines()
+                for ply, _, features in g["samples"]:
+                    if active(frames[ply]) != sorted(features):
                         raise ValueError("stored features differ from legal game trace")
-                count+=1
-        fingerprints[folder.name]=sha.hexdigest()
-        evidence[folder.name]=dict(games_replayed=count,sha256=sha.hexdigest())
-    for path in (RESULTS/"models").glob("*.json"):
-        model=json.loads(path.read_text())
-        fp=path.with_suffix(".f32")
+                count += 1
+        fingerprints[folder.name] = sha.hexdigest()
+        evidence[folder.name] = dict(games_replayed=count, sha256=sha.hexdigest())
+    for path in (RESULTS / "models").glob("*.json"):
+        model = json.loads(path.read_text())
+        fp = path.with_suffix(".f32")
         if fp.exists():
-            vals=struct.unpack("<"+"f"*(770*16),fp.read_bytes())
-            q=struct.unpack("<"+"h"*(770*16),path.with_suffix(".nn").read_bytes()[8:])
-            if tuple(round(v*256) for v in vals)!=q:
+            vals = struct.unpack("<" + "f" * (770 * 16), fp.read_bytes())
+            q = struct.unpack(
+                "<" + "h" * (770 * 16), path.with_suffix(".nn").read_bytes()[8:]
+            )
+            if tuple(round(v * 256) for v in vals) != q:
                 raise ValueError("published quantization differs from fitted weights")
-            errors=[abs(value(vals,f,1)-int(value(q,f,256))) for label in model["data"] for f in held_out[label]]
-            evidence[path.stem+"-quantization"]=dict(positions=len(errors),mean_abs_cp=statistics.mean(errors),max_abs_cp=max(errors))
-        for label,sha in model.get("data",{}).items():
-            if fingerprints.get(label)!=sha:
+            errors = [
+                abs(value(vals, f, 1) - int(value(q, f, 256)))
+                for label in model["data"]
+                for f in held_out[label]
+            ]
+            evidence[path.stem + "-quantization"] = dict(
+                positions=len(errors),
+                mean_abs_cp=statistics.mean(errors),
+                max_abs_cp=max(errors),
+            )
+        for label, sha in model.get("data", {}).items():
+            if fingerprints.get(label) != sha:
                 raise ValueError(f"training input changed for {path.name}")
-    save(RESULTS/"training-audit.json",evidence)
+    save(RESULTS / "training-audit.json", evidence)
 
 
-if __name__=="__main__":
+if __name__ == "__main__":
     check()
-
