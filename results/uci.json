@@ -1,0 +1,59 @@
+{
+  "handshake": [
+    "id name chess-engine",
+    "id author Local project",
+    "option name EvalFile type string default builtin",
+    "option name Quiescence type check default true",
+    "option name Ponder type check default false",
+    "uciok"
+  ],
+  "nodes-1": [
+    "info nodes 1",
+    "bestmove c7c5"
+  ],
+  "nodes-128": [
+    "info depth 1 score cp 0 nodes 3 time 0 pv e7e5",
+    "info depth 2 score cp -37 nodes 38 time 0 pv e7e5",
+    "info nodes 128",
+    "bestmove e7e5"
+  ],
+  "nodes-1024": [
+    "info depth 1 score cp 0 nodes 3 time 0 pv e7e5",
+    "info depth 2 score cp -37 nodes 38 time 0 pv e7e5",
+    "info depth 3 score cp -9 nodes 629 time 0 pv e7e5",
+    "info nodes 1024",
+    "bestmove e7e5"
+  ],
+  "mate": [
+    "info depth 1 score mate 1 nodes 29 time 0 pv g6g7",
+    "info nodes 29",
+    "bestmove g6g7"
+  ],
+  "checkmate": [
+    "info nodes 0",
+    "bestmove 0000"
+  ],
+  "stalemate": [
+    "info nodes 0",
+    "bestmove 0000"
+  ],
+  "threefold": [
+    "info nodes 0",
+    "bestmove b1a3"
+  ],
+  "stop": [
+    "info nodes 53956",
+    "bestmove d2d3"
+  ],
+  "ponder": [
+    "info nodes 128",
+    "bestmove d2d3"
+  ],
+  "clock": [
+    "info nodes 52730",
+    "bestmove d2d3"
+  ],
+  "illegal": [
+    "info string illegal move e2e5"
+  ]
+}
