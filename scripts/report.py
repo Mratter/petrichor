@@ -191,6 +191,12 @@ def report():
         if curve_point(folder.name):
             useful = [(t, b) for t, b in games if game_score(t, row["candidate"]) == 1]
             tags, body = min(useful or games, key=lambda g: len(g[1]))
+            index = games.index((tags, body))
+            record = folder / f"{index // 2:04}.json"
+            referee = json.loads(record.read_text())["runner"]
+            endings = re.findall(
+                r"^Finished game \d+ \(.+?\): \S+ \{([^}]+)\}", referee, re.M
+            )
             moves = [m for m in body if re.fullmatch("[a-h][1-8][a-h][1-8][nbrq]?", m)]
             frames = subprocess.check_output(
                 [ENGINE, "replay", tags["FEN"], *moves], text=True
@@ -199,6 +205,8 @@ def report():
                 dict(
                     title=f"{name(tags['White'])} vs {name(tags['Black'])}",
                     result=tags["Result"],
+                    termination=endings[index % 2],
+                    source="../" + record.relative_to(ROOT).as_posix(),
                     moves=moves,
                     frames=frames,
                 )

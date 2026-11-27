@@ -41,6 +41,9 @@ def check():
             return True
 
         def do_POST(self):
+            if self.path == "/api/challenge/expired/accept":
+                self.send_error(410)
+                return
             if self.headers_ok():
                 posts.append(self.path)
 
@@ -54,7 +57,12 @@ def check():
                         type="challenge",
                         challenge=dict(challenge, variant={"key": "atomic"}, id="bad"),
                     ),
+                    dict(type="challenge", challenge=dict(challenge, id="expired")),
+                    dict(type="challenge", challenge=dict(challenge, id="cancel")),
+                    dict(type="challengeCanceled", challenge={"id": "cancel"}),
                     dict(type="challenge", challenge=challenge),
+                    dict(type="challenge", challenge=challenge),
+                    dict(type="challenge", challenge=dict(challenge, id="busy")),
                     dict(type="gameStart", game={"id": "local"}),
                 ]
             elif self.path == "/api/bot/game/stream/local":
@@ -96,19 +104,21 @@ def check():
             server.shutdown()
     expected = [
         "/api/challenge/bad/decline",
+        "/api/challenge/cancel/accept",
         "/api/challenge/ok/accept",
+        "/api/challenge/busy/decline",
         "/api/bot/game/local/move/g6g7",
     ]
     if (
-        len(posts) != 4
-        or posts[:3] != expected
-        or not posts[3].startswith("/api/bot/game/black/move/")
+        len(posts) != len(expected) + 1
+        or posts[:-1] != expected
+        or not posts[-1].startswith("/api/bot/game/black/move/")
         or streams.count("/api/bot/game/stream/local") != 2
     ):
         raise AssertionError((posts, streams))
     start = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
     subprocess.check_output(
-        [ENGINE, "replay", start, "e2e4", posts[3].rsplit("/", 1)[1]]
+        [ENGINE, "replay", start, "e2e4", posts[-1].rsplit("/", 1)[1]]
     )
     save(
         RESULTS / "bridge-mock.json",

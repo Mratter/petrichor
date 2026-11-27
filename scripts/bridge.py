@@ -185,19 +185,27 @@ def listen(client, account, model, quiescence, once=False):
             for event in client.stream("/api/stream/event"):
                 if event["type"] == "challenge":
                     c = event["challenge"]
+                    if c["id"] == pending:
+                        continue
                     if (
                         c["variant"]["key"] == "standard"
                         and c["timeControl"]["type"] == "clock"
                         and c["speed"] != "ultraBullet"
-                        and pending in (None, c["id"])
+                        and pending is None
                     ):
                         action = "accept"
-                        pending = c["id"]
                     else:
                         action = "decline"
-                    client.post(
-                        "/api/challenge/" + quote(c["id"], safe="") + "/" + action
-                    )
+                    try:
+                        client.post(
+                            "/api/challenge/" + quote(c["id"], safe="") + "/" + action
+                        )
+                    except HTTPError as exc:
+                        if exc.code in (404, 410):
+                            continue
+                        raise
+                    if action == "accept":
+                        pending = c["id"]
                 if (
                     event["type"] in ("challengeCanceled", "challengeDeclined")
                     and event["challenge"]["id"] == pending

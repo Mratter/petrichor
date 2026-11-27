@@ -93,6 +93,13 @@ def build(manifests):
             lo, hi = score_interval(mean, n)
             estimate = fit(mean, ratings)
             interval = [fit(lo, ratings), fit(hi, ratings)]
+            for opp, record in records.items():
+                record["observed_score"] = per_opp[opp]
+                record["fitted_score"] = (
+                    1 / (1 + 10 ** ((rows[opp]["elo"] - estimate) / 400))
+                    if estimate is not None
+                    else mean
+                )
             sensitivity = [
                 fit(mean, [r["elo"] - r["minus"] for r in rows.values()]),
                 fit(mean, [r["elo"] + r["plus"] for r in rows.values()]),
@@ -114,6 +121,7 @@ def build(manifests):
                 anchor_sensitivity=sensitivity,
                 per_opponent_score=per_opp,
                 by_opponent=records,
+                opening_scores=clusters,
                 mean_cpu=statistics.mean(loads),
                 peak_cpu=max(loads),
             )
@@ -132,15 +140,16 @@ def build(manifests):
             ]
             lines += [
                 "",
-                "| Official release | CCRL Blitz anchor | Games | W / D / L | Mean CPU | Peak CPU |",
-                "|---|---:|---:|---|---:|---:|",
+                "| Official release | CCRL Blitz anchor | Games | W / D / L | Score | Fitted score | Mean CPU | Peak CPU |",
+                "|---|---:|---:|---|---:|---:|---:|---:|",
             ]
             for opp, stats in records.items():
                 anchor = rows[opp]
                 wdl = " / ".join(map(str, stats["wdl"]))
                 lines.append(
                     f"| {anchor['name']} | {anchor['elo']} (+{anchor['plus']}/−{anchor['minus']}) | "
-                    f"{sum(stats['wdl'])} | {wdl} | {stats['mean_cpu']:.1f}% | {stats['peak_cpu']:.1f}% |"
+                    f"{sum(stats['wdl'])} | {wdl} | {stats['observed_score']:.1%} | {stats['fitted_score']:.1%} | "
+                    f"{stats['mean_cpu']:.1f}% | {stats['peak_cpu']:.1f}% |"
                 )
     if not reports:
         lines += [

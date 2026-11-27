@@ -55,7 +55,8 @@ function show() {
         }
     }
     const status = ply===0 ? "Opening position" : `Ply ${ply} of ${game.moves.length} · ${move}`;
-    el("result").textContent = "Final score "+game.result;
+    el("result").textContent = `${game.termination} after ${game.moves.length} plies from the test position (${game.result}).`;
+    el("record").href = game.source;
     el("position").textContent = status;
     el("board").setAttribute("aria-label",game.title+", "+status);
     el("prev").disabled = ply===0;
