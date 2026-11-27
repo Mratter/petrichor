@@ -13,3 +13,5 @@ The [download manifest](scripts/assets.json) pins the upstream release or revisi
 ## Rule fixtures
 
 [fixtures/perft.tsv](fixtures/perft.tsv) transcribes the six standard positions, the published mirror of the promotion position and their expected leaf totals. Each row starts at depth one. At depth zero the counter returns one for the current position. These fixtures are test inputs. [Perft Results](https://www.chessprogramming.org/Perft_Results)
+
+The additional EPD regression suite is the data file published by EngineTests. The check verifies its SHA-256 and compares every listed depth. [Pinned fixture](https://github.com/TerjeKir/EngineTests/blob/a3e8bf803ec4a97bb06ed0ff00611772a05c3b75/testfiles/perftsuite.epd)

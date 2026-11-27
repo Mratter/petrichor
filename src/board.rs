@@ -12,7 +12,7 @@ const NEIGHBORS: [i8; 8] = [1, -1, 16, -16, 15, 17, -15, -17];
 const JUMPS: [i8; 8] = [14, 18, 31, 33, -14, -18, -31, -33];
 const NONE: u8 = 255;
 
-#[derive(Clone, Copy)]
+#[derive(Clone, Copy, Eq, PartialEq, Hash)]
 pub struct Board {
     squares: [i8; 128],
     side: i8,
@@ -340,6 +340,34 @@ impl Board {
         });
         nodes
     }
+
+    pub fn cached_perft(
+        &self,
+        depth: u8,
+        cache: &mut std::collections::HashMap<(Board, u8), u128>,
+    ) -> u128 {
+        if depth < 2 {
+            return self.perft(depth);
+        }
+        // Perft ignores draw claims. Positions with different clocks have identical subtrees.
+        let key = (
+            Self {
+                halfmoves: 0,
+                ..*self
+            },
+            depth,
+        );
+        if let Some(n) = cache.get(&key) {
+            return *n;
+        }
+        let mut nodes = 0;
+        self.legal_moves(|_, child| nodes += child.cached_perft(depth - 1, cache));
+        if cache.len() >= 200_000 {
+            cache.clear()
+        }
+        cache.insert(key, nodes);
+        nodes
+    }
 }
 
 #[cfg(test)]
@@ -378,5 +406,23 @@ mod tests {
         ] {
             assert!(Board::from_fen(fen).is_err());
         }
+    }
+
+    #[test]
+    fn cached_count_matches_direct_count() {
+        let b = Board::from_fen("8/2p5/3p4/KP5r/1R3p1k/8/4P1P1/8 w - - 0 1").unwrap();
+        assert_eq!(b.cached_perft(4, &mut Default::default()), b.perft(4));
+    }
+
+    #[test]
+    fn rook_capture_retires_both_castling_rights_on_that_file() {
+        let b = Board::from_fen("r3k2r/8/8/8/8/8/8/R3K2R w KQkq - 0 1").unwrap();
+        let child = b.apply(Move {
+            from: 0,
+            to: 112,
+            promotion: 0,
+        });
+        assert_eq!(child.rights, 5);
+        assert_eq!(child.halfmoves, 0);
     }
 }
