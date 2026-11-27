@@ -32,7 +32,9 @@ fn run() -> Result<(), String> {
             let n = eval::Network::load(std::path::Path::new(net))?;
             println!("{}", eval::Acc::new(&b, Some(&n)).score(Some(&n), b.side));
         }
-        [cmd, seed, nodes, path] if cmd == "selfplay" => {
+        [cmd, seed, nodes, path, options @ ..]
+            if cmd == "selfplay" && (options.is_empty() || options == ["quiescence"]) =>
+        {
             let net = if path == "material" {
                 None
             } else {
@@ -42,6 +44,7 @@ fn run() -> Result<(), String> {
                 seed.parse().map_err(|_| "bad seed")?,
                 nodes.parse().map_err(|_| "bad nodes")?,
                 net.as_ref(),
+                !options.is_empty(),
             );
         }
         [command, depth, fen] if command == "perft" => {

@@ -1,0 +1,9 @@
+{
+  "label": "tactical1",
+  "model": "971d4cdef81b513d6a082d727dc1fe05ab2072cee7bce436d3631b8ed326ec53",
+  "engine": "cc3e52bd0b5a5f176b357f5bef406988e2a7f5e672b37e97b5b0fe85496bcb06",
+  "seed": 50000,
+  "nodes": 2048,
+  "games": 2048,
+  "quiescence": true
+}

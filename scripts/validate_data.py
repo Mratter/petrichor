@@ -6,6 +6,7 @@ from pathlib import Path
 import struct
 import subprocess
 
+from corpus import game_blobs
 from jobs import ENGINE, RESULTS, digest, save
 
 START="rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
@@ -42,8 +43,7 @@ def check():
         sha=hashlib.sha256()
         plan=json.loads((folder/"plan.json").read_text())
         count=0
-        for idx,path in enumerate(sorted(folder.glob("*.gz"))):
-            blob=path.read_bytes()
+        for idx,blob in enumerate(game_blobs(folder)):
             sha.update(hashlib.sha256(blob).digest())
             g=json.loads(gzip.decompress(blob))
             if g["seed"] in seeds or g["seed"]!=plan["seed"]+idx:

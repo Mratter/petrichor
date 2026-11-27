@@ -58,6 +58,18 @@ def read_games(text):
     return games
 
 
+def repair_pgn(work):
+    config=work/"config.json"
+    state=json.loads(config.read_text())
+    count=sum(s["wins"]+s["losses"]+s["draws"] for s in state["stats"].values())
+    # Keep exactly the complete pairs included in Fastchess's checkpoint.
+    file=work/"games.pgn"
+    blocks=re.findall(r"^\[Event .*?(?=^\[Event |\Z)",file.read_text() if file.exists() else "",re.S|re.M)
+    if count%2 or len(blocks)<count:
+        raise ValueError("inconsistent match checkpoint")
+    file.write_text("".join(blocks[:count]))
+
+
 def run(args, single_pair=False):
     folder=RESULTS/"matches"/args.label
     folder.mkdir(parents=True,exist_ok=True)
@@ -101,14 +113,7 @@ def run(args, single_pair=False):
         command=[*base,"-rounds",str(args.pairs),"-sprt","elo0=0",f"elo1={args.sprt}",
                  "alpha=0.05","beta=0.05","model=logistic"]
         if config.exists():
-            state=json.loads(config.read_text())
-            count=sum(s["wins"]+s["losses"]+s["draws"] for s in state["stats"].values())
-            # Keep exactly the complete pairs included in Fastchess's checkpoint.
-            file=work/"games.pgn"
-            blocks=re.findall(r"^\[Event .*?(?=^\[Event |\Z)",file.read_text(),re.S|re.M)
-            if count%2 or len(blocks)<count:
-                raise ValueError("inconsistent match checkpoint")
-            file.write_text("".join(blocks[:count]))
+            repair_pgn(work)
             command=[base[0],"-config","file=config.json"]
         proc=subprocess.run(command,cwd=work,env=env,creationflags=subprocess.CREATE_NO_WINDOW,capture_output=True,text=True)
         transcript=proc.stdout+proc.stderr

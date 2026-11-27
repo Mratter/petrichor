@@ -9,6 +9,7 @@ import subprocess
 
 from jobs import ENGINE, RESULTS, ROOT, digest, save
 from matches import read_games
+from corpus import game_blobs
 
 NAMES={"g0":"Random weights","g1early":"Generation one (early)","g1":"Generation one",
        "g2":"Generation two","material":"Material","minimal041":"MinimalChess 0.4.1",
@@ -140,7 +141,7 @@ def report():
         if not through.exists():
             continue
         rate=json.loads(through.read_text())
-        games=[json.loads(gzip.decompress(p.read_bytes())) for p in folder.glob("*.gz")]
+        games=[json.loads(gzip.decompress(blob)) for blob in game_blobs(folder)]
         plan=json.loads((folder/"plan.json").read_text())
         if len(games)!=plan["games"] or len({g["seed"] for g in games})!=len(games):
             raise ValueError("game count mismatch")

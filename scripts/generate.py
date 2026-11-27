@@ -6,6 +6,7 @@ import json
 from pathlib import Path
 import subprocess
 import time
+from zipfile import ZipFile
 
 from jobs import CACHE, ENGINE, RESULTS, digest, locked, save, snapshot, restore_pin
 
@@ -16,6 +17,8 @@ def run(args):
     model = "material" if args.model == "material" else str(snapshot(Path(args.model)))
     plan = dict(label=args.label, model="material" if model=="material" else Path(model).stem,
                 engine=digest(ENGINE), seed=args.seed, nodes=args.nodes, games=args.games)
+    if args.quiescence:
+        plan["quiescence"]=True
     manifest = folder / "plan.json"
     if manifest.exists():
         old = json.loads(manifest.read_text())
@@ -31,13 +34,18 @@ def run(args):
         engine = snapshot(ENGINE)
         save(manifest, plan)
 
+    shards=CACHE/("shards-"+args.label) if args.packed else folder
+    shards.mkdir(exist_ok=True)
+    if args.packed and (folder/"games.zip").exists() and (folder/"throughput.json").exists():
+        return
+
     def game(index):
-        path = folder / f"{index:05}.gz"
+        path = shards / f"{index:05}.gz"
         if path.exists():
             return
         start = time.monotonic()
         output = subprocess.check_output([engine, "selfplay", str(args.seed+index),
-                                          str(args.nodes), model], text=True, creationflags=subprocess.CREATE_NO_WINDOW).splitlines()
+                                          str(args.nodes), model, *(["quiescence"] if args.quiescence else [])], text=True, creationflags=subprocess.CREATE_NO_WINDOW).splitlines()
         if not output[-1].startswith("end "):
             raise ValueError("incomplete game")
         result, reason = output[-1].split()[1:]
@@ -50,15 +58,21 @@ def run(args):
         tmp.write_bytes(gzip.compress(json.dumps(data,separators=(",",":")).encode(),mtime=0))
         tmp.replace(path)
     start = time.monotonic()
-    count = len(list(folder.glob("*.gz")))
+    count = len(list(shards.glob("*.gz")))
     with ThreadPoolExecutor(max_workers=args.workers) as pool:
         for index, _ in enumerate(pool.map(game,range(args.games)),1):
             if index%32==0:
                 print(f"{index}/{args.games}",flush=True)
-    games = [json.loads(gzip.decompress(p.read_bytes())) for p in sorted(folder.glob("*.gz"))]
+    games = [json.loads(gzip.decompress(p.read_bytes())) for p in sorted(shards.glob("*.gz"))]
     elapsed = time.monotonic()-start
     rate = dict(completed_this_run=len(games)-count,seconds=elapsed,workers=args.workers)
-    if rate["completed_this_run"]:
+    if args.packed:
+        tmp=folder/"games.tmp"
+        with ZipFile(tmp,"w") as archive:
+            for shard in sorted(shards.glob("*.gz")):
+                archive.write(shard,shard.name)
+        tmp.replace(folder/"games.zip")
+    if rate["completed_this_run"] or not (folder/"throughput.json").exists():
         save(folder/"throughput.json",rate)
     print(sum(len(g["samples"]) for g in games),"training samples")
 
@@ -71,6 +85,8 @@ if __name__=="__main__":
     parser.add_argument("games",type=int)
     parser.add_argument("nodes",type=int)
     parser.add_argument("--workers",type=int,choices=range(1,7),default=3)
+    parser.add_argument("--quiescence",action="store_true")
+    parser.add_argument("--packed",action="store_true")
     args=parser.parse_args()
     with locked("generate-"+args.label):
         run(args)

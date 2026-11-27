@@ -10,6 +10,7 @@ import struct
 import subprocess
 import time
 
+from corpus import game_blobs
 from jobs import CACHE, RESULTS, digest, locked, save
 from network import WIDTH, MODELS, export
 
@@ -31,10 +32,7 @@ def train(args):
     for label in args.data:
         folder = RESULTS/"selfplay"/label
         plan=json.loads((folder/"plan.json").read_text())
-        paths=sorted(folder.glob("*.gz"))
-        if len(paths)!=plan["games"]:
-            raise ValueError(f"incomplete self-play {label}")
-        data[label]=paths
+        data[label]=(folder,plan["games"])
 
     # Train a shared piece offset as well as each square-specific row. Folding
     # the offsets into the rows leaves only one lookup per piece at inference.
@@ -58,10 +56,11 @@ def train(args):
     samples=[[],[]]
     targets=[[],[]]
     receipts={}
-    for label,paths in data.items():
+    for label,(folder,expected) in data.items():
         sha=hashlib.sha256()
-        for p in paths:
-            blob=p.read_bytes()
+        count=0
+        for blob in game_blobs(folder):
+            count+=1
             sha.update(hashlib.sha256(blob).digest())
             g=json.loads(gzip.decompress(blob))
             split=int(g["seed"]%8==0)
@@ -69,6 +68,8 @@ def train(args):
                 samples[split].append(f)
                 weight=0 if g["reason"]=="truncated" else 0.35
                 targets[split].append((1-weight)*math.tanh(cp/400)+weight*g["result"])
+        if count!=expected:
+            raise ValueError(f"incomplete self-play {label}")
         receipts[label]=sha.hexdigest()
     def dense(rows):
         x=torch.zeros(len(rows),2,768)
@@ -88,7 +89,7 @@ def train(args):
         with torch.serialization.safe_globals([torch.torch_version.TorchVersion]):
             state=torch.load(checkpoint,map_location="cpu",weights_only=True)
         # Earlier runs stored TorchVersion as a str subclass. The optimization is identical.
-        if state["plan"]["trainer"]=="ee43f7465f62f4e8101eaac5e0ea88fd810afc4f45d2ec4411881047838d0a75":
+        if state["plan"]["trainer"] in ("ee43f7465f62f4e8101eaac5e0ea88fd810afc4f45d2ec4411881047838d0a75","c96c2f7db1db19558bd8e937489aa8378dba14200d6ab475e5aa7eee2e949c6d"):
             plan["trainer"]=state["plan"]["trainer"]
         if state["plan"]!=plan:
             raise ValueError("training inputs changed")

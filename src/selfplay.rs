@@ -28,13 +28,14 @@ pub fn features(b: &Board) -> Vec<u16> {
         })
         .collect()
 }
-pub fn game(seed: u64, nodes: u64, net: Option<&Network>) {
+pub fn game(seed: u64, nodes: u64, net: Option<&Network>, quiescence: bool) {
     let mut b = Board::from_fen(START).unwrap();
     let mut history = Vec::new();
     let mut rng = Random(seed);
     let off = AtomicBool::new(false);
     let limits = Limits {
         nodes,
+        quiescence,
         ..Default::default()
     };
     let opening = 4 + rng.next() % 9;

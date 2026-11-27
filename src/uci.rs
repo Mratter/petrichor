@@ -110,6 +110,7 @@ pub fn run() -> Result<(), String> {
     let mut hist = Vec::new();
     let builtin = Arc::new(Network::from_bytes(crate::champion::WEIGHTS)?);
     let mut quiescence = crate::champion::QUIESCENCE;
+    let mut debug = false;
     let mut worker = None;
     let mut net = Some(builtin.clone());
     for input in io::stdin().lock().lines() {
@@ -124,6 +125,7 @@ pub fn run() -> Result<(), String> {
                 env!("CARGO_PKG_NAME"),
                 crate::champion::QUIESCENCE
             ),
+            "debug" => debug = args == ["on"],
             "isready" => println!("readyok"),
             "quit" => break,
             "stop" => finish(&mut worker),
@@ -176,6 +178,12 @@ pub fn run() -> Result<(), String> {
                     }
                 };
                 l.quiescence = quiescence;
+                if debug {
+                    println!(
+                        "info string search limits nodes {} depth {} clock {:?}",
+                        l.nodes, l.depth, l.time
+                    );
+                }
                 let stop = Arc::new(AtomicBool::new(false));
                 let ponder = Arc::new(AtomicBool::new(pondering));
                 let s = stop.clone();
