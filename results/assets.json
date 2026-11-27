@@ -1,0 +1,44 @@
+[
+  {
+    "file": "fastchess.exe",
+    "sha256": "a7aa6762058e1f699809e9f3d1a35b609e90dbb2c3dde32d99099d641780eb9b",
+    "archive_sha256": "e4c66cceec4122d0638022da55e6841487a1dd9a4819685893749dbd7c645033",
+    "version": "fastchess alpha 1.8.3 compiled for windows-latest 20261107-d7b47e8 (CI)"
+  },
+  {
+    "file": "minimalchess.exe",
+    "sha256": "48fffe931c6afa9c48e597f35a2bbc3f2727e63b5b7907bc45d0a6225289ca23",
+    "archive_sha256": "fef7166eccd8224dca1ed51a3d3f9723a66ba901b0130ac89c9cc45233056ef4",
+    "handshake": [
+      "id name MinimalChess 0.2",
+      "uciok",
+      "readyok"
+    ]
+  },
+  {
+    "file": "blunder.exe",
+    "sha256": "715d196e0bb1cb04be8693c97c3f1680a8b16a8e2e9e7a74cda16c008e0ae923",
+    "archive_sha256": "6d78c63bbc7eefa2a074c82321d79da52fd3b791ff2c0a5581c78f0356fa69e9",
+    "handshake": [
+      "id name Blunder 5.0.0",
+      "uciok",
+      "readyok"
+    ]
+  },
+  {
+    "file": "weiss.exe",
+    "sha256": "d507008789556091e377fe6ac68f13408107806167b47297bcdb719fc9daaf15",
+    "archive_sha256": "37673be5eaaacebcb005ce1151b94a44503ee02f44cbd0d6b69a072f352b2625",
+    "handshake": [
+      "id name weiss 0.7",
+      "uciok",
+      "readyok"
+    ]
+  },
+  {
+    "file": "openings.epd",
+    "sha256": "dc91f225bc93e7ec091095bf8264595da33d36b9d3ac97ddd2dd54bc3a094fa4",
+    "archive_sha256": "d816b8b97f2050ca728502f1dd84f556ee09c2e5b36527783de5930eaff39dd6",
+    "positions": 40457
+  }
+]

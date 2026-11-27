@@ -1,0 +1,32 @@
+[
+  {
+    "file": "fastchess.exe",
+    "url": "https://github.com/Disservin/fastchess/releases/download/v1.8.3-alpha/fastchess-windows-x86-64.zip",
+    "sha256": "e4c66cceec4122d0638022da55e6841487a1dd9a4819685893749dbd7c645033",
+    "member": "fastchess-windows-x86-64/fastchess.exe"
+  },
+  {
+    "file": "minimalchess.exe",
+    "url": "https://github.com/lithander/MinimalChessEngine/releases/download/v0.2/MinimalChess.0.2.Windows.zip",
+    "sha256": "fef7166eccd8224dca1ed51a3d3f9723a66ba901b0130ac89c9cc45233056ef4",
+    "member": "MinimalChess 0.2 Windows/MinimalChessEngine.exe"
+  },
+  {
+    "file": "blunder.exe",
+    "url": "https://github.com/deanmchris/blunder/releases/download/v5.0.0/blunder-5.0.0.zip",
+    "sha256": "6d78c63bbc7eefa2a074c82321d79da52fd3b791ff2c0a5581c78f0356fa69e9",
+    "member": "blunder-5.0.0/windows/blunder.exe"
+  },
+  {
+    "file": "weiss.exe",
+    "url": "https://github.com/TerjeKir/weiss/releases/download/v0.7/weiss-0.7-windows-collection.zip",
+    "sha256": "37673be5eaaacebcb005ce1151b94a44503ee02f44cbd0d6b69a072f352b2625",
+    "member": "weiss-nopopcnt.exe"
+  },
+  {
+    "file": "openings.epd",
+    "url": "https://raw.githubusercontent.com/official-stockfish/books/37751b08db745aa02babfa74056dd1168b9da803/2moves_v1.epd.zip",
+    "sha256": "d816b8b97f2050ca728502f1dd84f556ee09c2e5b36527783de5930eaff39dd6",
+    "member": "2moves_v1.epd"
+  }
+]
