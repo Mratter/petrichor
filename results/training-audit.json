@@ -16,23 +16,28 @@
     "python": 29
   },
   "bootstrap": {
-    "games_replayed": 14,
+    "games_replayed": 320,
+    "samples_replayed": 12101,
     "sha256": "b06eb19c0e23e9e7299ca30ec516d98ba504bf4528d14c711ccec87cbb61a1a1"
   },
   "learned1": {
-    "games_replayed": 23,
+    "games_replayed": 512,
+    "samples_replayed": 16316,
     "sha256": "f4e4bfb3640f2706fa43f65367312affd63394c1545644128f8ddca9fb769903"
   },
   "learned2": {
-    "games_replayed": 90,
+    "games_replayed": 2048,
+    "samples_replayed": 61062,
     "sha256": "a44013bfcb2165b0b3254e137aeff99c421bad173b58b03f61ca779ce05a35c6"
   },
   "random0": {
-    "games_replayed": 5,
+    "games_replayed": 96,
+    "samples_replayed": 4169,
     "sha256": "a4bc566fa0161b0386350741fb7972db0ce237bbcae8f6f01e01c9bd9d4f5156"
   },
   "tactical1": {
-    "games_replayed": 90,
+    "games_replayed": 2048,
+    "samples_replayed": 67253,
     "sha256": "b1343f179c6f4d8fcd35d125aaf2bfefcfd55c54b2936a6d120c698bd0dd6dda"
   },
   "g1early-quantization": {

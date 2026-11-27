@@ -19,6 +19,33 @@ def active(frame):
     return sorted(64 * PIECES.index(pc) + i for i, pc in enumerate(frame) if pc != ".")
 
 
+def verify_batch(games):
+    lines = [
+        "\t".join(
+            (START, " ".join(g["moves"]), " ".join(str(row[0]) for row in g["samples"]))
+        )
+        for g in games
+    ]
+    traces = subprocess.check_output(
+        [ENGINE, "verify-games"], input="\n".join(lines), text=True
+    ).splitlines()
+    for game, trace in zip(games, traces, strict=True):
+        result, reason, frames = trace.split("\t")
+        if game["reason"] == "truncated":
+            if len(game["moves"]) != 320 or game["result"] != 0 or result != "ongoing":
+                raise ValueError("incorrect self-play truncation")
+        elif (
+            reason != game["reason"]
+            or result != {-1: "0-1", 0: "1/2-1/2", 1: "1-0"}[game["result"]]
+        ):
+            raise ValueError("incorrect self-play outcome")
+        for frame, (_, _, features) in zip(
+            frames.split(), game["samples"], strict=True
+        ):
+            if active(frame) != sorted(features):
+                raise ValueError(f"feature mismatch in game {game['seed']}")
+
+
 def value(vals, features, scale):
     def hidden(indices, i):
         return min(
@@ -59,7 +86,9 @@ def check():
             continue
         sha = hashlib.sha256()
         plan = json.loads((folder / "plan.json").read_text())
-        count = 0
+        batch = []
+        games_replayed = 0
+        samples_replayed = 0
         held_out[folder.name] = []
         for idx, blob in enumerate(game_blobs(folder)):
             sha.update(hashlib.sha256(blob).digest())
@@ -102,16 +131,22 @@ def check():
                     or lines[-1] != f"end {g['result']} {g['reason']}"
                 ):
                     raise ValueError("pinned self-play seed did not reproduce")
-            if idx % 23 == 0:
-                frames = subprocess.check_output(
-                    [ENGINE, "replay", START, *g["moves"]], text=True
-                ).splitlines()
-                for ply, _, features in g["samples"]:
-                    if active(frames[ply]) != sorted(features):
-                        raise ValueError("stored features differ from legal game trace")
-                count += 1
+            batch.append(g)
+            games_replayed += 1
+            samples_replayed += len(g["samples"])
+            if len(batch) == 64:
+                verify_batch(batch)
+                batch.clear()
+        if batch:
+            verify_batch(batch)
+        if games_replayed != plan["games"]:
+            raise ValueError("incomplete corpus")
         fingerprints[folder.name] = sha.hexdigest()
-        evidence[folder.name] = dict(games_replayed=count, sha256=sha.hexdigest())
+        evidence[folder.name] = dict(
+            games_replayed=games_replayed,
+            samples_replayed=samples_replayed,
+            sha256=sha.hexdigest(),
+        )
     for path in (RESULTS / "models").glob("*.json"):
         model = json.loads(path.read_text())
         fp = path.with_suffix(".f32")

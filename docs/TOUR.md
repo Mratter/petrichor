@@ -26,6 +26,8 @@ A game starts at the standard initial board. A seeded opening prefix and occasio
 
 The trainer expresses targets from White's perspective. It compresses the search score through a hyperbolic tangent and blends it with the game result. It discards the outcome term on truncated games. Game seeds decide which entire games go into validation. Positions from the same opening can recur across different games. During training, a shared piece-type offset lets evidence about a rook transfer across squares. The exporter folds that offset into the piece-square rows before quantization. [Trainer](../scripts/train.py) · [Binary format](../scripts/network.py)
 
+The corpus audit plays every recorded move from the initial board, checks the game ending and compares every sampled feature list with the pieces on that board. It also runs the original generator on the first seed of each corpus and checks its search scores. The common holdout table then compares all generations on the same positions from games excluded from fitting. [Replay](../src/replay.rs) · [Audit records](../results/training-audit.json)
+
 ## Which changes earned a place
 
 The learning curve has two series. In one, both players stop at the nominal search horizon. In the other, both can search tactical continuations. Each generation plays the same material evaluator on the same paired openings at a fixed node budget. Separate SPRTs decide promotion. The fixed-length head-to-head matches below estimate the size of accepted changes independently of the stopping decision. A player that wins or loses every game has only a one-sided bound. [Change ledger](../RESULTS.md) · [Frozen gate games](../results/matches/)

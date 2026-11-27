@@ -3,6 +3,7 @@ mod champion;
 mod eval;
 mod game;
 mod relay;
+mod replay;
 mod search;
 mod selfplay;
 mod uci;
@@ -12,34 +13,7 @@ fn run() -> Result<(), String> {
     let args: Vec<_> = std::env::args().skip(1).collect();
     match args.as_slice() {
         [] => return uci::run(),
-        [cmd] if cmd == "verify-games" => {
-            use std::io::BufRead;
-            for input in std::io::stdin().lock().lines() {
-                let line = input.map_err(|e| e.to_string())?;
-                let (fen, moves) = line.split_once('\t').ok_or("expected FEN and moves")?;
-                let mut board = Board::from_fen(fen)?;
-                let mut history = Vec::new();
-                for name in moves.split_whitespace() {
-                    let next = board.play(name)?;
-                    history.push(board);
-                    board = next;
-                }
-                let ending = if board.moves().is_empty() {
-                    if !board.in_check() {
-                        "1/2-1/2"
-                    } else if board.side > 0 {
-                        "0-1"
-                    } else {
-                        "1-0"
-                    }
-                } else if game::drawn(&board, &history) {
-                    "1/2-1/2"
-                } else {
-                    "ongoing"
-                };
-                println!("{ending}");
-            }
-        }
+        [cmd] if cmd == "verify-games" => return replay::verify_games(),
         [cmd, path] if cmd == "relay" => return relay::run(path).map_err(|e| e.to_string()),
         [cmd, fen, moves @ ..] if cmd == "replay" => {
             let mut b = Board::from_fen(fen)?;
@@ -47,12 +21,7 @@ fn run() -> Result<(), String> {
                 if let Some(m) = step {
                     b = b.play(m)?;
                 }
-                println!(
-                    "{}",
-                    game::squares()
-                        .map(|sq| "kqrbnp.PNBRQK".as_bytes()[(b.at(sq) + 6) as usize] as char)
-                        .collect::<String>()
-                );
+                println!("{}", replay::frame(&b));
             }
         }
         [cmd, net, fen] if cmd == "evaluate" => {
