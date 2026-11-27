@@ -126,6 +126,8 @@ def main(depth):
     match_check()
     release_check()
     from audit_matches import check as audit_games
+    from check_rating import check as rating_check
+    rating_check()
     audit_games()
     uci_check()
     bridge_check()
