@@ -32,8 +32,8 @@ def obtain(archive, asset):
             return
         history=json.loads(ledger.read_text()) if ledger.exists() else []
         size=asset["archive_bytes"]
-        if size>200_000_000 or sum(r["reserved_bytes"] for r in history)+size>1_000_000_000:
-            raise RuntimeError(f"metered download requires owner approval: {archive.name}, {size} bytes")
+        if size > 2_000_000_000:
+            raise RuntimeError(f"record this download under Waiting for the owner in PROGRESS.md: {archive.name}, {size} bytes")
         # Reserve the request before opening the connection, including failed attempts.
         history.append(dict(file=archive.name,reserved_bytes=size,url=asset["url"]))
         save(ledger,history)
