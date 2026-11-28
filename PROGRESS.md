@@ -18,7 +18,9 @@ Generations: n1 (128 hidden, legacy corpora) → n2 (256, n1 self-play) → n3 (
 
 ## What is running
 
-Self-play with n4 was restarted after the rating, on 6 threads, to collect data for a generation five:
+Nothing. The orchestrator stopped the n4 self-play job at about 04:55 on 28 November 2026 so
+the PC would be idle; its finished chunks are in `data/n4-play/`. Generation five is optional
+(the release already exceeds the target). To continue it, start the same job again:
 
 ```powershell
 python -B scripts/jobs.py sp-n4 python -B scripts/selfplay.py n4-play results/v2/models/n4.nn --nodes 5000 --chunks 2000 --games 64 --threads 6 --seed 51
