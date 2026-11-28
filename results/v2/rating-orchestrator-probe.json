@@ -1,0 +1,40 @@
+{
+  "label": "orchestrator-probe",
+  "tc": "10+0.1",
+  "engine": "a4c1cb7f7f74de12a8bc1a7e3bd43e8f3bd82c149a2688a6ba44ff6872badd28.exe",
+  "net": "builtin",
+  "games": 48,
+  "openings": 24,
+  "rating": 2695,
+  "interval95": [
+    2602,
+    2793
+  ],
+  "bootstrap_replicas": 2000,
+  "opponents": {
+    "weiss010": {
+      "name": "Weiss 0.10 64-bit",
+      "ccrl_blitz": 2847,
+      "games": 24,
+      "wins": 9,
+      "draws": 2,
+      "losses": 13,
+      "score": 0.4167,
+      "performance": 2789
+    },
+    "weiss08p": {
+      "name": "Weiss 0.8 64-bit",
+      "ccrl_blitz": 2608,
+      "games": 24,
+      "wins": 9,
+      "draws": 6,
+      "losses": 9,
+      "score": 0.5,
+      "performance": 2608
+    }
+  },
+  "cpu_load_mean": 43.8,
+  "cpu_load_max": 49.6,
+  "timeouts": 0,
+  "scale": "CCRL Blitz, edition fetched 2026-11-27 (fixtures/ccrl-blitz-ladder.tsv)"
+}

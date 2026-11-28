@@ -34,6 +34,10 @@ Whole-machine CPU load during the games, including the six games themselves, ave
 | Weiss 1.0 64-bit | 2896 | 160 | 53 / 26 / 81 | 41.2% | 2835 |
 | Weiss 1.1 64-bit | 2986 | 160 | 27 / 40 / 93 | 29.4% | 2834 |
 
+The per-opponent performances run from 2711 to 2835. That spread is wider than the interval above, so the interval understates the uncertainty: it reflects sampling noise only, not how well each published rating carries over to this clock and hardware.
+
+A separate 48-game probe on 24 other openings, run by the orchestrator against Weiss 0.10 64-bit and Weiss 0.8 64-bit while self-play was using six threads, estimated 2695 (2602–2793). [Fit](results/v2/rating-orchestrator-probe.json)
+
 ### Learned evaluation against material at equal nodes
 
 Both sides use the full search at 20,000 nodes per move on random openings from the suite, both colors per opening. Elo is Fastchess's estimate with its 95% error.

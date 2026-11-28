@@ -55,6 +55,17 @@ def report():
         for o in final["opponents"].values():
             lines.append(f"| {o['name']} | {o['ccrl_blitz']} | {o['games']} | {o['wins']} / {o['draws']} / {o['losses']} "
                          f"| {100 * o['score']:.1f}% | {o['performance']} |")
+        perf = [o["performance"] for o in final["opponents"].values()]
+        lines += ["", f"The per-opponent performances run from {min(perf)} to {max(perf)}. That spread is wider than the "
+                  "interval above, so the interval understates the uncertainty: it reflects sampling noise only, "
+                  "not how well each published rating carries over to this clock and hardware."]
+        probe = load("rating-orchestrator-probe.json")
+        if probe:
+            lines += ["", f"A separate {probe['games']}-game probe on {probe['openings']} other openings, run by the "
+                      f"orchestrator against {' and '.join(o['name'] for o in probe['opponents'].values())} while "
+                      f"self-play was using six threads, estimated {probe['rating']} "
+                      f"({probe['interval95'][0]}–{probe['interval95'][1]}). "
+                      "[Fit](results/v2/rating-orchestrator-probe.json)"]
         lines.append("")
     lines += ["### Learned evaluation against material at equal nodes", "",
               "Both sides use the full search at 20,000 nodes per move on random openings from the suite, both colors "

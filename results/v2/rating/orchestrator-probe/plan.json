@@ -1,0 +1,42 @@
+{
+  "engine": "a4c1cb7f7f74de12a8bc1a7e3bd43e8f3bd82c149a2688a6ba44ff6872badd28.exe",
+  "net": "builtin",
+  "opponents": [
+    "weiss010",
+    "weiss08p"
+  ],
+  "pairs": 12,
+  "chunk": 12,
+  "tc": "10+0.1",
+  "seed": 4242,
+  "openings": [
+    27242,
+    8634,
+    1864,
+    40408,
+    25576,
+    24834,
+    21036,
+    18029,
+    12118,
+    33786,
+    32351,
+    1568,
+    30747,
+    10314,
+    10212,
+    37604,
+    31223,
+    7857,
+    1767,
+    8308,
+    33146,
+    9310,
+    11785,
+    22078
+  ],
+  "opening_sha256": "dc91f225bc93e7ec091095bf8264595da33d36b9d3ac97ddd2dd54bc3a094fa4",
+  "runner_sha256": "a7aa6762058e1f699809e9f3d1a35b609e90dbb2c3dde32d99099d641780eb9b",
+  "concurrency": 4,
+  "adjudication": "none"
+}
