@@ -68,7 +68,8 @@ def play(a):
         exe = snapshot(ENGINE)
         net = a.net if a.net in ("builtin", "material") else snapshot(Path(a.net)).name
         book = BOOK.read_text().splitlines()
-        openings = random.Random(a.seed).sample(range(len(book)), a.pairs)
+        # Every opponent gets its own openings: PAIRS distinct ones each.
+        openings = random.Random(a.seed).sample(range(len(book)), a.pairs * len(a.opponents))
         plan = dict(engine=exe.name, net=net, opponents=a.opponents, pairs=a.pairs, chunk=a.chunk, tc=a.tc,
                     seed=a.seed, openings=openings, opening_sha256=digest(BOOK),
                     runner_sha256=digest(CACHE / "fastchess.exe"), concurrency=a.concurrency,
@@ -81,11 +82,12 @@ def play(a):
     net = plan["net"] if plan["net"] in ("builtin", "material") else str(restore_pin(plan["net"]))
     ours = ["-engine", f"cmd={exe}", "name=engine", f"option.EvalFile={net}", "option.Hash=32"]
     for start in range(0, plan["pairs"], plan["chunk"]):
-        for opp in plan["opponents"]:
+        for k, opp in enumerate(plan["opponents"]):
             dest = folder / f"{opp}-{start // plan['chunk']:03}.json"
             if dest.exists():
                 continue
-            chosen = plan["openings"][start:start + plan["chunk"]]
+            own = plan["openings"][k * plan["pairs"]:(k + 1) * plan["pairs"]] if len(plan["openings"]) > plan["pairs"] else plan["openings"]
+            chosen = own[start:start + plan["chunk"]]
             (work / "chunk.epd").write_text("\n".join(book[i] for i in chosen) + "\n")
             pgn = work / "games.pgn"
             pgn.unlink(missing_ok=True)

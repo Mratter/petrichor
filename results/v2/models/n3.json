@@ -1,0 +1,4157 @@
+{
+  "name": "n3",
+  "sha256": "47e3c26c4c5a40f5447bc82e8fe885f1cd3afe65ef286e57067c1d25cc73c5aa",
+  "hidden": 384,
+  "buckets": 8,
+  "epochs": 15,
+  "batch": 16384,
+  "lr": 0.001,
+  "wdl": 0.4,
+  "seed": 1,
+  "training_positions": 8187007,
+  "heldout_positions": 166580,
+  "files": [
+    {
+      "file": "data/n2-play/chunk-00000.bin",
+      "records": 6584
+    },
+    {
+      "file": "data/n2-play/chunk-00001.bin",
+      "records": 6525
+    },
+    {
+      "file": "data/n2-play/chunk-00002.bin",
+      "records": 6453
+    },
+    {
+      "file": "data/n2-play/chunk-00003.bin",
+      "records": 6343
+    },
+    {
+      "file": "data/n2-play/chunk-00004.bin",
+      "records": 6551
+    },
+    {
+      "file": "data/n2-play/chunk-00005.bin",
+      "records": 6131
+    },
+    {
+      "file": "data/n2-play/chunk-00006.bin",
+      "records": 6068
+    },
+    {
+      "file": "data/n2-play/chunk-00007.bin",
+      "records": 5395
+    },
+    {
+      "file": "data/n2-play/chunk-00008.bin",
+      "records": 6561
+    },
+    {
+      "file": "data/n2-play/chunk-00009.bin",
+      "records": 6196
+    },
+    {
+      "file": "data/n2-play/chunk-00010.bin",
+      "records": 6049
+    },
+    {
+      "file": "data/n2-play/chunk-00011.bin",
+      "records": 6448
+    },
+    {
+      "file": "data/n2-play/chunk-00012.bin",
+      "records": 6060
+    },
+    {
+      "file": "data/n2-play/chunk-00013.bin",
+      "records": 6684
+    },
+    {
+      "file": "data/n2-play/chunk-00014.bin",
+      "records": 6119
+    },
+    {
+      "file": "data/n2-play/chunk-00015.bin",
+      "records": 6478
+    },
+    {
+      "file": "data/n2-play/chunk-00016.bin",
+      "records": 5734
+    },
+    {
+      "file": "data/n2-play/chunk-00017.bin",
+      "records": 6369
+    },
+    {
+      "file": "data/n2-play/chunk-00018.bin",
+      "records": 5904
+    },
+    {
+      "file": "data/n2-play/chunk-00019.bin",
+      "records": 6369
+    },
+    {
+      "file": "data/n2-play/chunk-00020.bin",
+      "records": 6350
+    },
+    {
+      "file": "data/n2-play/chunk-00021.bin",
+      "records": 7044
+    },
+    {
+      "file": "data/n2-play/chunk-00022.bin",
+      "records": 6526
+    },
+    {
+      "file": "data/n2-play/chunk-00023.bin",
+      "records": 5784
+    },
+    {
+      "file": "data/n2-play/chunk-00024.bin",
+      "records": 6162
+    },
+    {
+      "file": "data/n2-play/chunk-00025.bin",
+      "records": 6601
+    },
+    {
+      "file": "data/n2-play/chunk-00026.bin",
+      "records": 6581
+    },
+    {
+      "file": "data/n2-play/chunk-00027.bin",
+      "records": 5727
+    },
+    {
+      "file": "data/n2-play/chunk-00028.bin",
+      "records": 6083
+    },
+    {
+      "file": "data/n2-play/chunk-00029.bin",
+      "records": 6109
+    },
+    {
+      "file": "data/n2-play/chunk-00030.bin",
+      "records": 6248
+    },
+    {
+      "file": "data/n2-play/chunk-00031.bin",
+      "records": 5996
+    },
+    {
+      "file": "data/n2-play/chunk-00032.bin",
+      "records": 5802
+    },
+    {
+      "file": "data/n2-play/chunk-00033.bin",
+      "records": 6552
+    },
+    {
+      "file": "data/n2-play/chunk-00034.bin",
+      "records": 5789
+    },
+    {
+      "file": "data/n2-play/chunk-00035.bin",
+      "records": 5797
+    },
+    {
+      "file": "data/n2-play/chunk-00036.bin",
+      "records": 6035
+    },
+    {
+      "file": "data/n2-play/chunk-00037.bin",
+      "records": 5729
+    },
+    {
+      "file": "data/n2-play/chunk-00038.bin",
+      "records": 6036
+    },
+    {
+      "file": "data/n2-play/chunk-00039.bin",
+      "records": 5941
+    },
+    {
+      "file": "data/n2-play/chunk-00040.bin",
+      "records": 5837
+    },
+    {
+      "file": "data/n2-play/chunk-00041.bin",
+      "records": 6813
+    },
+    {
+      "file": "data/n2-play/chunk-00042.bin",
+      "records": 5989
+    },
+    {
+      "file": "data/n2-play/chunk-00043.bin",
+      "records": 5910
+    },
+    {
+      "file": "data/n2-play/chunk-00044.bin",
+      "records": 6401
+    },
+    {
+      "file": "data/n2-play/chunk-00045.bin",
+      "records": 6525
+    },
+    {
+      "file": "data/n2-play/chunk-00046.bin",
+      "records": 6110
+    },
+    {
+      "file": "data/n2-play/chunk-00047.bin",
+      "records": 6673
+    },
+    {
+      "file": "data/n2-play/chunk-00048.bin",
+      "records": 6283
+    },
+    {
+      "file": "data/n2-play/chunk-00049.bin",
+      "records": 6514
+    },
+    {
+      "file": "data/n2-play/chunk-00050.bin",
+      "records": 6346
+    },
+    {
+      "file": "data/n2-play/chunk-00051.bin",
+      "records": 5797
+    },
+    {
+      "file": "data/n2-play/chunk-00052.bin",
+      "records": 5896
+    },
+    {
+      "file": "data/n2-play/chunk-00053.bin",
+      "records": 6320
+    },
+    {
+      "file": "data/n2-play/chunk-00054.bin",
+      "records": 6006
+    },
+    {
+      "file": "data/n2-play/chunk-00055.bin",
+      "records": 6956
+    },
+    {
+      "file": "data/n2-play/chunk-00056.bin",
+      "records": 5640
+    },
+    {
+      "file": "data/n2-play/chunk-00057.bin",
+      "records": 6707
+    },
+    {
+      "file": "data/n2-play/chunk-00058.bin",
+      "records": 6207
+    },
+    {
+      "file": "data/n2-play/chunk-00059.bin",
+      "records": 6497
+    },
+    {
+      "file": "data/n2-play/chunk-00060.bin",
+      "records": 6709
+    },
+    {
+      "file": "data/n2-play/chunk-00061.bin",
+      "records": 6588
+    },
+    {
+      "file": "data/n2-play/chunk-00062.bin",
+      "records": 6792
+    },
+    {
+      "file": "data/n2-play/chunk-00063.bin",
+      "records": 6504
+    },
+    {
+      "file": "data/n2-play/chunk-00064.bin",
+      "records": 5788
+    },
+    {
+      "file": "data/n2-play/chunk-00065.bin",
+      "records": 6069
+    },
+    {
+      "file": "data/n2-play/chunk-00066.bin",
+      "records": 6333
+    },
+    {
+      "file": "data/n2-play/chunk-00067.bin",
+      "records": 6090
+    },
+    {
+      "file": "data/n2-play/chunk-00068.bin",
+      "records": 6984
+    },
+    {
+      "file": "data/n2-play/chunk-00069.bin",
+      "records": 6164
+    },
+    {
+      "file": "data/n2-play/chunk-00070.bin",
+      "records": 6404
+    },
+    {
+      "file": "data/n2-play/chunk-00071.bin",
+      "records": 6067
+    },
+    {
+      "file": "data/n2-play/chunk-00072.bin",
+      "records": 6300
+    },
+    {
+      "file": "data/n2-play/chunk-00073.bin",
+      "records": 6028
+    },
+    {
+      "file": "data/n2-play/chunk-00074.bin",
+      "records": 5373
+    },
+    {
+      "file": "data/n2-play/chunk-00075.bin",
+      "records": 6271
+    },
+    {
+      "file": "data/n2-play/chunk-00076.bin",
+      "records": 6045
+    },
+    {
+      "file": "data/n2-play/chunk-00077.bin",
+      "records": 6729
+    },
+    {
+      "file": "data/n2-play/chunk-00078.bin",
+      "records": 6527
+    },
+    {
+      "file": "data/n2-play/chunk-00079.bin",
+      "records": 6413
+    },
+    {
+      "file": "data/n2-play/chunk-00080.bin",
+      "records": 6170
+    },
+    {
+      "file": "data/n2-play/chunk-00081.bin",
+      "records": 5705
+    },
+    {
+      "file": "data/n2-play/chunk-00082.bin",
+      "records": 6042
+    },
+    {
+      "file": "data/n2-play/chunk-00083.bin",
+      "records": 6281
+    },
+    {
+      "file": "data/n2-play/chunk-00084.bin",
+      "records": 7010
+    },
+    {
+      "file": "data/n2-play/chunk-00085.bin",
+      "records": 5616
+    },
+    {
+      "file": "data/n2-play/chunk-00086.bin",
+      "records": 6619
+    },
+    {
+      "file": "data/n2-play/chunk-00087.bin",
+      "records": 7426
+    },
+    {
+      "file": "data/n2-play/chunk-00088.bin",
+      "records": 6038
+    },
+    {
+      "file": "data/n2-play/chunk-00089.bin",
+      "records": 6499
+    },
+    {
+      "file": "data/n2-play/chunk-00090.bin",
+      "records": 5872
+    },
+    {
+      "file": "data/n2-play/chunk-00091.bin",
+      "records": 6028
+    },
+    {
+      "file": "data/n2-play/chunk-00092.bin",
+      "records": 6106
+    },
+    {
+      "file": "data/n2-play/chunk-00093.bin",
+      "records": 6190
+    },
+    {
+      "file": "data/n2-play/chunk-00094.bin",
+      "records": 6484
+    },
+    {
+      "file": "data/n2-play/chunk-00095.bin",
+      "records": 6409
+    },
+    {
+      "file": "data/n2-play/chunk-00096.bin",
+      "records": 5892
+    },
+    {
+      "file": "data/n2-play/chunk-00097.bin",
+      "records": 6014
+    },
+    {
+      "file": "data/n2-play/chunk-00098.bin",
+      "records": 5897
+    },
+    {
+      "file": "data/n2-play/chunk-00099.bin",
+      "records": 5853
+    },
+    {
+      "file": "data/n2-play/chunk-00100.bin",
+      "records": 5768
+    },
+    {
+      "file": "data/n2-play/chunk-00101.bin",
+      "records": 6946
+    },
+    {
+      "file": "data/n2-play/chunk-00102.bin",
+      "records": 5972
+    },
+    {
+      "file": "data/n2-play/chunk-00103.bin",
+      "records": 6488
+    },
+    {
+      "file": "data/n2-play/chunk-00104.bin",
+      "records": 6340
+    },
+    {
+      "file": "data/n2-play/chunk-00105.bin",
+      "records": 6322
+    },
+    {
+      "file": "data/n2-play/chunk-00106.bin",
+      "records": 6093
+    },
+    {
+      "file": "data/n2-play/chunk-00107.bin",
+      "records": 5865
+    },
+    {
+      "file": "data/n2-play/chunk-00108.bin",
+      "records": 6201
+    },
+    {
+      "file": "data/n2-play/chunk-00109.bin",
+      "records": 6926
+    },
+    {
+      "file": "data/n2-play/chunk-00110.bin",
+      "records": 6230
+    },
+    {
+      "file": "data/n2-play/chunk-00111.bin",
+      "records": 6512
+    },
+    {
+      "file": "data/n2-play/chunk-00112.bin",
+      "records": 6711
+    },
+    {
+      "file": "data/n2-play/chunk-00113.bin",
+      "records": 6774
+    },
+    {
+      "file": "data/n2-play/chunk-00114.bin",
+      "records": 5882
+    },
+    {
+      "file": "data/n2-play/chunk-00115.bin",
+      "records": 6408
+    },
+    {
+      "file": "data/n2-play/chunk-00116.bin",
+      "records": 5729
+    },
+    {
+      "file": "data/n2-play/chunk-00117.bin",
+      "records": 5790
+    },
+    {
+      "file": "data/n2-play/chunk-00118.bin",
+      "records": 6069
+    },
+    {
+      "file": "data/n2-play/chunk-00119.bin",
+      "records": 6819
+    },
+    {
+      "file": "data/n2-play/chunk-00120.bin",
+      "records": 5829
+    },
+    {
+      "file": "data/n2-play/chunk-00121.bin",
+      "records": 6124
+    },
+    {
+      "file": "data/n2-play/chunk-00122.bin",
+      "records": 6718
+    },
+    {
+      "file": "data/n2-play/chunk-00123.bin",
+      "records": 6092
+    },
+    {
+      "file": "data/n2-play/chunk-00124.bin",
+      "records": 6005
+    },
+    {
+      "file": "data/n2-play/chunk-00125.bin",
+      "records": 6252
+    },
+    {
+      "file": "data/n2-play/chunk-00126.bin",
+      "records": 6267
+    },
+    {
+      "file": "data/n2-play/chunk-00127.bin",
+      "records": 6164
+    },
+    {
+      "file": "data/n2-play/chunk-00128.bin",
+      "records": 6074
+    },
+    {
+      "file": "data/n2-play/chunk-00129.bin",
+      "records": 6677
+    },
+    {
+      "file": "data/n2-play/chunk-00130.bin",
+      "records": 5498
+    },
+    {
+      "file": "data/n2-play/chunk-00131.bin",
+      "records": 5985
+    },
+    {
+      "file": "data/n2-play/chunk-00132.bin",
+      "records": 5789
+    },
+    {
+      "file": "data/n2-play/chunk-00133.bin",
+      "records": 6142
+    },
+    {
+      "file": "data/n2-play/chunk-00134.bin",
+      "records": 6285
+    },
+    {
+      "file": "data/n2-play/chunk-00135.bin",
+      "records": 6155
+    },
+    {
+      "file": "data/n2-play/chunk-00136.bin",
+      "records": 6030
+    },
+    {
+      "file": "data/n2-play/chunk-00137.bin",
+      "records": 6418
+    },
+    {
+      "file": "data/n2-play/chunk-00138.bin",
+      "records": 5903
+    },
+    {
+      "file": "data/n2-play/chunk-00139.bin",
+      "records": 5749
+    },
+    {
+      "file": "data/n2-play/chunk-00140.bin",
+      "records": 6214
+    },
+    {
+      "file": "data/n2-play/chunk-00141.bin",
+      "records": 5722
+    },
+    {
+      "file": "data/n2-play/chunk-00142.bin",
+      "records": 5889
+    },
+    {
+      "file": "data/n2-play/chunk-00143.bin",
+      "records": 5940
+    },
+    {
+      "file": "data/n2-play/chunk-00144.bin",
+      "records": 6482
+    },
+    {
+      "file": "data/n2-play/chunk-00145.bin",
+      "records": 6051
+    },
+    {
+      "file": "data/n2-play/chunk-00146.bin",
+      "records": 6395
+    },
+    {
+      "file": "data/n2-play/chunk-00147.bin",
+      "records": 6272
+    },
+    {
+      "file": "data/n2-play/chunk-00148.bin",
+      "records": 6268
+    },
+    {
+      "file": "data/n2-play/chunk-00149.bin",
+      "records": 6260
+    },
+    {
+      "file": "data/n2-play/chunk-00150.bin",
+      "records": 5705
+    },
+    {
+      "file": "data/n2-play/chunk-00151.bin",
+      "records": 5594
+    },
+    {
+      "file": "data/n2-play/chunk-00152.bin",
+      "records": 6751
+    },
+    {
+      "file": "data/n2-play/chunk-00153.bin",
+      "records": 6531
+    },
+    {
+      "file": "data/n2-play/chunk-00154.bin",
+      "records": 6187
+    },
+    {
+      "file": "data/n2-play/chunk-00155.bin",
+      "records": 6129
+    },
+    {
+      "file": "data/n2-play/chunk-00156.bin",
+      "records": 5804
+    },
+    {
+      "file": "data/n2-play/chunk-00157.bin",
+      "records": 6146
+    },
+    {
+      "file": "data/n2-play/chunk-00158.bin",
+      "records": 5878
+    },
+    {
+      "file": "data/n2-play/chunk-00159.bin",
+      "records": 5654
+    },
+    {
+      "file": "data/n2-play/chunk-00160.bin",
+      "records": 6211
+    },
+    {
+      "file": "data/n2-play/chunk-00161.bin",
+      "records": 6602
+    },
+    {
+      "file": "data/n2-play/chunk-00162.bin",
+      "records": 5946
+    },
+    {
+      "file": "data/n2-play/chunk-00163.bin",
+      "records": 6343
+    },
+    {
+      "file": "data/n2-play/chunk-00164.bin",
+      "records": 5935
+    },
+    {
+      "file": "data/n2-play/chunk-00165.bin",
+      "records": 5917
+    },
+    {
+      "file": "data/n2-play/chunk-00166.bin",
+      "records": 5854
+    },
+    {
+      "file": "data/n2-play/chunk-00167.bin",
+      "records": 6109
+    },
+    {
+      "file": "data/n2-play/chunk-00168.bin",
+      "records": 6197
+    },
+    {
+      "file": "data/n2-play/chunk-00169.bin",
+      "records": 5763
+    },
+    {
+      "file": "data/n2-play/chunk-00170.bin",
+      "records": 5870
+    },
+    {
+      "file": "data/n2-play/chunk-00171.bin",
+      "records": 5985
+    },
+    {
+      "file": "data/n2-play/chunk-00172.bin",
+      "records": 6523
+    },
+    {
+      "file": "data/n2-play/chunk-00173.bin",
+      "records": 6034
+    },
+    {
+      "file": "data/n2-play/chunk-00174.bin",
+      "records": 5987
+    },
+    {
+      "file": "data/n2-play/chunk-00175.bin",
+      "records": 7054
+    },
+    {
+      "file": "data/n2-play/chunk-00176.bin",
+      "records": 5774
+    },
+    {
+      "file": "data/n2-play/chunk-00177.bin",
+      "records": 6559
+    },
+    {
+      "file": "data/n2-play/chunk-00178.bin",
+      "records": 5510
+    },
+    {
+      "file": "data/n2-play/chunk-00179.bin",
+      "records": 6238
+    },
+    {
+      "file": "data/n2-play/chunk-00180.bin",
+      "records": 6437
+    },
+    {
+      "file": "data/n2-play/chunk-00181.bin",
+      "records": 6898
+    },
+    {
+      "file": "data/n2-play/chunk-00182.bin",
+      "records": 6291
+    },
+    {
+      "file": "data/n2-play/chunk-00183.bin",
+      "records": 6042
+    },
+    {
+      "file": "data/n2-play/chunk-00184.bin",
+      "records": 5773
+    },
+    {
+      "file": "data/n2-play/chunk-00185.bin",
+      "records": 5579
+    },
+    {
+      "file": "data/n2-play/chunk-00186.bin",
+      "records": 6175
+    },
+    {
+      "file": "data/n2-play/chunk-00187.bin",
+      "records": 6518
+    },
+    {
+      "file": "data/n2-play/chunk-00188.bin",
+      "records": 6317
+    },
+    {
+      "file": "data/n2-play/chunk-00189.bin",
+      "records": 6063
+    },
+    {
+      "file": "data/n2-play/chunk-00190.bin",
+      "records": 5973
+    },
+    {
+      "file": "data/n2-play/chunk-00191.bin",
+      "records": 6312
+    },
+    {
+      "file": "data/n2-play/chunk-00192.bin",
+      "records": 6182
+    },
+    {
+      "file": "data/n2-play/chunk-00193.bin",
+      "records": 5690
+    },
+    {
+      "file": "data/n2-play/chunk-00194.bin",
+      "records": 5653
+    },
+    {
+      "file": "data/n2-play/chunk-00195.bin",
+      "records": 6309
+    },
+    {
+      "file": "data/n2-play/chunk-00196.bin",
+      "records": 6173
+    },
+    {
+      "file": "data/n2-play/chunk-00197.bin",
+      "records": 5916
+    },
+    {
+      "file": "data/n2-play/chunk-00198.bin",
+      "records": 5584
+    },
+    {
+      "file": "data/n2-play/chunk-00199.bin",
+      "records": 6251
+    },
+    {
+      "file": "data/n2-play/chunk-00200.bin",
+      "records": 6236
+    },
+    {
+      "file": "data/n2-play/chunk-00201.bin",
+      "records": 7002
+    },
+    {
+      "file": "data/n2-play/chunk-00202.bin",
+      "records": 6268
+    },
+    {
+      "file": "data/n2-play/chunk-00203.bin",
+      "records": 6337
+    },
+    {
+      "file": "data/n2-play/chunk-00204.bin",
+      "records": 6359
+    },
+    {
+      "file": "data/n2-play/chunk-00205.bin",
+      "records": 6700
+    },
+    {
+      "file": "data/n2-play/chunk-00206.bin",
+      "records": 6307
+    },
+    {
+      "file": "data/n2-play/chunk-00207.bin",
+      "records": 6066
+    },
+    {
+      "file": "data/n2-play/chunk-00208.bin",
+      "records": 6057
+    },
+    {
+      "file": "data/n2-play/chunk-00209.bin",
+      "records": 6581
+    },
+    {
+      "file": "data/n2-play/chunk-00210.bin",
+      "records": 6263
+    },
+    {
+      "file": "data/n2-play/chunk-00211.bin",
+      "records": 6615
+    },
+    {
+      "file": "data/n2-play/chunk-00212.bin",
+      "records": 5844
+    },
+    {
+      "file": "data/n2-play/chunk-00213.bin",
+      "records": 6024
+    },
+    {
+      "file": "data/n2-play/chunk-00214.bin",
+      "records": 6396
+    },
+    {
+      "file": "data/n2-play/chunk-00215.bin",
+      "records": 6642
+    },
+    {
+      "file": "data/n2-play/chunk-00216.bin",
+      "records": 6052
+    },
+    {
+      "file": "data/n2-play/chunk-00217.bin",
+      "records": 5761
+    },
+    {
+      "file": "data/n2-play/chunk-00218.bin",
+      "records": 6347
+    },
+    {
+      "file": "data/n2-play/chunk-00219.bin",
+      "records": 6265
+    },
+    {
+      "file": "data/n2-play/chunk-00220.bin",
+      "records": 6051
+    },
+    {
+      "file": "data/n2-play/chunk-00221.bin",
+      "records": 6097
+    },
+    {
+      "file": "data/n2-play/chunk-00222.bin",
+      "records": 6357
+    },
+    {
+      "file": "data/n2-play/chunk-00223.bin",
+      "records": 6341
+    },
+    {
+      "file": "data/n2-play/chunk-00224.bin",
+      "records": 5890
+    },
+    {
+      "file": "data/n2-play/chunk-00225.bin",
+      "records": 6512
+    },
+    {
+      "file": "data/n2-play/chunk-00226.bin",
+      "records": 6061
+    },
+    {
+      "file": "data/n2-play/chunk-00227.bin",
+      "records": 6427
+    },
+    {
+      "file": "data/n2-play/chunk-00228.bin",
+      "records": 6483
+    },
+    {
+      "file": "data/n2-play/chunk-00229.bin",
+      "records": 6260
+    },
+    {
+      "file": "data/n2-play/chunk-00230.bin",
+      "records": 5861
+    },
+    {
+      "file": "data/n2-play/chunk-00231.bin",
+      "records": 5927
+    },
+    {
+      "file": "data/n2-play/chunk-00232.bin",
+      "records": 6352
+    },
+    {
+      "file": "data/n2-play/chunk-00233.bin",
+      "records": 6219
+    },
+    {
+      "file": "data/n2-play/chunk-00234.bin",
+      "records": 5811
+    },
+    {
+      "file": "data/n2-play/chunk-00235.bin",
+      "records": 6341
+    },
+    {
+      "file": "data/n2-play/chunk-00236.bin",
+      "records": 6161
+    },
+    {
+      "file": "data/n2-play/chunk-00237.bin",
+      "records": 5759
+    },
+    {
+      "file": "data/n2-play/chunk-00238.bin",
+      "records": 6393
+    },
+    {
+      "file": "data/n2-play/chunk-00239.bin",
+      "records": 6085
+    },
+    {
+      "file": "data/n2-play/chunk-00240.bin",
+      "records": 6183
+    },
+    {
+      "file": "data/n2-play/chunk-00241.bin",
+      "records": 6314
+    },
+    {
+      "file": "data/n2-play/chunk-00242.bin",
+      "records": 6402
+    },
+    {
+      "file": "data/n2-play/chunk-00243.bin",
+      "records": 6245
+    },
+    {
+      "file": "data/n2-play/chunk-00244.bin",
+      "records": 5944
+    },
+    {
+      "file": "data/n2-play/chunk-00245.bin",
+      "records": 5903
+    },
+    {
+      "file": "data/n2-play/chunk-00246.bin",
+      "records": 6294
+    },
+    {
+      "file": "data/n2-play/chunk-00247.bin",
+      "records": 5605
+    },
+    {
+      "file": "data/n2-play/chunk-00248.bin",
+      "records": 6585
+    },
+    {
+      "file": "data/n2-play/chunk-00249.bin",
+      "records": 6389
+    },
+    {
+      "file": "data/n2-play/chunk-00250.bin",
+      "records": 6576
+    },
+    {
+      "file": "data/n2-play/chunk-00251.bin",
+      "records": 6052
+    },
+    {
+      "file": "data/n2-play/chunk-00252.bin",
+      "records": 7361
+    },
+    {
+      "file": "data/n2-play/chunk-00253.bin",
+      "records": 6067
+    },
+    {
+      "file": "data/n2-play/chunk-00254.bin",
+      "records": 6874
+    },
+    {
+      "file": "data/n2-play/chunk-00255.bin",
+      "records": 5906
+    },
+    {
+      "file": "data/n2-play/chunk-00256.bin",
+      "records": 7120
+    },
+    {
+      "file": "data/n2-play/chunk-00257.bin",
+      "records": 6057
+    },
+    {
+      "file": "data/n2-play/chunk-00258.bin",
+      "records": 6883
+    },
+    {
+      "file": "data/n2-play/chunk-00259.bin",
+      "records": 6521
+    },
+    {
+      "file": "data/n2-play/chunk-00260.bin",
+      "records": 7198
+    },
+    {
+      "file": "data/n2-play/chunk-00261.bin",
+      "records": 5817
+    },
+    {
+      "file": "data/n2-play/chunk-00262.bin",
+      "records": 6273
+    },
+    {
+      "file": "data/n2-play/chunk-00263.bin",
+      "records": 6273
+    },
+    {
+      "file": "data/n2-play/chunk-00264.bin",
+      "records": 6011
+    },
+    {
+      "file": "data/n2-play/chunk-00265.bin",
+      "records": 5905
+    },
+    {
+      "file": "data/n2-play/chunk-00266.bin",
+      "records": 6107
+    },
+    {
+      "file": "data/n2-play/chunk-00267.bin",
+      "records": 5937
+    },
+    {
+      "file": "data/n2-play/chunk-00268.bin",
+      "records": 5575
+    },
+    {
+      "file": "data/n2-play/chunk-00269.bin",
+      "records": 6433
+    },
+    {
+      "file": "data/n2-play/chunk-00270.bin",
+      "records": 5697
+    },
+    {
+      "file": "data/n2-play/chunk-00271.bin",
+      "records": 6529
+    },
+    {
+      "file": "data/n2-play/chunk-00272.bin",
+      "records": 5939
+    },
+    {
+      "file": "data/n2-play/chunk-00273.bin",
+      "records": 5722
+    },
+    {
+      "file": "data/n2-play/chunk-00274.bin",
+      "records": 6945
+    },
+    {
+      "file": "data/n2-play/chunk-00275.bin",
+      "records": 5726
+    },
+    {
+      "file": "data/n2-play/chunk-00276.bin",
+      "records": 6332
+    },
+    {
+      "file": "data/n2-play/chunk-00277.bin",
+      "records": 5976
+    },
+    {
+      "file": "data/n2-play/chunk-00278.bin",
+      "records": 6437
+    },
+    {
+      "file": "data/n2-play/chunk-00279.bin",
+      "records": 6221
+    },
+    {
+      "file": "data/n2-play/chunk-00280.bin",
+      "records": 5930
+    },
+    {
+      "file": "data/n2-play/chunk-00281.bin",
+      "records": 6307
+    },
+    {
+      "file": "data/n2-play/chunk-00282.bin",
+      "records": 6299
+    },
+    {
+      "file": "data/n2-play/chunk-00283.bin",
+      "records": 6196
+    },
+    {
+      "file": "data/n2-play/chunk-00284.bin",
+      "records": 6556
+    },
+    {
+      "file": "data/n2-play/chunk-00285.bin",
+      "records": 6036
+    },
+    {
+      "file": "data/n2-play/chunk-00286.bin",
+      "records": 7084
+    },
+    {
+      "file": "data/n2-play/chunk-00287.bin",
+      "records": 6575
+    },
+    {
+      "file": "data/n2-play/chunk-00288.bin",
+      "records": 6938
+    },
+    {
+      "file": "data/n2-play/chunk-00289.bin",
+      "records": 6127
+    },
+    {
+      "file": "data/n2-play/chunk-00290.bin",
+      "records": 6501
+    },
+    {
+      "file": "data/n2-play/chunk-00291.bin",
+      "records": 5348
+    },
+    {
+      "file": "data/n2-play/chunk-00292.bin",
+      "records": 5334
+    },
+    {
+      "file": "data/n2-play/chunk-00293.bin",
+      "records": 5835
+    },
+    {
+      "file": "data/n2-play/chunk-00294.bin",
+      "records": 6185
+    },
+    {
+      "file": "data/n2-play/chunk-00295.bin",
+      "records": 6177
+    },
+    {
+      "file": "data/n2-play/chunk-00296.bin",
+      "records": 6205
+    },
+    {
+      "file": "data/n2-play/chunk-00297.bin",
+      "records": 5710
+    },
+    {
+      "file": "data/n2-play/chunk-00298.bin",
+      "records": 6238
+    },
+    {
+      "file": "data/n2-play/chunk-00299.bin",
+      "records": 6238
+    },
+    {
+      "file": "data/n2-play/chunk-00300.bin",
+      "records": 5907
+    },
+    {
+      "file": "data/n2-play/chunk-00301.bin",
+      "records": 5936
+    },
+    {
+      "file": "data/n2-play/chunk-00302.bin",
+      "records": 5914
+    },
+    {
+      "file": "data/n2-play/chunk-00303.bin",
+      "records": 7106
+    },
+    {
+      "file": "data/n2-play/chunk-00304.bin",
+      "records": 6847
+    },
+    {
+      "file": "data/n2-play/chunk-00305.bin",
+      "records": 6714
+    },
+    {
+      "file": "data/n2-play/chunk-00306.bin",
+      "records": 5984
+    },
+    {
+      "file": "data/n2-play/chunk-00307.bin",
+      "records": 6475
+    },
+    {
+      "file": "data/n2-play/chunk-00308.bin",
+      "records": 6081
+    },
+    {
+      "file": "data/n2-play/chunk-00309.bin",
+      "records": 6249
+    },
+    {
+      "file": "data/n2-play/chunk-00310.bin",
+      "records": 5516
+    },
+    {
+      "file": "data/n2-play/chunk-00311.bin",
+      "records": 6133
+    },
+    {
+      "file": "data/n2-play/chunk-00312.bin",
+      "records": 5773
+    },
+    {
+      "file": "data/n2-play/chunk-00313.bin",
+      "records": 6083
+    },
+    {
+      "file": "data/n2-play/chunk-00314.bin",
+      "records": 6492
+    },
+    {
+      "file": "data/n2-play/chunk-00315.bin",
+      "records": 5916
+    },
+    {
+      "file": "data/n2-play/chunk-00316.bin",
+      "records": 5783
+    },
+    {
+      "file": "data/n2-play/chunk-00317.bin",
+      "records": 6105
+    },
+    {
+      "file": "data/n2-play/chunk-00318.bin",
+      "records": 6244
+    },
+    {
+      "file": "data/n2-play/chunk-00319.bin",
+      "records": 5916
+    },
+    {
+      "file": "data/n2-play/chunk-00320.bin",
+      "records": 6080
+    },
+    {
+      "file": "data/n2-play/chunk-00321.bin",
+      "records": 6186
+    },
+    {
+      "file": "data/n2-play/chunk-00322.bin",
+      "records": 5944
+    },
+    {
+      "file": "data/n2-play/chunk-00323.bin",
+      "records": 6370
+    },
+    {
+      "file": "data/n2-play/chunk-00324.bin",
+      "records": 5462
+    },
+    {
+      "file": "data/n2-play/chunk-00325.bin",
+      "records": 6398
+    },
+    {
+      "file": "data/n2-play/chunk-00326.bin",
+      "records": 5690
+    },
+    {
+      "file": "data/n2-play/chunk-00327.bin",
+      "records": 6072
+    },
+    {
+      "file": "data/n2-play/chunk-00328.bin",
+      "records": 6687
+    },
+    {
+      "file": "data/n2-play/chunk-00329.bin",
+      "records": 6194
+    },
+    {
+      "file": "data/n2-play/chunk-00330.bin",
+      "records": 5684
+    },
+    {
+      "file": "data/n2-play/chunk-00331.bin",
+      "records": 5903
+    },
+    {
+      "file": "data/n2-play/chunk-00332.bin",
+      "records": 6441
+    },
+    {
+      "file": "data/n2-play/chunk-00333.bin",
+      "records": 6244
+    },
+    {
+      "file": "data/n2-play/chunk-00334.bin",
+      "records": 6403
+    },
+    {
+      "file": "data/n2-play/chunk-00335.bin",
+      "records": 6222
+    },
+    {
+      "file": "data/n2-play/chunk-00336.bin",
+      "records": 5675
+    },
+    {
+      "file": "data/n2-play/chunk-00337.bin",
+      "records": 6289
+    },
+    {
+      "file": "data/n2-play/chunk-00338.bin",
+      "records": 6160
+    },
+    {
+      "file": "data/n2-play/chunk-00339.bin",
+      "records": 5681
+    },
+    {
+      "file": "data/n2-play/chunk-00340.bin",
+      "records": 6964
+    },
+    {
+      "file": "data/n2-play/chunk-00341.bin",
+      "records": 5882
+    },
+    {
+      "file": "data/n2-play/chunk-00342.bin",
+      "records": 6366
+    },
+    {
+      "file": "data/n2-play/chunk-00343.bin",
+      "records": 5621
+    },
+    {
+      "file": "data/n2-play/chunk-00344.bin",
+      "records": 5772
+    },
+    {
+      "file": "data/n2-play/chunk-00345.bin",
+      "records": 6241
+    },
+    {
+      "file": "data/n2-play/chunk-00346.bin",
+      "records": 6363
+    },
+    {
+      "file": "data/n2-play/chunk-00347.bin",
+      "records": 6553
+    },
+    {
+      "file": "data/n2-play/chunk-00348.bin",
+      "records": 6051
+    },
+    {
+      "file": "data/n2-play/chunk-00349.bin",
+      "records": 5879
+    },
+    {
+      "file": "data/n2-play/chunk-00350.bin",
+      "records": 5811
+    },
+    {
+      "file": "data/n2-play/chunk-00351.bin",
+      "records": 6231
+    },
+    {
+      "file": "data/n2-play/chunk-00352.bin",
+      "records": 5973
+    },
+    {
+      "file": "data/n2-play/chunk-00353.bin",
+      "records": 6194
+    },
+    {
+      "file": "data/n2-play/chunk-00354.bin",
+      "records": 6600
+    },
+    {
+      "file": "data/n2-play/chunk-00355.bin",
+      "records": 6715
+    },
+    {
+      "file": "data/n2-play/chunk-00356.bin",
+      "records": 5956
+    },
+    {
+      "file": "data/n2-play/chunk-00357.bin",
+      "records": 6469
+    },
+    {
+      "file": "data/n2-play/chunk-00358.bin",
+      "records": 5638
+    },
+    {
+      "file": "data/n2-play/chunk-00359.bin",
+      "records": 6913
+    },
+    {
+      "file": "data/n2-play/chunk-00360.bin",
+      "records": 6731
+    },
+    {
+      "file": "data/n2-play/chunk-00361.bin",
+      "records": 6589
+    },
+    {
+      "file": "data/n2-play/chunk-00362.bin",
+      "records": 5764
+    },
+    {
+      "file": "data/n2-play/chunk-00363.bin",
+      "records": 5525
+    },
+    {
+      "file": "data/n2-play/chunk-00364.bin",
+      "records": 6576
+    },
+    {
+      "file": "data/n2-play/chunk-00365.bin",
+      "records": 6235
+    },
+    {
+      "file": "data/n2-play/chunk-00366.bin",
+      "records": 5798
+    },
+    {
+      "file": "data/n2-play/chunk-00367.bin",
+      "records": 6080
+    },
+    {
+      "file": "data/n2-play/chunk-00368.bin",
+      "records": 6271
+    },
+    {
+      "file": "data/n2-play/chunk-00369.bin",
+      "records": 7282
+    },
+    {
+      "file": "data/n2-play/chunk-00370.bin",
+      "records": 6458
+    },
+    {
+      "file": "data/n2-play/chunk-00371.bin",
+      "records": 6065
+    },
+    {
+      "file": "data/n2-play/chunk-00372.bin",
+      "records": 7219
+    },
+    {
+      "file": "data/n2-play/chunk-00373.bin",
+      "records": 6198
+    },
+    {
+      "file": "data/n2-play/chunk-00374.bin",
+      "records": 5985
+    },
+    {
+      "file": "data/n2-play/chunk-00375.bin",
+      "records": 6464
+    },
+    {
+      "file": "data/n2-play/chunk-00376.bin",
+      "records": 6306
+    },
+    {
+      "file": "data/n2-play/chunk-00377.bin",
+      "records": 5811
+    },
+    {
+      "file": "data/n2-play/chunk-00378.bin",
+      "records": 6176
+    },
+    {
+      "file": "data/n2-play/chunk-00379.bin",
+      "records": 5897
+    },
+    {
+      "file": "data/n2-play/chunk-00380.bin",
+      "records": 6352
+    },
+    {
+      "file": "data/n2-play/chunk-00381.bin",
+      "records": 6203
+    },
+    {
+      "file": "data/n2-play/chunk-00382.bin",
+      "records": 7361
+    },
+    {
+      "file": "data/n2-play/chunk-00383.bin",
+      "records": 6746
+    },
+    {
+      "file": "data/n2-play/chunk-00384.bin",
+      "records": 6115
+    },
+    {
+      "file": "data/n2-play/chunk-00385.bin",
+      "records": 6544
+    },
+    {
+      "file": "data/n2-play/chunk-00386.bin",
+      "records": 5848
+    },
+    {
+      "file": "data/n2-play/chunk-00387.bin",
+      "records": 6420
+    },
+    {
+      "file": "data/n2-play/chunk-00388.bin",
+      "records": 5673
+    },
+    {
+      "file": "data/n2-play/chunk-00389.bin",
+      "records": 5679
+    },
+    {
+      "file": "data/n2-play/chunk-00390.bin",
+      "records": 5683
+    },
+    {
+      "file": "data/n2-play/chunk-00391.bin",
+      "records": 5654
+    },
+    {
+      "file": "data/n2-play/chunk-00392.bin",
+      "records": 5717
+    },
+    {
+      "file": "data/n2-play/chunk-00393.bin",
+      "records": 6334
+    },
+    {
+      "file": "data/n2-play/chunk-00394.bin",
+      "records": 6627
+    },
+    {
+      "file": "data/n2-play/chunk-00395.bin",
+      "records": 6613
+    },
+    {
+      "file": "data/n2-play/chunk-00396.bin",
+      "records": 6114
+    },
+    {
+      "file": "data/n2-play/chunk-00397.bin",
+      "records": 6809
+    },
+    {
+      "file": "data/n2-play/chunk-00398.bin",
+      "records": 5863
+    },
+    {
+      "file": "data/n2-play/chunk-00399.bin",
+      "records": 6720
+    },
+    {
+      "file": "data/n2-play/chunk-00400.bin",
+      "records": 6442
+    },
+    {
+      "file": "data/n2-play/chunk-00401.bin",
+      "records": 6727
+    },
+    {
+      "file": "data/n2-play/chunk-00402.bin",
+      "records": 6249
+    },
+    {
+      "file": "data/n2-play/chunk-00403.bin",
+      "records": 6094
+    },
+    {
+      "file": "data/n2-play/chunk-00404.bin",
+      "records": 6105
+    },
+    {
+      "file": "data/n2-play/chunk-00405.bin",
+      "records": 5846
+    },
+    {
+      "file": "data/n2-play/chunk-00406.bin",
+      "records": 6119
+    },
+    {
+      "file": "data/n2-play/chunk-00407.bin",
+      "records": 6804
+    },
+    {
+      "file": "data/n2-play/chunk-00408.bin",
+      "records": 5970
+    },
+    {
+      "file": "data/n2-play/chunk-00409.bin",
+      "records": 6329
+    },
+    {
+      "file": "data/n2-play/chunk-00410.bin",
+      "records": 6623
+    },
+    {
+      "file": "data/n2-play/chunk-00411.bin",
+      "records": 6579
+    },
+    {
+      "file": "data/n2-play/chunk-00412.bin",
+      "records": 6130
+    },
+    {
+      "file": "data/n2-play/chunk-00413.bin",
+      "records": 6415
+    },
+    {
+      "file": "data/n2-play/chunk-00414.bin",
+      "records": 6229
+    },
+    {
+      "file": "data/n2-play/chunk-00415.bin",
+      "records": 5657
+    },
+    {
+      "file": "data/n2-play/chunk-00416.bin",
+      "records": 5940
+    },
+    {
+      "file": "data/n2-play/chunk-00417.bin",
+      "records": 5718
+    },
+    {
+      "file": "data/n2-play/chunk-00418.bin",
+      "records": 6323
+    },
+    {
+      "file": "data/n2-play/chunk-00419.bin",
+      "records": 6513
+    },
+    {
+      "file": "data/n2-play/chunk-00420.bin",
+      "records": 5625
+    },
+    {
+      "file": "data/n2-play/chunk-00421.bin",
+      "records": 6553
+    },
+    {
+      "file": "data/n2-play/chunk-00422.bin",
+      "records": 5826
+    },
+    {
+      "file": "data/n2-play/chunk-00423.bin",
+      "records": 6368
+    },
+    {
+      "file": "data/n2-play/chunk-00424.bin",
+      "records": 6339
+    },
+    {
+      "file": "data/n2-play/chunk-00425.bin",
+      "records": 5967
+    },
+    {
+      "file": "data/n2-play/chunk-00426.bin",
+      "records": 6063
+    },
+    {
+      "file": "data/n2-play/chunk-00427.bin",
+      "records": 5512
+    },
+    {
+      "file": "data/n2-play/chunk-00428.bin",
+      "records": 6101
+    },
+    {
+      "file": "data/n2-play/chunk-00429.bin",
+      "records": 6274
+    },
+    {
+      "file": "data/n2-play/chunk-00430.bin",
+      "records": 6087
+    },
+    {
+      "file": "data/n2-play/chunk-00431.bin",
+      "records": 6030
+    },
+    {
+      "file": "data/n2-play/chunk-00432.bin",
+      "records": 5626
+    },
+    {
+      "file": "data/n2-play/chunk-00433.bin",
+      "records": 6362
+    },
+    {
+      "file": "data/n2-play/chunk-00434.bin",
+      "records": 6092
+    },
+    {
+      "file": "data/n2-play/chunk-00435.bin",
+      "records": 6785
+    },
+    {
+      "file": "data/n2-play/chunk-00436.bin",
+      "records": 6098
+    },
+    {
+      "file": "data/n2-play/chunk-00437.bin",
+      "records": 5739
+    },
+    {
+      "file": "data/n2-play/chunk-00438.bin",
+      "records": 6341
+    },
+    {
+      "file": "data/n2-play/chunk-00439.bin",
+      "records": 6457
+    },
+    {
+      "file": "data/n2-play/chunk-00440.bin",
+      "records": 5887
+    },
+    {
+      "file": "data/n2-play/chunk-00441.bin",
+      "records": 6609
+    },
+    {
+      "file": "data/n2-play/chunk-00442.bin",
+      "records": 5792
+    },
+    {
+      "file": "data/n2-play/chunk-00443.bin",
+      "records": 6268
+    },
+    {
+      "file": "data/n2-play/chunk-00444.bin",
+      "records": 6159
+    },
+    {
+      "file": "data/n2-play/chunk-00445.bin",
+      "records": 5997
+    },
+    {
+      "file": "data/n2-play/chunk-00446.bin",
+      "records": 6799
+    },
+    {
+      "file": "data/n2-play/chunk-00447.bin",
+      "records": 6824
+    },
+    {
+      "file": "data/n2-play/chunk-00448.bin",
+      "records": 6114
+    },
+    {
+      "file": "data/n2-play/chunk-00449.bin",
+      "records": 5866
+    },
+    {
+      "file": "data/n2-play/chunk-00450.bin",
+      "records": 6362
+    },
+    {
+      "file": "data/n2-play/chunk-00451.bin",
+      "records": 6249
+    },
+    {
+      "file": "data/n2-play/chunk-00452.bin",
+      "records": 6020
+    },
+    {
+      "file": "data/n2-play/chunk-00453.bin",
+      "records": 5873
+    },
+    {
+      "file": "data/n2-play/chunk-00454.bin",
+      "records": 5778
+    },
+    {
+      "file": "data/n2-play/chunk-00455.bin",
+      "records": 5762
+    },
+    {
+      "file": "data/n2-play/chunk-00456.bin",
+      "records": 6479
+    },
+    {
+      "file": "data/n2-play/chunk-00457.bin",
+      "records": 6328
+    },
+    {
+      "file": "data/n2-play/chunk-00458.bin",
+      "records": 6280
+    },
+    {
+      "file": "data/n2-play/chunk-00459.bin",
+      "records": 6289
+    },
+    {
+      "file": "data/n2-play/chunk-00460.bin",
+      "records": 5968
+    },
+    {
+      "file": "data/n2-play/chunk-00461.bin",
+      "records": 5811
+    },
+    {
+      "file": "data/n2-play/chunk-00462.bin",
+      "records": 6098
+    },
+    {
+      "file": "data/n2-play/chunk-00463.bin",
+      "records": 6571
+    },
+    {
+      "file": "data/n2-play/chunk-00464.bin",
+      "records": 6505
+    },
+    {
+      "file": "data/n2-play/chunk-00465.bin",
+      "records": 5946
+    },
+    {
+      "file": "data/n2-play/chunk-00466.bin",
+      "records": 5920
+    },
+    {
+      "file": "data/n2-play/chunk-00467.bin",
+      "records": 6757
+    },
+    {
+      "file": "data/n2-play/chunk-00468.bin",
+      "records": 6432
+    },
+    {
+      "file": "data/n2-play/chunk-00469.bin",
+      "records": 6231
+    },
+    {
+      "file": "data/n2-play/chunk-00470.bin",
+      "records": 6102
+    },
+    {
+      "file": "data/n2-play/chunk-00471.bin",
+      "records": 6197
+    },
+    {
+      "file": "data/n2-play/chunk-00472.bin",
+      "records": 6204
+    },
+    {
+      "file": "data/n2-play/chunk-00473.bin",
+      "records": 5818
+    },
+    {
+      "file": "data/n2-play/chunk-00474.bin",
+      "records": 6002
+    },
+    {
+      "file": "data/n2-play/chunk-00475.bin",
+      "records": 5910
+    },
+    {
+      "file": "data/n2-play/chunk-00476.bin",
+      "records": 6213
+    },
+    {
+      "file": "data/n2-play/chunk-00477.bin",
+      "records": 6394
+    },
+    {
+      "file": "data/n2-play/chunk-00478.bin",
+      "records": 5740
+    },
+    {
+      "file": "data/n2-play/chunk-00479.bin",
+      "records": 6469
+    },
+    {
+      "file": "data/n2-play/chunk-00480.bin",
+      "records": 6155
+    },
+    {
+      "file": "data/n2-play/chunk-00481.bin",
+      "records": 5947
+    },
+    {
+      "file": "data/n2-play/chunk-00482.bin",
+      "records": 5720
+    },
+    {
+      "file": "data/n2-play/chunk-00483.bin",
+      "records": 5973
+    },
+    {
+      "file": "data/n2-play/chunk-00484.bin",
+      "records": 6113
+    },
+    {
+      "file": "data/n2-play/chunk-00485.bin",
+      "records": 6414
+    },
+    {
+      "file": "data/n2-play/chunk-00486.bin",
+      "records": 6064
+    },
+    {
+      "file": "data/n2-play/chunk-00487.bin",
+      "records": 5672
+    },
+    {
+      "file": "data/n2-play/chunk-00488.bin",
+      "records": 5844
+    },
+    {
+      "file": "data/n2-play/chunk-00489.bin",
+      "records": 6320
+    },
+    {
+      "file": "data/n2-play/chunk-00490.bin",
+      "records": 5864
+    },
+    {
+      "file": "data/n2-play/chunk-00491.bin",
+      "records": 5780
+    },
+    {
+      "file": "data/n2-play/chunk-00492.bin",
+      "records": 5756
+    },
+    {
+      "file": "data/n2-play/chunk-00493.bin",
+      "records": 6098
+    },
+    {
+      "file": "data/n2-play/chunk-00494.bin",
+      "records": 6334
+    },
+    {
+      "file": "data/n2-play/chunk-00495.bin",
+      "records": 5841
+    },
+    {
+      "file": "data/n2-play/chunk-00496.bin",
+      "records": 6686
+    },
+    {
+      "file": "data/n2-play/chunk-00497.bin",
+      "records": 6127
+    },
+    {
+      "file": "data/n2-play/chunk-00498.bin",
+      "records": 5918
+    },
+    {
+      "file": "data/n2-play/chunk-00499.bin",
+      "records": 6054
+    },
+    {
+      "file": "data/n2-play/chunk-00500.bin",
+      "records": 6175
+    },
+    {
+      "file": "data/n2-play/chunk-00501.bin",
+      "records": 5856
+    },
+    {
+      "file": "data/n2-play/chunk-00502.bin",
+      "records": 5784
+    },
+    {
+      "file": "data/n2-play/chunk-00503.bin",
+      "records": 6625
+    },
+    {
+      "file": "data/n2-play/chunk-00504.bin",
+      "records": 6478
+    },
+    {
+      "file": "data/n2-play/chunk-00505.bin",
+      "records": 6568
+    },
+    {
+      "file": "data/n2-play/chunk-00506.bin",
+      "records": 6034
+    },
+    {
+      "file": "data/n2-play/chunk-00507.bin",
+      "records": 6133
+    },
+    {
+      "file": "data/n2-play/chunk-00508.bin",
+      "records": 7132
+    },
+    {
+      "file": "data/n2-play/chunk-00509.bin",
+      "records": 6218
+    },
+    {
+      "file": "data/n2-play/chunk-00510.bin",
+      "records": 6225
+    },
+    {
+      "file": "data/n2-play/chunk-00511.bin",
+      "records": 6407
+    },
+    {
+      "file": "data/n2-play/chunk-00512.bin",
+      "records": 6242
+    },
+    {
+      "file": "data/n2-play/chunk-00513.bin",
+      "records": 5677
+    },
+    {
+      "file": "data/n2-play/chunk-00514.bin",
+      "records": 5898
+    },
+    {
+      "file": "data/n2-play/chunk-00515.bin",
+      "records": 5864
+    },
+    {
+      "file": "data/n2-play/chunk-00516.bin",
+      "records": 6869
+    },
+    {
+      "file": "data/n2-play/chunk-00517.bin",
+      "records": 6408
+    },
+    {
+      "file": "data/n2-play/chunk-00518.bin",
+      "records": 5529
+    },
+    {
+      "file": "data/n2-play/chunk-00519.bin",
+      "records": 6332
+    },
+    {
+      "file": "data/n2-play/chunk-00520.bin",
+      "records": 6116
+    },
+    {
+      "file": "data/n2-play/chunk-00521.bin",
+      "records": 6354
+    },
+    {
+      "file": "data/n2-play/chunk-00522.bin",
+      "records": 6555
+    },
+    {
+      "file": "data/n1-play/chunk-00000.bin",
+      "records": 6310
+    },
+    {
+      "file": "data/n1-play/chunk-00001.bin",
+      "records": 5669
+    },
+    {
+      "file": "data/n1-play/chunk-00002.bin",
+      "records": 6323
+    },
+    {
+      "file": "data/n1-play/chunk-00003.bin",
+      "records": 5915
+    },
+    {
+      "file": "data/n1-play/chunk-00004.bin",
+      "records": 5450
+    },
+    {
+      "file": "data/n1-play/chunk-00005.bin",
+      "records": 6629
+    },
+    {
+      "file": "data/n1-play/chunk-00006.bin",
+      "records": 6175
+    },
+    {
+      "file": "data/n1-play/chunk-00007.bin",
+      "records": 6493
+    },
+    {
+      "file": "data/n1-play/chunk-00008.bin",
+      "records": 5884
+    },
+    {
+      "file": "data/n1-play/chunk-00009.bin",
+      "records": 6341
+    },
+    {
+      "file": "data/n1-play/chunk-00010.bin",
+      "records": 5720
+    },
+    {
+      "file": "data/n1-play/chunk-00011.bin",
+      "records": 6061
+    },
+    {
+      "file": "data/n1-play/chunk-00012.bin",
+      "records": 5978
+    },
+    {
+      "file": "data/n1-play/chunk-00013.bin",
+      "records": 6802
+    },
+    {
+      "file": "data/n1-play/chunk-00014.bin",
+      "records": 6628
+    },
+    {
+      "file": "data/n1-play/chunk-00015.bin",
+      "records": 5804
+    },
+    {
+      "file": "data/n1-play/chunk-00016.bin",
+      "records": 6393
+    },
+    {
+      "file": "data/n1-play/chunk-00017.bin",
+      "records": 5596
+    },
+    {
+      "file": "data/n1-play/chunk-00018.bin",
+      "records": 6353
+    },
+    {
+      "file": "data/n1-play/chunk-00019.bin",
+      "records": 6226
+    },
+    {
+      "file": "data/n1-play/chunk-00020.bin",
+      "records": 5753
+    },
+    {
+      "file": "data/n1-play/chunk-00021.bin",
+      "records": 6225
+    },
+    {
+      "file": "data/n1-play/chunk-00022.bin",
+      "records": 6440
+    },
+    {
+      "file": "data/n1-play/chunk-00023.bin",
+      "records": 5851
+    },
+    {
+      "file": "data/n1-play/chunk-00024.bin",
+      "records": 5982
+    },
+    {
+      "file": "data/n1-play/chunk-00025.bin",
+      "records": 6397
+    },
+    {
+      "file": "data/n1-play/chunk-00026.bin",
+      "records": 6362
+    },
+    {
+      "file": "data/n1-play/chunk-00027.bin",
+      "records": 5912
+    },
+    {
+      "file": "data/n1-play/chunk-00028.bin",
+      "records": 5958
+    },
+    {
+      "file": "data/n1-play/chunk-00029.bin",
+      "records": 6740
+    },
+    {
+      "file": "data/n1-play/chunk-00030.bin",
+      "records": 6288
+    },
+    {
+      "file": "data/n1-play/chunk-00031.bin",
+      "records": 6270
+    },
+    {
+      "file": "data/n1-play/chunk-00032.bin",
+      "records": 6165
+    },
+    {
+      "file": "data/n1-play/chunk-00033.bin",
+      "records": 6470
+    },
+    {
+      "file": "data/n1-play/chunk-00034.bin",
+      "records": 6390
+    },
+    {
+      "file": "data/n1-play/chunk-00035.bin",
+      "records": 6671
+    },
+    {
+      "file": "data/n1-play/chunk-00036.bin",
+      "records": 6300
+    },
+    {
+      "file": "data/n1-play/chunk-00037.bin",
+      "records": 6750
+    },
+    {
+      "file": "data/n1-play/chunk-00038.bin",
+      "records": 6374
+    },
+    {
+      "file": "data/n1-play/chunk-00039.bin",
+      "records": 6361
+    },
+    {
+      "file": "data/n1-play/chunk-00040.bin",
+      "records": 6310
+    },
+    {
+      "file": "data/n1-play/chunk-00041.bin",
+      "records": 5999
+    },
+    {
+      "file": "data/n1-play/chunk-00042.bin",
+      "records": 6123
+    },
+    {
+      "file": "data/n1-play/chunk-00043.bin",
+      "records": 6429
+    },
+    {
+      "file": "data/n1-play/chunk-00044.bin",
+      "records": 5955
+    },
+    {
+      "file": "data/n1-play/chunk-00045.bin",
+      "records": 6671
+    },
+    {
+      "file": "data/n1-play/chunk-00046.bin",
+      "records": 6440
+    },
+    {
+      "file": "data/n1-play/chunk-00047.bin",
+      "records": 6043
+    },
+    {
+      "file": "data/n1-play/chunk-00048.bin",
+      "records": 6096
+    },
+    {
+      "file": "data/n1-play/chunk-00049.bin",
+      "records": 5683
+    },
+    {
+      "file": "data/n1-play/chunk-00050.bin",
+      "records": 5827
+    },
+    {
+      "file": "data/n1-play/chunk-00051.bin",
+      "records": 6182
+    },
+    {
+      "file": "data/n1-play/chunk-00052.bin",
+      "records": 6358
+    },
+    {
+      "file": "data/n1-play/chunk-00053.bin",
+      "records": 6778
+    },
+    {
+      "file": "data/n1-play/chunk-00054.bin",
+      "records": 6242
+    },
+    {
+      "file": "data/n1-play/chunk-00055.bin",
+      "records": 5961
+    },
+    {
+      "file": "data/n1-play/chunk-00056.bin",
+      "records": 6211
+    },
+    {
+      "file": "data/n1-play/chunk-00057.bin",
+      "records": 6020
+    },
+    {
+      "file": "data/n1-play/chunk-00058.bin",
+      "records": 6388
+    },
+    {
+      "file": "data/n1-play/chunk-00059.bin",
+      "records": 5576
+    },
+    {
+      "file": "data/n1-play/chunk-00060.bin",
+      "records": 6250
+    },
+    {
+      "file": "data/n1-play/chunk-00061.bin",
+      "records": 5570
+    },
+    {
+      "file": "data/n1-play/chunk-00062.bin",
+      "records": 5762
+    },
+    {
+      "file": "data/n1-play/chunk-00063.bin",
+      "records": 5965
+    },
+    {
+      "file": "data/n1-play/chunk-00064.bin",
+      "records": 5836
+    },
+    {
+      "file": "data/n1-play/chunk-00065.bin",
+      "records": 6258
+    },
+    {
+      "file": "data/n1-play/chunk-00066.bin",
+      "records": 5766
+    },
+    {
+      "file": "data/n1-play/chunk-00067.bin",
+      "records": 6097
+    },
+    {
+      "file": "data/n1-play/chunk-00068.bin",
+      "records": 6054
+    },
+    {
+      "file": "data/n1-play/chunk-00069.bin",
+      "records": 5740
+    },
+    {
+      "file": "data/n1-play/chunk-00070.bin",
+      "records": 5696
+    },
+    {
+      "file": "data/n1-play/chunk-00071.bin",
+      "records": 5800
+    },
+    {
+      "file": "data/n1-play/chunk-00072.bin",
+      "records": 5190
+    },
+    {
+      "file": "data/n1-play/chunk-00073.bin",
+      "records": 5977
+    },
+    {
+      "file": "data/n1-play/chunk-00074.bin",
+      "records": 6041
+    },
+    {
+      "file": "data/n1-play/chunk-00075.bin",
+      "records": 5922
+    },
+    {
+      "file": "data/n1-play/chunk-00076.bin",
+      "records": 6253
+    },
+    {
+      "file": "data/n1-play/chunk-00077.bin",
+      "records": 6666
+    },
+    {
+      "file": "data/n1-play/chunk-00078.bin",
+      "records": 6236
+    },
+    {
+      "file": "data/n1-play/chunk-00079.bin",
+      "records": 5904
+    },
+    {
+      "file": "data/n1-play/chunk-00080.bin",
+      "records": 6161
+    },
+    {
+      "file": "data/n1-play/chunk-00081.bin",
+      "records": 6160
+    },
+    {
+      "file": "data/n1-play/chunk-00082.bin",
+      "records": 6259
+    },
+    {
+      "file": "data/n1-play/chunk-00083.bin",
+      "records": 5987
+    },
+    {
+      "file": "data/n1-play/chunk-00084.bin",
+      "records": 6058
+    },
+    {
+      "file": "data/n1-play/chunk-00085.bin",
+      "records": 6296
+    },
+    {
+      "file": "data/n1-play/chunk-00086.bin",
+      "records": 6154
+    },
+    {
+      "file": "data/n1-play/chunk-00087.bin",
+      "records": 6152
+    },
+    {
+      "file": "data/n1-play/chunk-00088.bin",
+      "records": 6056
+    },
+    {
+      "file": "data/n1-play/chunk-00089.bin",
+      "records": 6256
+    },
+    {
+      "file": "data/n1-play/chunk-00090.bin",
+      "records": 6334
+    },
+    {
+      "file": "data/n1-play/chunk-00091.bin",
+      "records": 5564
+    },
+    {
+      "file": "data/n1-play/chunk-00092.bin",
+      "records": 5968
+    },
+    {
+      "file": "data/n1-play/chunk-00093.bin",
+      "records": 5749
+    },
+    {
+      "file": "data/n1-play/chunk-00094.bin",
+      "records": 5740
+    },
+    {
+      "file": "data/n1-play/chunk-00095.bin",
+      "records": 6078
+    },
+    {
+      "file": "data/n1-play/chunk-00096.bin",
+      "records": 6362
+    },
+    {
+      "file": "data/n1-play/chunk-00097.bin",
+      "records": 7011
+    },
+    {
+      "file": "data/n1-play/chunk-00098.bin",
+      "records": 6520
+    },
+    {
+      "file": "data/n1-play/chunk-00099.bin",
+      "records": 5627
+    },
+    {
+      "file": "data/n1-play/chunk-00100.bin",
+      "records": 5749
+    },
+    {
+      "file": "data/n1-play/chunk-00101.bin",
+      "records": 6039
+    },
+    {
+      "file": "data/n1-play/chunk-00102.bin",
+      "records": 5583
+    },
+    {
+      "file": "data/n1-play/chunk-00103.bin",
+      "records": 5988
+    },
+    {
+      "file": "data/n1-play/chunk-00104.bin",
+      "records": 6043
+    },
+    {
+      "file": "data/n1-play/chunk-00105.bin",
+      "records": 6136
+    },
+    {
+      "file": "data/n1-play/chunk-00106.bin",
+      "records": 6693
+    },
+    {
+      "file": "data/n1-play/chunk-00107.bin",
+      "records": 5684
+    },
+    {
+      "file": "data/n1-play/chunk-00108.bin",
+      "records": 6374
+    },
+    {
+      "file": "data/n1-play/chunk-00109.bin",
+      "records": 6178
+    },
+    {
+      "file": "data/n1-play/chunk-00110.bin",
+      "records": 5888
+    },
+    {
+      "file": "data/n1-play/chunk-00111.bin",
+      "records": 5627
+    },
+    {
+      "file": "data/n1-play/chunk-00112.bin",
+      "records": 6362
+    },
+    {
+      "file": "data/n1-play/chunk-00113.bin",
+      "records": 6966
+    },
+    {
+      "file": "data/n1-play/chunk-00114.bin",
+      "records": 6418
+    },
+    {
+      "file": "data/n1-play/chunk-00115.bin",
+      "records": 5999
+    },
+    {
+      "file": "data/n1-play/chunk-00116.bin",
+      "records": 6044
+    },
+    {
+      "file": "data/n1-play/chunk-00117.bin",
+      "records": 6557
+    },
+    {
+      "file": "data/n1-play/chunk-00118.bin",
+      "records": 5878
+    },
+    {
+      "file": "data/n1-play/chunk-00119.bin",
+      "records": 6060
+    },
+    {
+      "file": "data/n1-play/chunk-00120.bin",
+      "records": 6815
+    },
+    {
+      "file": "data/n1-play/chunk-00121.bin",
+      "records": 5860
+    },
+    {
+      "file": "data/n1-play/chunk-00122.bin",
+      "records": 5946
+    },
+    {
+      "file": "data/n1-play/chunk-00123.bin",
+      "records": 5730
+    },
+    {
+      "file": "data/n1-play/chunk-00124.bin",
+      "records": 6356
+    },
+    {
+      "file": "data/n1-play/chunk-00125.bin",
+      "records": 5986
+    },
+    {
+      "file": "data/n1-play/chunk-00126.bin",
+      "records": 5687
+    },
+    {
+      "file": "data/n1-play/chunk-00127.bin",
+      "records": 6491
+    },
+    {
+      "file": "data/n1-play/chunk-00128.bin",
+      "records": 6502
+    },
+    {
+      "file": "data/n1-play/chunk-00129.bin",
+      "records": 6592
+    },
+    {
+      "file": "data/n1-play/chunk-00130.bin",
+      "records": 6047
+    },
+    {
+      "file": "data/n1-play/chunk-00131.bin",
+      "records": 5565
+    },
+    {
+      "file": "data/n1-play/chunk-00132.bin",
+      "records": 5798
+    },
+    {
+      "file": "data/n1-play/chunk-00133.bin",
+      "records": 6313
+    },
+    {
+      "file": "data/n1-play/chunk-00134.bin",
+      "records": 6221
+    },
+    {
+      "file": "data/n1-play/chunk-00135.bin",
+      "records": 5942
+    },
+    {
+      "file": "data/n1-play/chunk-00136.bin",
+      "records": 6025
+    },
+    {
+      "file": "data/n1-play/chunk-00137.bin",
+      "records": 6246
+    },
+    {
+      "file": "data/n1-play/chunk-00138.bin",
+      "records": 6295
+    },
+    {
+      "file": "data/n1-play/chunk-00139.bin",
+      "records": 6499
+    },
+    {
+      "file": "data/n1-play/chunk-00140.bin",
+      "records": 6229
+    },
+    {
+      "file": "data/n1-play/chunk-00141.bin",
+      "records": 5767
+    },
+    {
+      "file": "data/n1-play/chunk-00142.bin",
+      "records": 5742
+    },
+    {
+      "file": "data/n1-play/chunk-00143.bin",
+      "records": 6210
+    },
+    {
+      "file": "data/n1-play/chunk-00144.bin",
+      "records": 6692
+    },
+    {
+      "file": "data/n1-play/chunk-00145.bin",
+      "records": 6167
+    },
+    {
+      "file": "data/n1-play/chunk-00146.bin",
+      "records": 6402
+    },
+    {
+      "file": "data/n1-play/chunk-00147.bin",
+      "records": 5969
+    },
+    {
+      "file": "data/n1-play/chunk-00148.bin",
+      "records": 6363
+    },
+    {
+      "file": "data/n1-play/chunk-00149.bin",
+      "records": 6099
+    },
+    {
+      "file": "data/n1-play/chunk-00150.bin",
+      "records": 5495
+    },
+    {
+      "file": "data/n1-play/chunk-00151.bin",
+      "records": 5803
+    },
+    {
+      "file": "data/n1-play/chunk-00152.bin",
+      "records": 5511
+    },
+    {
+      "file": "data/n1-play/chunk-00153.bin",
+      "records": 6037
+    },
+    {
+      "file": "data/n1-play/chunk-00154.bin",
+      "records": 5602
+    },
+    {
+      "file": "data/n1-play/chunk-00155.bin",
+      "records": 5946
+    },
+    {
+      "file": "data/n1-play/chunk-00156.bin",
+      "records": 5909
+    },
+    {
+      "file": "data/n1-play/chunk-00157.bin",
+      "records": 5816
+    },
+    {
+      "file": "data/n1-play/chunk-00158.bin",
+      "records": 5222
+    },
+    {
+      "file": "data/n1-play/chunk-00159.bin",
+      "records": 6158
+    },
+    {
+      "file": "data/n1-play/chunk-00160.bin",
+      "records": 6794
+    },
+    {
+      "file": "data/n1-play/chunk-00161.bin",
+      "records": 6831
+    },
+    {
+      "file": "data/n1-play/chunk-00162.bin",
+      "records": 6519
+    },
+    {
+      "file": "data/n1-play/chunk-00163.bin",
+      "records": 6836
+    },
+    {
+      "file": "data/n1-play/chunk-00164.bin",
+      "records": 6220
+    },
+    {
+      "file": "data/n1-play/chunk-00165.bin",
+      "records": 6384
+    },
+    {
+      "file": "data/n1-play/chunk-00166.bin",
+      "records": 6517
+    },
+    {
+      "file": "data/n1-play/chunk-00167.bin",
+      "records": 6780
+    },
+    {
+      "file": "data/n1-play/chunk-00168.bin",
+      "records": 7036
+    },
+    {
+      "file": "data/n1-play/chunk-00169.bin",
+      "records": 5982
+    },
+    {
+      "file": "data/n1-play/chunk-00170.bin",
+      "records": 5529
+    },
+    {
+      "file": "data/n1-play/chunk-00171.bin",
+      "records": 5921
+    },
+    {
+      "file": "data/n1-play/chunk-00172.bin",
+      "records": 6331
+    },
+    {
+      "file": "data/n1-play/chunk-00173.bin",
+      "records": 6360
+    },
+    {
+      "file": "data/n1-play/chunk-00174.bin",
+      "records": 5872
+    },
+    {
+      "file": "data/n1-play/chunk-00175.bin",
+      "records": 6778
+    },
+    {
+      "file": "data/n1-play/chunk-00176.bin",
+      "records": 6609
+    },
+    {
+      "file": "data/n1-play/chunk-00177.bin",
+      "records": 6405
+    },
+    {
+      "file": "data/n1-play/chunk-00178.bin",
+      "records": 6091
+    },
+    {
+      "file": "data/n1-play/chunk-00179.bin",
+      "records": 6273
+    },
+    {
+      "file": "data/n1-play/chunk-00180.bin",
+      "records": 6334
+    },
+    {
+      "file": "data/n1-play/chunk-00181.bin",
+      "records": 6275
+    },
+    {
+      "file": "data/n1-play/chunk-00182.bin",
+      "records": 6049
+    },
+    {
+      "file": "data/n1-play/chunk-00183.bin",
+      "records": 6283
+    },
+    {
+      "file": "data/n1-play/chunk-00184.bin",
+      "records": 5946
+    },
+    {
+      "file": "data/n1-play/chunk-00185.bin",
+      "records": 5210
+    },
+    {
+      "file": "data/n1-play/chunk-00186.bin",
+      "records": 6498
+    },
+    {
+      "file": "data/n1-play/chunk-00187.bin",
+      "records": 5365
+    },
+    {
+      "file": "data/n1-play/chunk-00188.bin",
+      "records": 6447
+    },
+    {
+      "file": "data/n1-play/chunk-00189.bin",
+      "records": 6102
+    },
+    {
+      "file": "data/n1-play/chunk-00190.bin",
+      "records": 5561
+    },
+    {
+      "file": "data/n1-play/chunk-00191.bin",
+      "records": 5755
+    },
+    {
+      "file": "data/n1-play/chunk-00192.bin",
+      "records": 6572
+    },
+    {
+      "file": "data/n1-play/chunk-00193.bin",
+      "records": 6070
+    },
+    {
+      "file": "data/n1-play/chunk-00194.bin",
+      "records": 6288
+    },
+    {
+      "file": "data/n1-play/chunk-00195.bin",
+      "records": 6024
+    },
+    {
+      "file": "data/n1-play/chunk-00196.bin",
+      "records": 5462
+    },
+    {
+      "file": "data/n1-play/chunk-00197.bin",
+      "records": 6412
+    },
+    {
+      "file": "data/n1-play/chunk-00198.bin",
+      "records": 6351
+    },
+    {
+      "file": "data/n1-play/chunk-00199.bin",
+      "records": 5877
+    },
+    {
+      "file": "data/n1-play/chunk-00200.bin",
+      "records": 6177
+    },
+    {
+      "file": "data/n1-play/chunk-00201.bin",
+      "records": 6311
+    },
+    {
+      "file": "data/n1-play/chunk-00202.bin",
+      "records": 6084
+    },
+    {
+      "file": "data/n1-play/chunk-00203.bin",
+      "records": 5683
+    },
+    {
+      "file": "data/n1-play/chunk-00204.bin",
+      "records": 5864
+    },
+    {
+      "file": "data/n1-play/chunk-00205.bin",
+      "records": 5457
+    },
+    {
+      "file": "data/n1-play/chunk-00206.bin",
+      "records": 6687
+    },
+    {
+      "file": "data/n1-play/chunk-00207.bin",
+      "records": 6032
+    },
+    {
+      "file": "data/n1-play/chunk-00208.bin",
+      "records": 5934
+    },
+    {
+      "file": "data/n1-play/chunk-00209.bin",
+      "records": 5559
+    },
+    {
+      "file": "data/n1-play/chunk-00210.bin",
+      "records": 6226
+    },
+    {
+      "file": "data/n1-play/chunk-00211.bin",
+      "records": 6805
+    },
+    {
+      "file": "data/n1-play/chunk-00212.bin",
+      "records": 5431
+    },
+    {
+      "file": "data/n1-play/chunk-00213.bin",
+      "records": 6221
+    },
+    {
+      "file": "data/n1-play/chunk-00214.bin",
+      "records": 6709
+    },
+    {
+      "file": "data/n1-play/chunk-00215.bin",
+      "records": 7041
+    },
+    {
+      "file": "data/n1-play/chunk-00216.bin",
+      "records": 5973
+    },
+    {
+      "file": "data/n1-play/chunk-00217.bin",
+      "records": 6239
+    },
+    {
+      "file": "data/n1-play/chunk-00218.bin",
+      "records": 5870
+    },
+    {
+      "file": "data/n1-play/chunk-00219.bin",
+      "records": 6356
+    },
+    {
+      "file": "data/n1-play/chunk-00220.bin",
+      "records": 5747
+    },
+    {
+      "file": "data/n1-play/chunk-00221.bin",
+      "records": 6159
+    },
+    {
+      "file": "data/n1-play/chunk-00222.bin",
+      "records": 6743
+    },
+    {
+      "file": "data/n1-play/chunk-00223.bin",
+      "records": 5813
+    },
+    {
+      "file": "data/n1-play/chunk-00224.bin",
+      "records": 6490
+    },
+    {
+      "file": "data/n1-play/chunk-00225.bin",
+      "records": 5944
+    },
+    {
+      "file": "data/n1-play/chunk-00226.bin",
+      "records": 6125
+    },
+    {
+      "file": "data/n1-play/chunk-00227.bin",
+      "records": 5494
+    },
+    {
+      "file": "data/n1-play/chunk-00228.bin",
+      "records": 5672
+    },
+    {
+      "file": "data/n1-play/chunk-00229.bin",
+      "records": 6169
+    },
+    {
+      "file": "data/n1-play/chunk-00230.bin",
+      "records": 6434
+    },
+    {
+      "file": "data/n1-play/chunk-00231.bin",
+      "records": 6040
+    },
+    {
+      "file": "data/n1-play/chunk-00232.bin",
+      "records": 6686
+    },
+    {
+      "file": "data/n1-play/chunk-00233.bin",
+      "records": 6070
+    },
+    {
+      "file": "data/n1-play/chunk-00234.bin",
+      "records": 5847
+    },
+    {
+      "file": "data/n1-play/chunk-00235.bin",
+      "records": 6517
+    },
+    {
+      "file": "data/n1-play/chunk-00236.bin",
+      "records": 5302
+    },
+    {
+      "file": "data/n1-play/chunk-00237.bin",
+      "records": 6655
+    },
+    {
+      "file": "data/n1-play/chunk-00238.bin",
+      "records": 5716
+    },
+    {
+      "file": "data/n1-play/chunk-00239.bin",
+      "records": 5929
+    },
+    {
+      "file": "data/n1-play/chunk-00240.bin",
+      "records": 5956
+    },
+    {
+      "file": "data/n1-play/chunk-00241.bin",
+      "records": 6451
+    },
+    {
+      "file": "data/n1-play/chunk-00242.bin",
+      "records": 6157
+    },
+    {
+      "file": "data/n1-play/chunk-00243.bin",
+      "records": 5910
+    },
+    {
+      "file": "data/n1-play/chunk-00244.bin",
+      "records": 6185
+    },
+    {
+      "file": "data/n1-play/chunk-00245.bin",
+      "records": 6697
+    },
+    {
+      "file": "data/n1-play/chunk-00246.bin",
+      "records": 6072
+    },
+    {
+      "file": "data/n1-play/chunk-00247.bin",
+      "records": 5809
+    },
+    {
+      "file": "data/n1-play/chunk-00248.bin",
+      "records": 6186
+    },
+    {
+      "file": "data/n1-play/chunk-00249.bin",
+      "records": 6286
+    },
+    {
+      "file": "data/n1-play/chunk-00250.bin",
+      "records": 5679
+    },
+    {
+      "file": "data/n1-play/chunk-00251.bin",
+      "records": 6693
+    },
+    {
+      "file": "data/n1-play/chunk-00252.bin",
+      "records": 6048
+    },
+    {
+      "file": "data/n1-play/chunk-00253.bin",
+      "records": 6518
+    },
+    {
+      "file": "data/n1-play/chunk-00254.bin",
+      "records": 6051
+    },
+    {
+      "file": "data/n1-play/chunk-00255.bin",
+      "records": 6010
+    },
+    {
+      "file": "data/n1-play/chunk-00256.bin",
+      "records": 6341
+    },
+    {
+      "file": "data/n1-play/chunk-00257.bin",
+      "records": 6069
+    },
+    {
+      "file": "data/n1-play/chunk-00258.bin",
+      "records": 5747
+    },
+    {
+      "file": "data/n1-play/chunk-00259.bin",
+      "records": 5765
+    },
+    {
+      "file": "data/n1-play/chunk-00260.bin",
+      "records": 6311
+    },
+    {
+      "file": "data/n1-play/chunk-00261.bin",
+      "records": 5837
+    },
+    {
+      "file": "data/n1-play/chunk-00262.bin",
+      "records": 6653
+    },
+    {
+      "file": "data/n1-play/chunk-00263.bin",
+      "records": 5778
+    },
+    {
+      "file": "data/n1-play/chunk-00264.bin",
+      "records": 5724
+    },
+    {
+      "file": "data/n1-play/chunk-00265.bin",
+      "records": 6406
+    },
+    {
+      "file": "data/n1-play/chunk-00266.bin",
+      "records": 6049
+    },
+    {
+      "file": "data/n1-play/chunk-00267.bin",
+      "records": 6092
+    },
+    {
+      "file": "data/n1-play/chunk-00268.bin",
+      "records": 6148
+    },
+    {
+      "file": "data/n1-play/chunk-00269.bin",
+      "records": 5862
+    },
+    {
+      "file": "data/n1-play/chunk-00270.bin",
+      "records": 6314
+    },
+    {
+      "file": "data/n1-play/chunk-00271.bin",
+      "records": 6342
+    },
+    {
+      "file": "data/n1-play/chunk-00272.bin",
+      "records": 5769
+    },
+    {
+      "file": "data/n1-play/chunk-00273.bin",
+      "records": 6093
+    },
+    {
+      "file": "data/n1-play/chunk-00274.bin",
+      "records": 6021
+    },
+    {
+      "file": "data/n1-play/chunk-00275.bin",
+      "records": 6495
+    },
+    {
+      "file": "data/n1-play/chunk-00276.bin",
+      "records": 6023
+    },
+    {
+      "file": "data/n1-play/chunk-00277.bin",
+      "records": 6190
+    },
+    {
+      "file": "data/n1-play/chunk-00278.bin",
+      "records": 6734
+    },
+    {
+      "file": "data/n1-play/chunk-00279.bin",
+      "records": 5864
+    },
+    {
+      "file": "data/n1-play/chunk-00280.bin",
+      "records": 5857
+    },
+    {
+      "file": "data/n1-play/chunk-00281.bin",
+      "records": 6466
+    },
+    {
+      "file": "data/n1-play/chunk-00282.bin",
+      "records": 6928
+    },
+    {
+      "file": "data/n1-play/chunk-00283.bin",
+      "records": 6247
+    },
+    {
+      "file": "data/n1-play/chunk-00284.bin",
+      "records": 5886
+    },
+    {
+      "file": "data/n1-play/chunk-00285.bin",
+      "records": 6198
+    },
+    {
+      "file": "data/n1-play/chunk-00286.bin",
+      "records": 6151
+    },
+    {
+      "file": "data/n1-play/chunk-00287.bin",
+      "records": 5926
+    },
+    {
+      "file": "data/n1-play/chunk-00288.bin",
+      "records": 5934
+    },
+    {
+      "file": "data/n1-play/chunk-00289.bin",
+      "records": 5356
+    },
+    {
+      "file": "data/n1-play/chunk-00290.bin",
+      "records": 6407
+    },
+    {
+      "file": "data/n1-play/chunk-00291.bin",
+      "records": 5762
+    },
+    {
+      "file": "data/n1-play/chunk-00292.bin",
+      "records": 5791
+    },
+    {
+      "file": "data/n1-play/chunk-00293.bin",
+      "records": 5951
+    },
+    {
+      "file": "data/n1-play/chunk-00294.bin",
+      "records": 5972
+    },
+    {
+      "file": "data/n1-play/chunk-00295.bin",
+      "records": 6182
+    },
+    {
+      "file": "data/n1-play/chunk-00296.bin",
+      "records": 6789
+    },
+    {
+      "file": "data/n1-play/chunk-00297.bin",
+      "records": 6014
+    },
+    {
+      "file": "data/n1-play/chunk-00298.bin",
+      "records": 6252
+    },
+    {
+      "file": "data/n1-play/chunk-00299.bin",
+      "records": 5592
+    },
+    {
+      "file": "data/n1-play/chunk-00300.bin",
+      "records": 6532
+    },
+    {
+      "file": "data/n1-play/chunk-00301.bin",
+      "records": 5643
+    },
+    {
+      "file": "data/n1-play/chunk-00302.bin",
+      "records": 6100
+    },
+    {
+      "file": "data/n1-play/chunk-00303.bin",
+      "records": 6109
+    },
+    {
+      "file": "data/n1-play/chunk-00304.bin",
+      "records": 6668
+    },
+    {
+      "file": "data/n1-play/chunk-00305.bin",
+      "records": 5580
+    },
+    {
+      "file": "data/n1-play/chunk-00306.bin",
+      "records": 6155
+    },
+    {
+      "file": "data/n1-play/chunk-00307.bin",
+      "records": 5474
+    },
+    {
+      "file": "data/n1-play/chunk-00308.bin",
+      "records": 6367
+    },
+    {
+      "file": "data/n1-play/chunk-00309.bin",
+      "records": 6429
+    },
+    {
+      "file": "data/n1-play/chunk-00310.bin",
+      "records": 6054
+    },
+    {
+      "file": "data/n1-play/chunk-00311.bin",
+      "records": 5724
+    },
+    {
+      "file": "data/n1-play/chunk-00312.bin",
+      "records": 5802
+    },
+    {
+      "file": "data/n1-play/chunk-00313.bin",
+      "records": 6467
+    },
+    {
+      "file": "data/n1-play/chunk-00314.bin",
+      "records": 6213
+    },
+    {
+      "file": "data/n1-play/chunk-00315.bin",
+      "records": 6685
+    },
+    {
+      "file": "data/n1-play/chunk-00316.bin",
+      "records": 6492
+    },
+    {
+      "file": "data/n1-play/chunk-00317.bin",
+      "records": 6605
+    },
+    {
+      "file": "data/n1-play/chunk-00318.bin",
+      "records": 5875
+    },
+    {
+      "file": "data/n1-play/chunk-00319.bin",
+      "records": 6114
+    },
+    {
+      "file": "data/n1-play/chunk-00320.bin",
+      "records": 5978
+    },
+    {
+      "file": "data/n1-play/chunk-00321.bin",
+      "records": 5959
+    },
+    {
+      "file": "data/n1-play/chunk-00322.bin",
+      "records": 5974
+    },
+    {
+      "file": "data/n1-play/chunk-00323.bin",
+      "records": 6649
+    },
+    {
+      "file": "data/n1-play/chunk-00324.bin",
+      "records": 5977
+    },
+    {
+      "file": "data/n1-play/chunk-00325.bin",
+      "records": 6328
+    },
+    {
+      "file": "data/n1-play/chunk-00326.bin",
+      "records": 6371
+    },
+    {
+      "file": "data/n1-play/chunk-00327.bin",
+      "records": 6651
+    },
+    {
+      "file": "data/n1-play/chunk-00328.bin",
+      "records": 6475
+    },
+    {
+      "file": "data/n1-play/chunk-00329.bin",
+      "records": 6622
+    },
+    {
+      "file": "data/n1-play/chunk-00330.bin",
+      "records": 6146
+    },
+    {
+      "file": "data/n1-play/chunk-00331.bin",
+      "records": 6287
+    },
+    {
+      "file": "data/n1-play/chunk-00332.bin",
+      "records": 5844
+    },
+    {
+      "file": "data/n1-play/chunk-00333.bin",
+      "records": 5721
+    },
+    {
+      "file": "data/n1-play/chunk-00334.bin",
+      "records": 6055
+    },
+    {
+      "file": "data/n1-play/chunk-00335.bin",
+      "records": 6065
+    },
+    {
+      "file": "data/n1-play/chunk-00336.bin",
+      "records": 5971
+    },
+    {
+      "file": "data/n1-play/chunk-00337.bin",
+      "records": 6691
+    },
+    {
+      "file": "data/n1-play/chunk-00338.bin",
+      "records": 6095
+    },
+    {
+      "file": "data/n1-play/chunk-00339.bin",
+      "records": 5935
+    },
+    {
+      "file": "data/n1-play/chunk-00340.bin",
+      "records": 5918
+    },
+    {
+      "file": "data/n1-play/chunk-00341.bin",
+      "records": 6004
+    },
+    {
+      "file": "data/n1-play/chunk-00342.bin",
+      "records": 6141
+    },
+    {
+      "file": "data/n1-play/chunk-00343.bin",
+      "records": 5731
+    },
+    {
+      "file": "data/n1-play/chunk-00344.bin",
+      "records": 6105
+    },
+    {
+      "file": "data/n1-play/chunk-00345.bin",
+      "records": 5371
+    },
+    {
+      "file": "data/n1-play/chunk-00346.bin",
+      "records": 6479
+    },
+    {
+      "file": "data/n1-play/chunk-00347.bin",
+      "records": 6168
+    },
+    {
+      "file": "data/n1-play/chunk-00348.bin",
+      "records": 6190
+    },
+    {
+      "file": "data/n1-play/chunk-00349.bin",
+      "records": 5657
+    },
+    {
+      "file": "data/n1-play/chunk-00350.bin",
+      "records": 6081
+    },
+    {
+      "file": "data/n1-play/chunk-00351.bin",
+      "records": 6512
+    },
+    {
+      "file": "data/n1-play/chunk-00352.bin",
+      "records": 6146
+    },
+    {
+      "file": "data/n1-play/chunk-00353.bin",
+      "records": 6334
+    },
+    {
+      "file": "data/n1-play/chunk-00354.bin",
+      "records": 6464
+    },
+    {
+      "file": "data/n1-play/chunk-00355.bin",
+      "records": 6040
+    },
+    {
+      "file": "data/n1-play/chunk-00356.bin",
+      "records": 6121
+    },
+    {
+      "file": "data/n1-play/chunk-00357.bin",
+      "records": 5818
+    },
+    {
+      "file": "data/n1-play/chunk-00358.bin",
+      "records": 6606
+    },
+    {
+      "file": "data/n1-play/chunk-00359.bin",
+      "records": 5900
+    },
+    {
+      "file": "data/n1-play/chunk-00360.bin",
+      "records": 6411
+    },
+    {
+      "file": "data/n1-play/chunk-00361.bin",
+      "records": 5441
+    },
+    {
+      "file": "data/n1-play/chunk-00362.bin",
+      "records": 6397
+    },
+    {
+      "file": "data/n1-play/chunk-00363.bin",
+      "records": 6349
+    },
+    {
+      "file": "data/n1-play/chunk-00364.bin",
+      "records": 6364
+    },
+    {
+      "file": "data/n1-play/chunk-00365.bin",
+      "records": 6156
+    },
+    {
+      "file": "data/n1-play/chunk-00366.bin",
+      "records": 6277
+    },
+    {
+      "file": "data/n1-play/chunk-00367.bin",
+      "records": 6035
+    },
+    {
+      "file": "data/n1-play/chunk-00368.bin",
+      "records": 5746
+    },
+    {
+      "file": "data/n1-play/chunk-00369.bin",
+      "records": 6008
+    },
+    {
+      "file": "data/n1-play/chunk-00370.bin",
+      "records": 5867
+    },
+    {
+      "file": "data/n1-play/chunk-00371.bin",
+      "records": 6037
+    },
+    {
+      "file": "data/n1-play/chunk-00372.bin",
+      "records": 5997
+    },
+    {
+      "file": "data/n1-play/chunk-00373.bin",
+      "records": 6197
+    },
+    {
+      "file": "data/n1-play/chunk-00374.bin",
+      "records": 6117
+    },
+    {
+      "file": "data/n1-play/chunk-00375.bin",
+      "records": 6518
+    },
+    {
+      "file": "data/n1-play/chunk-00376.bin",
+      "records": 5259
+    },
+    {
+      "file": "data/n1-play/chunk-00377.bin",
+      "records": 6033
+    },
+    {
+      "file": "data/n1-play/chunk-00378.bin",
+      "records": 5954
+    },
+    {
+      "file": "data/n1-play/chunk-00379.bin",
+      "records": 6198
+    },
+    {
+      "file": "data/n1-play/chunk-00380.bin",
+      "records": 6134
+    },
+    {
+      "file": "data/n1-play/chunk-00381.bin",
+      "records": 6233
+    },
+    {
+      "file": "data/n1-play/chunk-00382.bin",
+      "records": 5683
+    },
+    {
+      "file": "data/n1-play/chunk-00383.bin",
+      "records": 6338
+    },
+    {
+      "file": "data/n1-play/chunk-00384.bin",
+      "records": 6067
+    },
+    {
+      "file": "data/n1-play/chunk-00385.bin",
+      "records": 6580
+    },
+    {
+      "file": "data/n1-play/chunk-00386.bin",
+      "records": 5805
+    },
+    {
+      "file": "data/n1-play/chunk-00387.bin",
+      "records": 5735
+    },
+    {
+      "file": "data/n1-play/chunk-00388.bin",
+      "records": 5471
+    },
+    {
+      "file": "data/n1-play/chunk-00389.bin",
+      "records": 6180
+    },
+    {
+      "file": "data/n1-play/chunk-00390.bin",
+      "records": 5426
+    },
+    {
+      "file": "data/n1-play/chunk-00391.bin",
+      "records": 5915
+    },
+    {
+      "file": "data/n1-play/chunk-00392.bin",
+      "records": 6613
+    },
+    {
+      "file": "data/n1-play/chunk-00393.bin",
+      "records": 6118
+    },
+    {
+      "file": "data/n1-play/chunk-00394.bin",
+      "records": 6862
+    },
+    {
+      "file": "data/n1-play/chunk-00395.bin",
+      "records": 5570
+    },
+    {
+      "file": "data/n1-play/chunk-00396.bin",
+      "records": 6258
+    },
+    {
+      "file": "data/n1-play/chunk-00397.bin",
+      "records": 5848
+    },
+    {
+      "file": "data/n1-play/chunk-00398.bin",
+      "records": 6202
+    },
+    {
+      "file": "data/n1-play/chunk-00399.bin",
+      "records": 6075
+    },
+    {
+      "file": "data/n1-play/chunk-00400.bin",
+      "records": 6811
+    },
+    {
+      "file": "data/n1-play/chunk-00401.bin",
+      "records": 6637
+    },
+    {
+      "file": "data/n1-play/chunk-00402.bin",
+      "records": 5754
+    },
+    {
+      "file": "data/n1-play/chunk-00403.bin",
+      "records": 5600
+    },
+    {
+      "file": "data/n1-play/chunk-00404.bin",
+      "records": 5999
+    },
+    {
+      "file": "data/n1-play/chunk-00405.bin",
+      "records": 6124
+    },
+    {
+      "file": "data/n1-play/chunk-00406.bin",
+      "records": 5875
+    },
+    {
+      "file": "data/n1-play/chunk-00407.bin",
+      "records": 6595
+    },
+    {
+      "file": "data/n1-play/chunk-00408.bin",
+      "records": 5628
+    },
+    {
+      "file": "data/n1-play/chunk-00409.bin",
+      "records": 5964
+    },
+    {
+      "file": "data/n1-play/chunk-00410.bin",
+      "records": 6293
+    },
+    {
+      "file": "data/n1-play/chunk-00411.bin",
+      "records": 5221
+    },
+    {
+      "file": "data/n1-play/chunk-00412.bin",
+      "records": 6222
+    },
+    {
+      "file": "data/n1-play/chunk-00413.bin",
+      "records": 6031
+    },
+    {
+      "file": "data/n1-play/chunk-00414.bin",
+      "records": 5433
+    },
+    {
+      "file": "data/n1-play/chunk-00415.bin",
+      "records": 5809
+    },
+    {
+      "file": "data/n1-play/chunk-00416.bin",
+      "records": 5949
+    },
+    {
+      "file": "data/n1-play/chunk-00417.bin",
+      "records": 5963
+    },
+    {
+      "file": "data/n1-play/chunk-00418.bin",
+      "records": 6146
+    },
+    {
+      "file": "data/n1-play/chunk-00419.bin",
+      "records": 5656
+    },
+    {
+      "file": "data/n1-play/chunk-00420.bin",
+      "records": 6503
+    },
+    {
+      "file": "data/n1-play/chunk-00421.bin",
+      "records": 5703
+    },
+    {
+      "file": "data/n1-play/chunk-00422.bin",
+      "records": 5936
+    },
+    {
+      "file": "data/n1-play/chunk-00423.bin",
+      "records": 6008
+    },
+    {
+      "file": "data/n1-play/chunk-00424.bin",
+      "records": 5708
+    },
+    {
+      "file": "data/n1-play/chunk-00425.bin",
+      "records": 5880
+    },
+    {
+      "file": "data/n1-play/chunk-00426.bin",
+      "records": 5906
+    },
+    {
+      "file": "data/n1-play/chunk-00427.bin",
+      "records": 6437
+    },
+    {
+      "file": "data/n1-play/chunk-00428.bin",
+      "records": 5764
+    },
+    {
+      "file": "data/n1-play/chunk-00429.bin",
+      "records": 6377
+    },
+    {
+      "file": "data/n1-play/chunk-00430.bin",
+      "records": 5806
+    },
+    {
+      "file": "data/n1-play/chunk-00431.bin",
+      "records": 6569
+    },
+    {
+      "file": "data/n1-play/chunk-00432.bin",
+      "records": 6909
+    },
+    {
+      "file": "data/n1-play/chunk-00433.bin",
+      "records": 6830
+    },
+    {
+      "file": "data/n1-play/chunk-00434.bin",
+      "records": 6095
+    },
+    {
+      "file": "data/n1-play/chunk-00435.bin",
+      "records": 6478
+    },
+    {
+      "file": "data/n1-play/chunk-00436.bin",
+      "records": 5936
+    },
+    {
+      "file": "data/n1-play/chunk-00437.bin",
+      "records": 6006
+    },
+    {
+      "file": "data/n1-play/chunk-00438.bin",
+      "records": 6873
+    },
+    {
+      "file": "data/n1-play/chunk-00439.bin",
+      "records": 6240
+    },
+    {
+      "file": "data/n1-play/chunk-00440.bin",
+      "records": 5828
+    },
+    {
+      "file": "data/n1-play/chunk-00441.bin",
+      "records": 6476
+    },
+    {
+      "file": "data/n1-play/chunk-00442.bin",
+      "records": 6038
+    },
+    {
+      "file": "data/n1-play/chunk-00443.bin",
+      "records": 6272
+    },
+    {
+      "file": "data/n1-play/chunk-00444.bin",
+      "records": 6176
+    },
+    {
+      "file": "data/n1-play/chunk-00445.bin",
+      "records": 6054
+    },
+    {
+      "file": "data/n1-play/chunk-00446.bin",
+      "records": 6174
+    },
+    {
+      "file": "data/n1-play/chunk-00447.bin",
+      "records": 6131
+    },
+    {
+      "file": "data/n1-play/chunk-00448.bin",
+      "records": 5616
+    },
+    {
+      "file": "data/n1-play/chunk-00449.bin",
+      "records": 6261
+    },
+    {
+      "file": "data/n1-play/chunk-00450.bin",
+      "records": 6607
+    },
+    {
+      "file": "data/n1-play/chunk-00451.bin",
+      "records": 6029
+    },
+    {
+      "file": "data/n1-play/chunk-00452.bin",
+      "records": 6410
+    },
+    {
+      "file": "data/n1-play/chunk-00453.bin",
+      "records": 6311
+    },
+    {
+      "file": "data/n1-play/chunk-00454.bin",
+      "records": 6141
+    },
+    {
+      "file": "data/n1-play/chunk-00455.bin",
+      "records": 6165
+    },
+    {
+      "file": "data/n1-play/chunk-00456.bin",
+      "records": 6012
+    },
+    {
+      "file": "data/n1-play/chunk-00457.bin",
+      "records": 5843
+    },
+    {
+      "file": "data/n1-play/chunk-00458.bin",
+      "records": 6482
+    },
+    {
+      "file": "data/n1-play/chunk-00459.bin",
+      "records": 5946
+    },
+    {
+      "file": "data/n1-play/chunk-00460.bin",
+      "records": 5431
+    },
+    {
+      "file": "data/n1-play/chunk-00461.bin",
+      "records": 5684
+    },
+    {
+      "file": "data/n1-play/chunk-00462.bin",
+      "records": 5855
+    },
+    {
+      "file": "data/n1-play/chunk-00463.bin",
+      "records": 5166
+    },
+    {
+      "file": "data/n1-play/chunk-00464.bin",
+      "records": 5715
+    },
+    {
+      "file": "data/n1-play/chunk-00465.bin",
+      "records": 5910
+    },
+    {
+      "file": "data/n1-play/chunk-00466.bin",
+      "records": 5762
+    },
+    {
+      "file": "data/n1-play/chunk-00467.bin",
+      "records": 5755
+    },
+    {
+      "file": "data/n1-play/chunk-00468.bin",
+      "records": 5506
+    },
+    {
+      "file": "data/n1-play/chunk-00469.bin",
+      "records": 6311
+    },
+    {
+      "file": "data/n1-play/chunk-00470.bin",
+      "records": 6733
+    },
+    {
+      "file": "data/n1-play/chunk-00471.bin",
+      "records": 5998
+    },
+    {
+      "file": "data/n1-play/chunk-00472.bin",
+      "records": 6287
+    },
+    {
+      "file": "data/n1-play/chunk-00473.bin",
+      "records": 6135
+    },
+    {
+      "file": "data/n1-play/chunk-00474.bin",
+      "records": 6170
+    },
+    {
+      "file": "data/n1-play/chunk-00475.bin",
+      "records": 5424
+    },
+    {
+      "file": "data/n1-play/chunk-00476.bin",
+      "records": 5873
+    },
+    {
+      "file": "data/n1-play/chunk-00477.bin",
+      "records": 6530
+    },
+    {
+      "file": "data/n1-play/chunk-00478.bin",
+      "records": 6458
+    },
+    {
+      "file": "data/n1-play/chunk-00479.bin",
+      "records": 6187
+    },
+    {
+      "file": "data/n1-play/chunk-00480.bin",
+      "records": 5930
+    },
+    {
+      "file": "data/n1-play/chunk-00481.bin",
+      "records": 6090
+    },
+    {
+      "file": "data/n1-play/chunk-00482.bin",
+      "records": 5834
+    },
+    {
+      "file": "data/n1-play/chunk-00483.bin",
+      "records": 6012
+    },
+    {
+      "file": "data/legacy/chunk-bootstrap.bin",
+      "records": 12101
+    },
+    {
+      "file": "data/legacy/chunk-learned1.bin",
+      "records": 16316
+    },
+    {
+      "file": "data/legacy/chunk-learned2.bin",
+      "records": 61062
+    },
+    {
+      "file": "data/legacy/chunk-scale4.bin",
+      "records": 1999011
+    },
+    {
+      "file": "data/legacy/chunk-tactical1.bin",
+      "records": 67253
+    }
+  ],
+  "history": [
+    {
+      "epoch": 1,
+      "train_mse": 0.03658256038859158,
+      "valid_mse": 0.017274622207844953,
+      "seconds": 25.2
+    },
+    {
+      "epoch": 2,
+      "train_mse": 0.016470358949639875,
+      "valid_mse": 0.01631096986350871,
+      "seconds": 15.4
+    },
+    {
+      "epoch": 3,
+      "train_mse": 0.015389331192793492,
+      "valid_mse": 0.01627478515390503,
+      "seconds": 15.4
+    },
+    {
+      "epoch": 4,
+      "train_mse": 0.014766129573624215,
+      "valid_mse": 0.01625620896596699,
+      "seconds": 15.4
+    },
+    {
+      "epoch": 5,
+      "train_mse": 0.014336399034128519,
+      "valid_mse": 0.016327734562597552,
+      "seconds": 15.4
+    },
+    {
+      "epoch": 6,
+      "train_mse": 0.014009208214993706,
+      "valid_mse": 0.0164351971814406,
+      "seconds": 15.3
+    },
+    {
+      "epoch": 7,
+      "train_mse": 0.013752064783357547,
+      "valid_mse": 0.01646367463620145,
+      "seconds": 15.4
+    },
+    {
+      "epoch": 8,
+      "train_mse": 0.013548305883391468,
+      "valid_mse": 0.01654918431119338,
+      "seconds": 15.4
+    },
+    {
+      "epoch": 9,
+      "train_mse": 0.013381582888250122,
+      "valid_mse": 0.016598962881596867,
+      "seconds": 15.4
+    },
+    {
+      "epoch": 10,
+      "train_mse": 0.01324819835585977,
+      "valid_mse": 0.016629252558009854,
+      "seconds": 15.4
+    },
+    {
+      "epoch": 11,
+      "train_mse": 0.013140678584933998,
+      "valid_mse": 0.01666940796030342,
+      "seconds": 15.5
+    },
+    {
+      "epoch": 12,
+      "train_mse": 0.013061218891285345,
+      "valid_mse": 0.01667745450290401,
+      "seconds": 15.4
+    },
+    {
+      "epoch": 13,
+      "train_mse": 0.013004543752463642,
+      "valid_mse": 0.016685499213497268,
+      "seconds": 15.3
+    },
+    {
+      "epoch": 14,
+      "train_mse": 0.012969560936123193,
+      "valid_mse": 0.016685284502238037,
+      "seconds": 15.3
+    },
+    {
+      "epoch": 15,
+      "train_mse": 0.01295206133828672,
+      "valid_mse": 0.016684043866873274,
+      "seconds": 15.3
+    }
+  ],
+  "quantization_mean_abs_cp": 10.91,
+  "seconds": 266.2
+}
