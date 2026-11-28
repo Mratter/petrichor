@@ -1,0 +1,1474 @@
+Indexing opening suite...
+Started game 1 of 6000 (null-move vs without)
+Started game 2 of 6000 (without vs null-move)
+Finished game 2 (without vs null-move): 1-0 {White wins by adjudication}
+Started game 3 of 6000 (null-move vs without)
+Finished game 1 (null-move vs without): 1-0 {White mates}
+Started game 4 of 6000 (without vs null-move)
+Finished game 3 (null-move vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 5 of 6000 (null-move vs without)
+Finished game 4 (without vs null-move): 0-1 {Black mates}
+Started game 6 of 6000 (without vs null-move)
+Finished game 5 (null-move vs without): 1-0 {White mates}
+Started game 7 of 6000 (null-move vs without)
+Finished game 6 (without vs null-move): 0-1 {Black wins by adjudication}
+Started game 8 of 6000 (without vs null-move)
+Finished game 7 (null-move vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 9 of 6000 (null-move vs without)
+Finished game 8 (without vs null-move): 1-0 {White wins by adjudication}
+Started game 10 of 6000 (without vs null-move)
+Finished game 9 (null-move vs without): 1-0 {White wins by adjudication}
+Started game 11 of 6000 (null-move vs without)
+Finished game 10 (without vs null-move): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 12 of 6000 (without vs null-move)
+Finished game 12 (without vs null-move): 0-1 {Black mates}
+Started game 13 of 6000 (null-move vs without)
+Finished game 13 (null-move vs without): 1-0 {White mates}
+Started game 14 of 6000 (without vs null-move)
+Finished game 11 (null-move vs without): 1/2-1/2 {Draw by fifty moves rule}
+Started game 15 of 6000 (null-move vs without)
+Finished game 14 (without vs null-move): 0-1 {Black mates}
+Started game 16 of 6000 (without vs null-move)
+Finished game 15 (null-move vs without): 0-1 {Black wins by adjudication}
+Started game 17 of 6000 (null-move vs without)
+Finished game 16 (without vs null-move): 0-1 {Black wins by adjudication}
+Started game 18 of 6000 (without vs null-move)
+Finished game 17 (null-move vs without): 0-1 {Black wins by adjudication}
+Started game 19 of 6000 (null-move vs without)
+Finished game 18 (without vs null-move): 0-1 {Black mates}
+Started game 20 of 6000 (without vs null-move)
+Finished game 19 (null-move vs without): 1/2-1/2 {Draw by fifty moves rule}
+Started game 21 of 6000 (null-move vs without)
+Finished game 20 (without vs null-move): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 22 of 6000 (without vs null-move)
+Finished game 22 (without vs null-move): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 23 of 6000 (null-move vs without)
+Finished game 21 (null-move vs without): 1-0 {White wins by adjudication}
+Started game 24 of 6000 (without vs null-move)
+Finished game 23 (null-move vs without): 1-0 {White mates}
+Started game 25 of 6000 (null-move vs without)
+Finished game 24 (without vs null-move): 1-0 {White wins by adjudication}
+Started game 26 of 6000 (without vs null-move)
+Finished game 25 (null-move vs without): 0-1 {Black wins by adjudication}
+Started game 27 of 6000 (null-move vs without)
+Finished game 26 (without vs null-move): 1-0 {White wins by adjudication}
+Started game 28 of 6000 (without vs null-move)
+Finished game 27 (null-move vs without): 0-1 {Black wins by adjudication}
+Started game 29 of 6000 (null-move vs without)
+Finished game 28 (without vs null-move): 0-1 {Black mates}
+Started game 30 of 6000 (without vs null-move)
+Finished game 30 (without vs null-move): 0-1 {Black wins by adjudication}
+Started game 31 of 6000 (null-move vs without)
+Finished game 29 (null-move vs without): 1-0 {White wins by adjudication}
+Started game 32 of 6000 (without vs null-move)
+Finished game 31 (null-move vs without): 0-1 {Black wins by adjudication}
+Started game 33 of 6000 (null-move vs without)
+Finished game 32 (without vs null-move): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 34 of 6000 (without vs null-move)
+Finished game 34 (without vs null-move): 0-1 {Black wins by adjudication}
+Started game 35 of 6000 (null-move vs without)
+Finished game 33 (null-move vs without): 1-0 {White wins by adjudication}
+Started game 36 of 6000 (without vs null-move)
+Finished game 35 (null-move vs without): 0-1 {Black wins by adjudication}
+Started game 37 of 6000 (null-move vs without)
+Finished game 37 (null-move vs without): 0-1 {Black mates}
+Started game 38 of 6000 (without vs null-move)
+Finished game 36 (without vs null-move): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 39 of 6000 (null-move vs without)
+Finished game 39 (null-move vs without): 0-1 {Black mates}
+Started game 40 of 6000 (without vs null-move)
+Finished game 38 (without vs null-move): 1-0 {White wins by adjudication}
+Started game 41 of 6000 (null-move vs without)
+Finished game 40 (without vs null-move): 0-1 {Black wins by adjudication}
+Started game 42 of 6000 (without vs null-move)
+Finished game 41 (null-move vs without): 1-0 {White wins by adjudication}
+Started game 43 of 6000 (null-move vs without)
+Finished game 42 (without vs null-move): 1-0 {White wins by adjudication}
+Started game 44 of 6000 (without vs null-move)
+Finished game 43 (null-move vs without): 0-1 {Black wins by adjudication}
+Started game 45 of 6000 (null-move vs without)
+Finished game 44 (without vs null-move): 0-1 {Black wins by adjudication}
+Started game 46 of 6000 (without vs null-move)
+Finished game 46 (without vs null-move): 1-0 {White wins by adjudication}
+Started game 47 of 6000 (null-move vs without)
+Finished game 45 (null-move vs without): 1-0 {White wins by adjudication}
+Started game 48 of 6000 (without vs null-move)
+Finished game 47 (null-move vs without): 1-0 {White wins by adjudication}
+Started game 49 of 6000 (null-move vs without)
+Finished game 48 (without vs null-move): 0-1 {Black wins by adjudication}
+Started game 50 of 6000 (without vs null-move)
+Finished game 49 (null-move vs without): 1-0 {White wins by adjudication}
+Started game 51 of 6000 (null-move vs without)
+Finished game 50 (without vs null-move): 1-0 {White wins by adjudication}
+Started game 52 of 6000 (without vs null-move)
+Finished game 51 (null-move vs without): 0-1 {Black wins by adjudication}
+Started game 53 of 6000 (null-move vs without)
+Finished game 52 (without vs null-move): 0-1 {Black wins by adjudication}
+Started game 54 of 6000 (without vs null-move)
+Finished game 53 (null-move vs without): 1-0 {White wins by adjudication}
+Started game 55 of 6000 (null-move vs without)
+Finished game 54 (without vs null-move): 0-1 {Black mates}
+Started game 56 of 6000 (without vs null-move)
+Finished game 55 (null-move vs without): 0-1 {Black mates}
+Started game 57 of 6000 (null-move vs without)
+Finished game 56 (without vs null-move): 0-1 {Black wins by adjudication}
+Started game 58 of 6000 (without vs null-move)
+Finished game 58 (without vs null-move): 0-1 {Black wins by adjudication}
+Started game 59 of 6000 (null-move vs without)
+Finished game 57 (null-move vs without): 0-1 {Black wins by adjudication}
+Started game 60 of 6000 (without vs null-move)
+Finished game 60 (without vs null-move): 1-0 {White mates}
+Started game 61 of 6000 (null-move vs without)
+Finished game 59 (null-move vs without): 1/2-1/2 {Draw by fifty moves rule}
+Started game 62 of 6000 (without vs null-move)
+Finished game 62 (without vs null-move): 1-0 {White wins by adjudication}
+Started game 63 of 6000 (null-move vs without)
+Finished game 61 (null-move vs without): 1-0 {White mates}
+Started game 64 of 6000 (without vs null-move)
+Finished game 64 (without vs null-move): 0-1 {Black wins by adjudication}
+Started game 65 of 6000 (null-move vs without)
+Finished game 63 (null-move vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 66 of 6000 (without vs null-move)
+Finished game 65 (null-move vs without): 0-1 {Black wins by adjudication}
+Started game 67 of 6000 (null-move vs without)
+Finished game 67 (null-move vs without): 1/2-1/2 {Draw by insufficient mating material}
+Started game 68 of 6000 (without vs null-move)
+Finished game 66 (without vs null-move): 1/2-1/2 {Draw by fifty moves rule}
+Started game 69 of 6000 (null-move vs without)
+Finished game 68 (without vs null-move): 0-1 {Black wins by adjudication}
+Started game 70 of 6000 (without vs null-move)
+Finished game 69 (null-move vs without): 1-0 {White wins by adjudication}
+Started game 71 of 6000 (null-move vs without)
+Finished game 70 (without vs null-move): 0-1 {Black wins by adjudication}
+Started game 72 of 6000 (without vs null-move)
+Finished game 71 (null-move vs without): 0-1 {Black mates}
+Started game 73 of 6000 (null-move vs without)
+Finished game 72 (without vs null-move): 0-1 {Black wins by adjudication}
+Started game 74 of 6000 (without vs null-move)
+Finished game 73 (null-move vs without): 1-0 {White mates}
+Started game 75 of 6000 (null-move vs without)
+Finished game 74 (without vs null-move): 0-1 {Black wins by adjudication}
+Started game 76 of 6000 (without vs null-move)
+Finished game 75 (null-move vs without): 1-0 {White wins by adjudication}
+Started game 77 of 6000 (null-move vs without)
+Finished game 76 (without vs null-move): 0-1 {Black wins by adjudication}
+Started game 78 of 6000 (without vs null-move)
+Finished game 77 (null-move vs without): 0-1 {Black mates}
+Started game 79 of 6000 (null-move vs without)
+Finished game 79 (null-move vs without): 1-0 {White wins by adjudication}
+Started game 80 of 6000 (without vs null-move)
+Finished game 78 (without vs null-move): 1/2-1/2 {Draw by insufficient mating material}
+Started game 81 of 6000 (null-move vs without)
+Finished game 80 (without vs null-move): 0-1 {Black wins by adjudication}
+Started game 82 of 6000 (without vs null-move)
+Finished game 81 (null-move vs without): 0-1 {Black mates}
+Started game 83 of 6000 (null-move vs without)
+Finished game 82 (without vs null-move): 1-0 {White mates}
+Started game 84 of 6000 (without vs null-move)
+Finished game 83 (null-move vs without): 0-1 {Black mates}
+Started game 85 of 6000 (null-move vs without)
+Finished game 84 (without vs null-move): 0-1 {Black mates}
+Started game 86 of 6000 (without vs null-move)
+Finished game 85 (null-move vs without): 0-1 {Black wins by adjudication}
+Started game 87 of 6000 (null-move vs without)
+Finished game 86 (without vs null-move): 0-1 {Black wins by adjudication}
+Started game 88 of 6000 (without vs null-move)
+Finished game 87 (null-move vs without): 1-0 {White wins by adjudication}
+Started game 89 of 6000 (null-move vs without)
+Finished game 89 (null-move vs without): 0-1 {Black wins by adjudication}
+Started game 90 of 6000 (without vs null-move)
+Finished game 88 (without vs null-move): 1-0 {White wins by adjudication}
+Started game 91 of 6000 (null-move vs without)
+Finished game 91 (null-move vs without): 0-1 {Black wins by adjudication}
+Started game 92 of 6000 (without vs null-move)
+Finished game 90 (without vs null-move): 1-0 {White mates}
+Started game 93 of 6000 (null-move vs without)
+Finished game 93 (null-move vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 94 of 6000 (without vs null-move)
+Finished game 92 (without vs null-move): 1/2-1/2 {Draw by insufficient mating material}
+Started game 95 of 6000 (null-move vs without)
+Finished game 94 (without vs null-move): 1-0 {White wins by adjudication}
+Started game 96 of 6000 (without vs null-move)
+Finished game 95 (null-move vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 97 of 6000 (null-move vs without)
+Finished game 96 (without vs null-move): 1-0 {White wins by adjudication}
+Started game 98 of 6000 (without vs null-move)
+Finished game 97 (null-move vs without): 1-0 {White mates}
+Started game 99 of 6000 (null-move vs without)
+Finished game 98 (without vs null-move): 0-1 {Black wins by adjudication}
+Started game 100 of 6000 (without vs null-move)
+Finished game 99 (null-move vs without): 0-1 {Black mates}
+Started game 101 of 6000 (null-move vs without)
+Finished game 101 (null-move vs without): 0-1 {Black wins by adjudication}
+Started game 102 of 6000 (without vs null-move)
+Finished game 100 (without vs null-move): 0-1 {Black wins by adjudication}
+--------------------------------------------------
+Results of null-move vs without (20000 nodes, NULL, 16MB, openings.epd):
+Elo: 38.37 +/- 59.31, nElo: 44.86 +/- 68.10
+LOS: 90.17 %, DrawRatio: 40.00 %, PairsRatio: 1.31
+Games: 100, Wins: 47, Losses: 36, Draws: 17, Points: 55.5 (55.50 %)
+Ptnml(0-2): [4, 9, 20, 6, 11], WL/DD Ratio: 19.00
+LLR: 0.33 (11.2%) (-2.94, 2.94) [0.00, 10.00]
+--------------------------------------------------
+Started game 103 of 6000 (null-move vs without)
+Finished game 102 (without vs null-move): 0-1 {Black wins by adjudication}
+Started game 104 of 6000 (without vs null-move)
+Finished game 103 (null-move vs without): 0-1 {Black mates}
+Started game 105 of 6000 (null-move vs without)
+Finished game 104 (without vs null-move): 1-0 {White wins by adjudication}
+Started game 106 of 6000 (without vs null-move)
+Finished game 105 (null-move vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 107 of 6000 (null-move vs without)
+Finished game 106 (without vs null-move): 1-0 {White mates}
+Started game 108 of 6000 (without vs null-move)
+Finished game 108 (without vs null-move): 0-1 {Black wins by adjudication}
+Started game 109 of 6000 (null-move vs without)
+Finished game 107 (null-move vs without): 0-1 {Black mates}
+Started game 110 of 6000 (without vs null-move)
+Finished game 110 (without vs null-move): 1-0 {White mates}
+Started game 111 of 6000 (null-move vs without)
+Finished game 109 (null-move vs without): 0-1 {Black mates}
+Started game 112 of 6000 (without vs null-move)
+Finished game 111 (null-move vs without): 0-1 {Black wins by adjudication}
+Started game 113 of 6000 (null-move vs without)
+Finished game 112 (without vs null-move): 0-1 {Black wins by adjudication}
+Started game 114 of 6000 (without vs null-move)
+Finished game 113 (null-move vs without): 1-0 {White wins by adjudication}
+Started game 115 of 6000 (null-move vs without)
+Finished game 114 (without vs null-move): 0-1 {Black mates}
+Started game 116 of 6000 (without vs null-move)
+Finished game 115 (null-move vs without): 0-1 {Black wins by adjudication}
+Started game 117 of 6000 (null-move vs without)
+Finished game 116 (without vs null-move): 1-0 {White mates}
+Started game 118 of 6000 (without vs null-move)
+Finished game 117 (null-move vs without): 0-1 {Black wins by adjudication}
+Started game 119 of 6000 (null-move vs without)
+Finished game 119 (null-move vs without): 1-0 {White wins by adjudication}
+Started game 120 of 6000 (without vs null-move)
+Finished game 118 (without vs null-move): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 121 of 6000 (null-move vs without)
+Finished game 120 (without vs null-move): 1-0 {White wins by adjudication}
+Started game 122 of 6000 (without vs null-move)
+Finished game 121 (null-move vs without): 1-0 {White wins by adjudication}
+Started game 123 of 6000 (null-move vs without)
+Finished game 123 (null-move vs without): 1-0 {White wins by adjudication}
+Started game 124 of 6000 (without vs null-move)
+Finished game 122 (without vs null-move): 1-0 {White wins by adjudication}
+Started game 125 of 6000 (null-move vs without)
+Finished game 124 (without vs null-move): 0-1 {Black wins by adjudication}
+Started game 126 of 6000 (without vs null-move)
+Finished game 126 (without vs null-move): 1-0 {White wins by adjudication}
+Started game 127 of 6000 (null-move vs without)
+Finished game 125 (null-move vs without): 0-1 {Black wins by adjudication}
+Started game 128 of 6000 (without vs null-move)
+Finished game 127 (null-move vs without): 0-1 {Black mates}
+Started game 129 of 6000 (null-move vs without)
+Finished game 129 (null-move vs without): 0-1 {Black wins by adjudication}
+Started game 130 of 6000 (without vs null-move)
+Finished game 128 (without vs null-move): 1/2-1/2 {Draw by adjudication}
+Started game 131 of 6000 (null-move vs without)
+Finished game 131 (null-move vs without): 1-0 {White wins by adjudication}
+Started game 132 of 6000 (without vs null-move)
+Finished game 130 (without vs null-move): 0-1 {Black wins by adjudication}
+Started game 133 of 6000 (null-move vs without)
+Finished game 132 (without vs null-move): 1-0 {White wins by adjudication}
+Started game 134 of 6000 (without vs null-move)
+Finished game 134 (without vs null-move): 1/2-1/2 {Draw by insufficient mating material}
+Started game 135 of 6000 (null-move vs without)
+Finished game 133 (null-move vs without): 1-0 {White wins by adjudication}
+Started game 136 of 6000 (without vs null-move)
+Finished game 136 (without vs null-move): 1-0 {White mates}
+Started game 137 of 6000 (null-move vs without)
+Finished game 135 (null-move vs without): 1-0 {White mates}
+Started game 138 of 6000 (without vs null-move)
+Finished game 137 (null-move vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 139 of 6000 (null-move vs without)
+Finished game 138 (without vs null-move): 0-1 {Black wins by adjudication}
+Started game 140 of 6000 (without vs null-move)
+Finished game 139 (null-move vs without): 1/2-1/2 {Draw by insufficient mating material}
+Started game 141 of 6000 (null-move vs without)
+Finished game 140 (without vs null-move): 0-1 {Black wins by adjudication}
+Started game 142 of 6000 (without vs null-move)
+Finished game 141 (null-move vs without): 0-1 {Black wins by adjudication}
+Started game 143 of 6000 (null-move vs without)
+Finished game 142 (without vs null-move): 0-1 {Black wins by adjudication}
+Started game 144 of 6000 (without vs null-move)
+Finished game 143 (null-move vs without): 1-0 {White mates}
+Started game 145 of 6000 (null-move vs without)
+Finished game 144 (without vs null-move): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 146 of 6000 (without vs null-move)
+Finished game 145 (null-move vs without): 1-0 {White mates}
+Started game 147 of 6000 (null-move vs without)
+Finished game 146 (without vs null-move): 0-1 {Black wins by adjudication}
+Started game 148 of 6000 (without vs null-move)
+Finished game 147 (null-move vs without): 1-0 {White wins by adjudication}
+Started game 149 of 6000 (null-move vs without)
+Finished game 148 (without vs null-move): 0-1 {Black mates}
+Started game 150 of 6000 (without vs null-move)
+Finished game 149 (null-move vs without): 1-0 {White wins by adjudication}
+Started game 151 of 6000 (null-move vs without)
+Finished game 150 (without vs null-move): 0-1 {Black mates}
+Started game 152 of 6000 (without vs null-move)
+Finished game 151 (null-move vs without): 1-0 {White wins by adjudication}
+Started game 153 of 6000 (null-move vs without)
+Finished game 152 (without vs null-move): 1-0 {White wins by adjudication}
+Started game 154 of 6000 (without vs null-move)
+Finished game 153 (null-move vs without): 1-0 {White mates}
+Started game 155 of 6000 (null-move vs without)
+Finished game 154 (without vs null-move): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 156 of 6000 (without vs null-move)
+Finished game 156 (without vs null-move): 1-0 {White mates}
+Started game 157 of 6000 (null-move vs without)
+Finished game 155 (null-move vs without): 1-0 {White wins by adjudication}
+Started game 158 of 6000 (without vs null-move)
+Finished game 157 (null-move vs without): 1-0 {White wins by adjudication}
+Started game 159 of 6000 (null-move vs without)
+Finished game 158 (without vs null-move): 0-1 {Black mates}
+Started game 160 of 6000 (without vs null-move)
+Finished game 160 (without vs null-move): 0-1 {Black mates}
+Started game 161 of 6000 (null-move vs without)
+Finished game 159 (null-move vs without): 0-1 {Black mates}
+Started game 162 of 6000 (without vs null-move)
+Finished game 161 (null-move vs without): 1-0 {White mates}
+Started game 163 of 6000 (null-move vs without)
+Finished game 163 (null-move vs without): 1-0 {White wins by adjudication}
+Started game 164 of 6000 (without vs null-move)
+Finished game 162 (without vs null-move): 0-1 {Black wins by adjudication}
+Started game 165 of 6000 (null-move vs without)
+Finished game 165 (null-move vs without): 0-1 {Black mates}
+Started game 166 of 6000 (without vs null-move)
+Finished game 164 (without vs null-move): 1/2-1/2 {Draw by stalemate}
+Started game 167 of 6000 (null-move vs without)
+Finished game 166 (without vs null-move): 0-1 {Black mates}
+Started game 168 of 6000 (without vs null-move)
+Finished game 167 (null-move vs without): 1-0 {White wins by adjudication}
+Started game 169 of 6000 (null-move vs without)
+Finished game 168 (without vs null-move): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 170 of 6000 (without vs null-move)
+Finished game 169 (null-move vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 171 of 6000 (null-move vs without)
+Finished game 170 (without vs null-move): 0-1 {Black mates}
+Started game 172 of 6000 (without vs null-move)
+Finished game 171 (null-move vs without): 1-0 {White wins by adjudication}
+Started game 173 of 6000 (null-move vs without)
+Finished game 172 (without vs null-move): 0-1 {Black wins by adjudication}
+Started game 174 of 6000 (without vs null-move)
+Finished game 173 (null-move vs without): 1-0 {White wins by adjudication}
+Started game 175 of 6000 (null-move vs without)
+Finished game 174 (without vs null-move): 0-1 {Black wins by adjudication}
+Started game 176 of 6000 (without vs null-move)
+Finished game 175 (null-move vs without): 0-1 {Black wins by adjudication}
+Started game 177 of 6000 (null-move vs without)
+Finished game 176 (without vs null-move): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 178 of 6000 (without vs null-move)
+Finished game 177 (null-move vs without): 1-0 {White mates}
+Started game 179 of 6000 (null-move vs without)
+Finished game 179 (null-move vs without): 1-0 {White wins by adjudication}
+Started game 180 of 6000 (without vs null-move)
+Finished game 178 (without vs null-move): 1-0 {White wins by adjudication}
+Started game 181 of 6000 (null-move vs without)
+Finished game 181 (null-move vs without): 1-0 {White wins by adjudication}
+Started game 182 of 6000 (without vs null-move)
+Finished game 180 (without vs null-move): 1-0 {White mates}
+Started game 183 of 6000 (null-move vs without)
+Finished game 182 (without vs null-move): 1-0 {White wins by adjudication}
+Started game 184 of 6000 (without vs null-move)
+Finished game 183 (null-move vs without): 1-0 {White wins by adjudication}
+Started game 185 of 6000 (null-move vs without)
+Finished game 184 (without vs null-move): 1-0 {White wins by adjudication}
+Started game 186 of 6000 (without vs null-move)
+Finished game 185 (null-move vs without): 1/2-1/2 {Draw by adjudication}
+Started game 187 of 6000 (null-move vs without)
+Finished game 186 (without vs null-move): 0-1 {Black mates}
+Started game 188 of 6000 (without vs null-move)
+Finished game 188 (without vs null-move): 0-1 {Black wins by adjudication}
+Started game 189 of 6000 (null-move vs without)
+Finished game 187 (null-move vs without): 0-1 {Black wins by adjudication}
+Started game 190 of 6000 (without vs null-move)
+Finished game 189 (null-move vs without): 1-0 {White wins by adjudication}
+Started game 191 of 6000 (null-move vs without)
+Finished game 190 (without vs null-move): 0-1 {Black wins by adjudication}
+Started game 192 of 6000 (without vs null-move)
+Finished game 191 (null-move vs without): 1-0 {White wins by adjudication}
+Started game 193 of 6000 (null-move vs without)
+Finished game 192 (without vs null-move): 1/2-1/2 {Draw by adjudication}
+Started game 194 of 6000 (without vs null-move)
+Finished game 193 (null-move vs without): 1-0 {White mates}
+Started game 195 of 6000 (null-move vs without)
+Finished game 194 (without vs null-move): 0-1 {Black wins by adjudication}
+Started game 196 of 6000 (without vs null-move)
+Finished game 195 (null-move vs without): 0-1 {Black mates}
+Started game 197 of 6000 (null-move vs without)
+Finished game 197 (null-move vs without): 1-0 {White mates}
+Started game 198 of 6000 (without vs null-move)
+Finished game 196 (without vs null-move): 0-1 {Black wins by adjudication}
+Started game 199 of 6000 (null-move vs without)
+Finished game 199 (null-move vs without): 0-1 {Black wins by adjudication}
+Started game 200 of 6000 (without vs null-move)
+Finished game 198 (without vs null-move): 0-1 {Black wins by adjudication}
+Started game 201 of 6000 (null-move vs without)
+Finished game 200 (without vs null-move): 0-1 {Black wins by adjudication}
+--------------------------------------------------
+Results of null-move vs without (20000 nodes, NULL, 16MB, openings.epd):
+Elo: 57.86 +/- 41.94, nElo: 68.01 +/- 48.15
+LOS: 99.72 %, DrawRatio: 40.00 %, PairsRatio: 1.86
+Games: 200, Wins: 101, Losses: 68, Draws: 31, Points: 116.5 (58.25 %)
+Ptnml(0-2): [8, 13, 40, 16, 23], WL/DD Ratio: 39.00
+LLR: 1.01 (34.4%) (-2.94, 2.94) [0.00, 10.00]
+--------------------------------------------------
+Started game 202 of 6000 (without vs null-move)
+Finished game 201 (null-move vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 203 of 6000 (null-move vs without)
+Finished game 202 (without vs null-move): 1-0 {White wins by adjudication}
+Started game 204 of 6000 (without vs null-move)
+Finished game 203 (null-move vs without): 1-0 {White wins by adjudication}
+Started game 205 of 6000 (null-move vs without)
+Finished game 204 (without vs null-move): 1-0 {White wins by adjudication}
+Started game 206 of 6000 (without vs null-move)
+Finished game 206 (without vs null-move): 1-0 {White wins by adjudication}
+Started game 207 of 6000 (null-move vs without)
+Finished game 205 (null-move vs without): 1-0 {White wins by adjudication}
+Started game 208 of 6000 (without vs null-move)
+Finished game 207 (null-move vs without): 1-0 {White mates}
+Started game 209 of 6000 (null-move vs without)
+Finished game 208 (without vs null-move): 1-0 {White mates}
+Started game 210 of 6000 (without vs null-move)
+Finished game 209 (null-move vs without): 0-1 {Black wins by adjudication}
+Started game 211 of 6000 (null-move vs without)
+Finished game 210 (without vs null-move): 1-0 {White wins by adjudication}
+Started game 212 of 6000 (without vs null-move)
+Finished game 211 (null-move vs without): 0-1 {Black wins by adjudication}
+Started game 213 of 6000 (null-move vs without)
+Finished game 212 (without vs null-move): 1/2-1/2 {Draw by adjudication}
+Started game 214 of 6000 (without vs null-move)
+Finished game 213 (null-move vs without): 0-1 {Black mates}
+Started game 215 of 6000 (null-move vs without)
+Finished game 214 (without vs null-move): 1-0 {White mates}
+Started game 216 of 6000 (without vs null-move)
+Finished game 215 (null-move vs without): 0-1 {Black mates}
+Started game 217 of 6000 (null-move vs without)
+Finished game 216 (without vs null-move): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 218 of 6000 (without vs null-move)
+Finished game 217 (null-move vs without): 1-0 {White wins by adjudication}
+Started game 219 of 6000 (null-move vs without)
+Finished game 218 (without vs null-move): 0-1 {Black wins by adjudication}
+Started game 220 of 6000 (without vs null-move)
+Finished game 219 (null-move vs without): 1-0 {White wins by adjudication}
+Started game 221 of 6000 (null-move vs without)
+Finished game 220 (without vs null-move): 1/2-1/2 {Draw by insufficient mating material}
+Started game 222 of 6000 (without vs null-move)
+Finished game 221 (null-move vs without): 1-0 {White mates}
+Started game 223 of 6000 (null-move vs without)
+Finished game 222 (without vs null-move): 0-1 {Black wins by adjudication}
+Started game 224 of 6000 (without vs null-move)
+Finished game 224 (without vs null-move): 1-0 {White wins by adjudication}
+Started game 225 of 6000 (null-move vs without)
+Finished game 223 (null-move vs without): 0-1 {Black mates}
+Started game 226 of 6000 (without vs null-move)
+Finished game 226 (without vs null-move): 1-0 {White wins by adjudication}
+Started game 227 of 6000 (null-move vs without)
+Finished game 225 (null-move vs without): 0-1 {Black wins by adjudication}
+Started game 228 of 6000 (without vs null-move)
+Finished game 228 (without vs null-move): 0-1 {Black wins by adjudication}
+Finished game 227 (null-move vs without): 0-1 {Black mates}
+Started game 229 of 6000 (null-move vs without)
+Started game 230 of 6000 (without vs null-move)
+Finished game 229 (null-move vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 231 of 6000 (null-move vs without)
+Finished game 231 (null-move vs without): 0-1 {Black mates}
+Started game 232 of 6000 (without vs null-move)
+Finished game 230 (without vs null-move): 1-0 {White mates}
+Started game 233 of 6000 (null-move vs without)
+Finished game 232 (without vs null-move): 1-0 {White wins by adjudication}
+Started game 234 of 6000 (without vs null-move)
+Finished game 233 (null-move vs without): 0-1 {Black mates}
+Started game 235 of 6000 (null-move vs without)
+Finished game 235 (null-move vs without): 0-1 {Black wins by adjudication}
+Started game 236 of 6000 (without vs null-move)
+Finished game 234 (without vs null-move): 0-1 {Black wins by adjudication}
+Started game 237 of 6000 (null-move vs without)
+Finished game 236 (without vs null-move): 0-1 {Black wins by adjudication}
+Started game 238 of 6000 (without vs null-move)
+Finished game 237 (null-move vs without): 1-0 {White wins by adjudication}
+Started game 239 of 6000 (null-move vs without)
+Finished game 238 (without vs null-move): 0-1 {Black wins by adjudication}
+Started game 240 of 6000 (without vs null-move)
+Finished game 240 (without vs null-move): 1-0 {White wins by adjudication}
+Started game 241 of 6000 (null-move vs without)
+Finished game 239 (null-move vs without): 1/2-1/2 {Draw by insufficient mating material}
+Started game 242 of 6000 (without vs null-move)
+Finished game 242 (without vs null-move): 0-1 {Black wins by adjudication}
+Started game 243 of 6000 (null-move vs without)
+Finished game 241 (null-move vs without): 1-0 {White mates}
+Started game 244 of 6000 (without vs null-move)
+Finished game 243 (null-move vs without): 0-1 {Black wins by adjudication}
+Started game 245 of 6000 (null-move vs without)
+Finished game 245 (null-move vs without): 1-0 {White mates}
+Started game 246 of 6000 (without vs null-move)
+Finished game 246 (without vs null-move): 0-1 {Black mates}
+Started game 247 of 6000 (null-move vs without)
+Finished game 244 (without vs null-move): 1-0 {White wins by adjudication}
+Started game 248 of 6000 (without vs null-move)
+Finished game 248 (without vs null-move): 1-0 {White wins by adjudication}
+Started game 249 of 6000 (null-move vs without)
+Finished game 247 (null-move vs without): 1-0 {White wins by adjudication}
+Started game 250 of 6000 (without vs null-move)
+Finished game 250 (without vs null-move): 0-1 {Black wins by adjudication}
+Started game 251 of 6000 (null-move vs without)
+Finished game 249 (null-move vs without): 0-1 {Black wins by adjudication}
+Started game 252 of 6000 (without vs null-move)
+Finished game 251 (null-move vs without): 0-1 {Black wins by adjudication}
+Started game 253 of 6000 (null-move vs without)
+Finished game 252 (without vs null-move): 0-1 {Black wins by adjudication}
+Started game 254 of 6000 (without vs null-move)
+Finished game 253 (null-move vs without): 1-0 {White wins by adjudication}
+Started game 255 of 6000 (null-move vs without)
+Finished game 255 (null-move vs without): 1-0 {White wins by adjudication}
+Started game 256 of 6000 (without vs null-move)
+Finished game 254 (without vs null-move): 1-0 {White wins by adjudication}
+Started game 257 of 6000 (null-move vs without)
+Finished game 256 (without vs null-move): 0-1 {Black wins by adjudication}
+Started game 258 of 6000 (without vs null-move)
+Finished game 257 (null-move vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 259 of 6000 (null-move vs without)
+Finished game 258 (without vs null-move): 0-1 {Black wins by adjudication}
+Started game 260 of 6000 (without vs null-move)
+Finished game 259 (null-move vs without): 0-1 {Black wins by adjudication}
+Started game 261 of 6000 (null-move vs without)
+Finished game 260 (without vs null-move): 0-1 {Black mates}
+Started game 262 of 6000 (without vs null-move)
+Finished game 261 (null-move vs without): 1-0 {White mates}
+Started game 263 of 6000 (null-move vs without)
+Finished game 262 (without vs null-move): 1-0 {White wins by adjudication}
+Started game 264 of 6000 (without vs null-move)
+Finished game 264 (without vs null-move): 1-0 {White wins by adjudication}
+Started game 265 of 6000 (null-move vs without)
+Finished game 263 (null-move vs without): 1/2-1/2 {Draw by fifty moves rule}
+Started game 266 of 6000 (without vs null-move)
+Finished game 265 (null-move vs without): 1-0 {White mates}
+Started game 267 of 6000 (null-move vs without)
+Finished game 266 (without vs null-move): 0-1 {Black wins by adjudication}
+Started game 268 of 6000 (without vs null-move)
+Finished game 267 (null-move vs without): 0-1 {Black wins by adjudication}
+Started game 269 of 6000 (null-move vs without)
+Finished game 268 (without vs null-move): 0-1 {Black wins by adjudication}
+Started game 270 of 6000 (without vs null-move)
+Finished game 270 (without vs null-move): 1-0 {White wins by adjudication}
+Started game 271 of 6000 (null-move vs without)
+Finished game 269 (null-move vs without): 1-0 {White wins by adjudication}
+Started game 272 of 6000 (without vs null-move)
+Finished game 272 (without vs null-move): 1-0 {White mates}
+Started game 273 of 6000 (null-move vs without)
+Finished game 271 (null-move vs without): 1-0 {White mates}
+Started game 274 of 6000 (without vs null-move)
+Finished game 274 (without vs null-move): 0-1 {Black wins by adjudication}
+Started game 275 of 6000 (null-move vs without)
+Finished game 273 (null-move vs without): 1-0 {White wins by adjudication}
+Started game 276 of 6000 (without vs null-move)
+Finished game 275 (null-move vs without): 1-0 {White wins by adjudication}
+Started game 277 of 6000 (null-move vs without)
+Finished game 276 (without vs null-move): 0-1 {Black mates}
+Started game 278 of 6000 (without vs null-move)
+Finished game 278 (without vs null-move): 0-1 {Black wins by adjudication}
+Started game 279 of 6000 (null-move vs without)
+Finished game 277 (null-move vs without): 1/2-1/2 {Draw by fifty moves rule}
+Started game 280 of 6000 (without vs null-move)
+Finished game 280 (without vs null-move): 0-1 {Black wins by adjudication}
+Started game 281 of 6000 (null-move vs without)
+Finished game 279 (null-move vs without): 1-0 {White mates}
+Started game 282 of 6000 (without vs null-move)
+Finished game 281 (null-move vs without): 1-0 {White wins by adjudication}
+Started game 283 of 6000 (null-move vs without)
+Finished game 283 (null-move vs without): 1-0 {White mates}
+Started game 284 of 6000 (without vs null-move)
+Finished game 282 (without vs null-move): 0-1 {Black mates}
+Started game 285 of 6000 (null-move vs without)
+Finished game 284 (without vs null-move): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 286 of 6000 (without vs null-move)
+Finished game 285 (null-move vs without): 1-0 {White wins by adjudication}
+Started game 287 of 6000 (null-move vs without)
+Finished game 286 (without vs null-move): 1-0 {White mates}
+Started game 288 of 6000 (without vs null-move)
+Finished game 287 (null-move vs without): 0-1 {Black wins by adjudication}
+Started game 289 of 6000 (null-move vs without)
+Finished game 288 (without vs null-move): 0-1 {Black wins by adjudication}
+Started game 290 of 6000 (without vs null-move)
+Finished game 289 (null-move vs without): 0-1 {Black wins by adjudication}
+Started game 291 of 6000 (null-move vs without)
+Finished game 290 (without vs null-move): 1-0 {White wins by adjudication}
+Started game 292 of 6000 (without vs null-move)
+Finished game 291 (null-move vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 293 of 6000 (null-move vs without)
+Finished game 292 (without vs null-move): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 294 of 6000 (without vs null-move)
+Finished game 293 (null-move vs without): 1-0 {White wins by adjudication}
+Started game 295 of 6000 (null-move vs without)
+Finished game 294 (without vs null-move): 1-0 {White wins by adjudication}
+Started game 296 of 6000 (without vs null-move)
+Finished game 295 (null-move vs without): 1-0 {White wins by adjudication}
+Started game 297 of 6000 (null-move vs without)
+Finished game 296 (without vs null-move): 0-1 {Black wins by adjudication}
+Started game 298 of 6000 (without vs null-move)
+Finished game 298 (without vs null-move): 1-0 {White mates}
+Started game 299 of 6000 (null-move vs without)
+Finished game 297 (null-move vs without): 0-1 {Black wins by adjudication}
+Started game 300 of 6000 (without vs null-move)
+Finished game 300 (without vs null-move): 0-1 {Black wins by adjudication}
+Started game 301 of 6000 (null-move vs without)
+Finished game 299 (null-move vs without): 0-1 {Black wins by adjudication}
+--------------------------------------------------
+Results of null-move vs without (20000 nodes, NULL, 16MB, openings.epd):
+Elo: 45.42 +/- 35.36, nElo: 51.27 +/- 39.32
+LOS: 99.47 %, DrawRatio: 40.00 %, PairsRatio: 1.57
+Games: 300, Wins: 148, Losses: 109, Draws: 43, Points: 169.5 (56.50 %)
+Ptnml(0-2): [16, 19, 60, 20, 35], WL/DD Ratio: 29.00
+LLR: 1.13 (38.4%) (-2.94, 2.94) [0.00, 10.00]
+--------------------------------------------------
+Started game 302 of 6000 (without vs null-move)
+Finished game 301 (null-move vs without): 1-0 {White wins by adjudication}
+Started game 303 of 6000 (null-move vs without)
+Finished game 302 (without vs null-move): 0-1 {Black wins by adjudication}
+Started game 304 of 6000 (without vs null-move)
+Finished game 303 (null-move vs without): 0-1 {Black mates}
+Started game 305 of 6000 (null-move vs without)
+Finished game 304 (without vs null-move): 1-0 {White wins by adjudication}
+Started game 306 of 6000 (without vs null-move)
+Finished game 305 (null-move vs without): 0-1 {Black wins by adjudication}
+Started game 307 of 6000 (null-move vs without)
+Finished game 306 (without vs null-move): 1-0 {White wins by adjudication}
+Started game 308 of 6000 (without vs null-move)
+Finished game 308 (without vs null-move): 0-1 {Black mates}
+Started game 309 of 6000 (null-move vs without)
+Finished game 307 (null-move vs without): 1-0 {White wins by adjudication}
+Started game 310 of 6000 (without vs null-move)
+Finished game 309 (null-move vs without): 0-1 {Black mates}
+Started game 311 of 6000 (null-move vs without)
+Finished game 310 (without vs null-move): 0-1 {Black wins by adjudication}
+Started game 312 of 6000 (without vs null-move)
+Finished game 312 (without vs null-move): 1-0 {White mates}
+Started game 313 of 6000 (null-move vs without)
+Finished game 311 (null-move vs without): 1-0 {White wins by adjudication}
+Started game 314 of 6000 (without vs null-move)
+Finished game 313 (null-move vs without): 1-0 {White wins by adjudication}
+Started game 315 of 6000 (null-move vs without)
+Finished game 314 (without vs null-move): 1-0 {White wins by adjudication}
+Started game 316 of 6000 (without vs null-move)
+Finished game 316 (without vs null-move): 1-0 {White wins by adjudication}
+Started game 317 of 6000 (null-move vs without)
+Finished game 315 (null-move vs without): 1-0 {White mates}
+Started game 318 of 6000 (without vs null-move)
+Finished game 317 (null-move vs without): 1-0 {White wins by adjudication}
+Started game 319 of 6000 (null-move vs without)
+Finished game 318 (without vs null-move): 0-1 {Black wins by adjudication}
+Started game 320 of 6000 (without vs null-move)
+Finished game 319 (null-move vs without): 0-1 {Black wins by adjudication}
+Started game 321 of 6000 (null-move vs without)
+Finished game 320 (without vs null-move): 1-0 {White mates}
+Started game 322 of 6000 (without vs null-move)
+Finished game 322 (without vs null-move): 1-0 {White mates}
+Started game 323 of 6000 (null-move vs without)
+Finished game 321 (null-move vs without): 0-1 {Black wins by adjudication}
+Started game 324 of 6000 (without vs null-move)
+Finished game 323 (null-move vs without): 1-0 {White mates}
+Started game 325 of 6000 (null-move vs without)
+Finished game 324 (without vs null-move): 1-0 {White mates}
+Started game 326 of 6000 (without vs null-move)
+Finished game 326 (without vs null-move): 1-0 {White wins by adjudication}
+Started game 327 of 6000 (null-move vs without)
+Finished game 325 (null-move vs without): 1-0 {White wins by adjudication}
+Started game 328 of 6000 (without vs null-move)
+Finished game 328 (without vs null-move): 0-1 {Black mates}
+Started game 329 of 6000 (null-move vs without)
+Finished game 327 (null-move vs without): 1-0 {White mates}
+Started game 330 of 6000 (without vs null-move)
+Finished game 329 (null-move vs without): 1/2-1/2 {Draw by adjudication}
+Started game 331 of 6000 (null-move vs without)
+Finished game 330 (without vs null-move): 1/2-1/2 {Draw by fifty moves rule}
+Started game 332 of 6000 (without vs null-move)
+Finished game 331 (null-move vs without): 0-1 {Black wins by adjudication}
+Started game 333 of 6000 (null-move vs without)
+Finished game 332 (without vs null-move): 1-0 {White wins by adjudication}
+Started game 334 of 6000 (without vs null-move)
+Finished game 333 (null-move vs without): 0-1 {Black wins by adjudication}
+Started game 335 of 6000 (null-move vs without)
+Finished game 334 (without vs null-move): 1-0 {White mates}
+Started game 336 of 6000 (without vs null-move)
+Finished game 336 (without vs null-move): 0-1 {Black mates}
+Started game 337 of 6000 (null-move vs without)
+Finished game 335 (null-move vs without): 0-1 {Black wins by adjudication}
+Started game 338 of 6000 (without vs null-move)
+Finished game 337 (null-move vs without): 0-1 {Black mates}
+Started game 339 of 6000 (null-move vs without)
+Finished game 338 (without vs null-move): 1-0 {White wins by adjudication}
+Started game 340 of 6000 (without vs null-move)
+Finished game 340 (without vs null-move): 1-0 {White mates}
+Started game 341 of 6000 (null-move vs without)
+Finished game 339 (null-move vs without): 0-1 {Black wins by adjudication}
+Started game 342 of 6000 (without vs null-move)
+Finished game 341 (null-move vs without): 1-0 {White wins by adjudication}
+Started game 343 of 6000 (null-move vs without)
+Finished game 342 (without vs null-move): 1-0 {White mates}
+Started game 344 of 6000 (without vs null-move)
+Finished game 343 (null-move vs without): 0-1 {Black wins by adjudication}
+Started game 345 of 6000 (null-move vs without)
+Finished game 344 (without vs null-move): 0-1 {Black wins by adjudication}
+Started game 346 of 6000 (without vs null-move)
+Finished game 345 (null-move vs without): 1-0 {White mates}
+Started game 347 of 6000 (null-move vs without)
+Finished game 346 (without vs null-move): 1-0 {White wins by adjudication}
+Started game 348 of 6000 (without vs null-move)
+Finished game 348 (without vs null-move): 0-1 {Black mates}
+Started game 349 of 6000 (null-move vs without)
+Finished game 347 (null-move vs without): 1/2-1/2 {Draw by fifty moves rule}
+Started game 350 of 6000 (without vs null-move)
+Finished game 349 (null-move vs without): 1-0 {White wins by adjudication}
+Started game 351 of 6000 (null-move vs without)
+Finished game 351 (null-move vs without): 1-0 {White mates}
+Started game 352 of 6000 (without vs null-move)
+Finished game 350 (without vs null-move): 1-0 {White wins by adjudication}
+Started game 353 of 6000 (null-move vs without)
+Finished game 353 (null-move vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 354 of 6000 (without vs null-move)
+Finished game 352 (without vs null-move): 0-1 {Black mates}
+Started game 355 of 6000 (null-move vs without)
+Finished game 354 (without vs null-move): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 356 of 6000 (without vs null-move)
+Finished game 355 (null-move vs without): 0-1 {Black mates}
+Started game 357 of 6000 (null-move vs without)
+Finished game 356 (without vs null-move): 1-0 {White wins by adjudication}
+Started game 358 of 6000 (without vs null-move)
+Finished game 357 (null-move vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 359 of 6000 (null-move vs without)
+Finished game 358 (without vs null-move): 0-1 {Black mates}
+Started game 360 of 6000 (without vs null-move)
+Finished game 359 (null-move vs without): 0-1 {Black mates}
+Started game 361 of 6000 (null-move vs without)
+Finished game 360 (without vs null-move): 1-0 {White wins by adjudication}
+Started game 362 of 6000 (without vs null-move)
+Finished game 361 (null-move vs without): 1-0 {White wins by adjudication}
+Started game 363 of 6000 (null-move vs without)
+Finished game 362 (without vs null-move): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 364 of 6000 (without vs null-move)
+Finished game 363 (null-move vs without): 1-0 {White mates}
+Started game 365 of 6000 (null-move vs without)
+Finished game 364 (without vs null-move): 1-0 {White wins by adjudication}
+Started game 366 of 6000 (without vs null-move)
+Finished game 365 (null-move vs without): 1-0 {White wins by adjudication}
+Started game 367 of 6000 (null-move vs without)
+Finished game 366 (without vs null-move): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 368 of 6000 (without vs null-move)
+Finished game 367 (null-move vs without): 0-1 {Black wins by adjudication}
+Started game 369 of 6000 (null-move vs without)
+Finished game 368 (without vs null-move): 1-0 {White wins by adjudication}
+Started game 370 of 6000 (without vs null-move)
+Finished game 369 (null-move vs without): 0-1 {Black wins by adjudication}
+Started game 371 of 6000 (null-move vs without)
+Finished game 371 (null-move vs without): 1-0 {White wins by adjudication}
+Started game 372 of 6000 (without vs null-move)
+Finished game 370 (without vs null-move): 1-0 {White wins by adjudication}
+Started game 373 of 6000 (null-move vs without)
+Finished game 372 (without vs null-move): 1-0 {White mates}
+Started game 374 of 6000 (without vs null-move)
+Finished game 373 (null-move vs without): 0-1 {Black wins by adjudication}
+Started game 375 of 6000 (null-move vs without)
+Finished game 375 (null-move vs without): 1/2-1/2 {Draw by stalemate}
+Started game 376 of 6000 (without vs null-move)
+Finished game 374 (without vs null-move): 1-0 {White mates}
+Started game 377 of 6000 (null-move vs without)
+Finished game 376 (without vs null-move): 1-0 {White wins by adjudication}
+Started game 378 of 6000 (without vs null-move)
+Finished game 377 (null-move vs without): 1-0 {White mates}
+Started game 379 of 6000 (null-move vs without)
+Finished game 378 (without vs null-move): 0-1 {Black wins by adjudication}
+Started game 380 of 6000 (without vs null-move)
+Finished game 379 (null-move vs without): 1-0 {White wins by adjudication}
+Started game 381 of 6000 (null-move vs without)
+Finished game 380 (without vs null-move): 0-1 {Black wins by adjudication}
+Started game 382 of 6000 (without vs null-move)
+Finished game 381 (null-move vs without): 0-1 {Black wins by adjudication}
+Started game 383 of 6000 (null-move vs without)
+Finished game 383 (null-move vs without): 0-1 {Black wins by adjudication}
+Started game 384 of 6000 (without vs null-move)
+Finished game 382 (without vs null-move): 1/2-1/2 {Draw by fifty moves rule}
+Started game 385 of 6000 (null-move vs without)
+Finished game 385 (null-move vs without): 0-1 {Black mates}
+Started game 386 of 6000 (without vs null-move)
+Finished game 384 (without vs null-move): 0-1 {Black wins by adjudication}
+Started game 387 of 6000 (null-move vs without)
+Finished game 386 (without vs null-move): 0-1 {Black wins by adjudication}
+Started game 388 of 6000 (without vs null-move)
+Finished game 387 (null-move vs without): 1-0 {White wins by adjudication}
+Started game 389 of 6000 (null-move vs without)
+Finished game 388 (without vs null-move): 1-0 {White wins by adjudication}
+Started game 390 of 6000 (without vs null-move)
+Finished game 389 (null-move vs without): 1/2-1/2 {Draw by insufficient mating material}
+Started game 391 of 6000 (null-move vs without)
+Finished game 390 (without vs null-move): 0-1 {Black wins by adjudication}
+Started game 392 of 6000 (without vs null-move)
+Finished game 391 (null-move vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 393 of 6000 (null-move vs without)
+Finished game 393 (null-move vs without): 1-0 {White mates}
+Started game 394 of 6000 (without vs null-move)
+Finished game 392 (without vs null-move): 1/2-1/2 {Draw by fifty moves rule}
+Started game 395 of 6000 (null-move vs without)
+Finished game 394 (without vs null-move): 0-1 {Black mates}
+Started game 396 of 6000 (without vs null-move)
+Finished game 395 (null-move vs without): 0-1 {Black wins by adjudication}
+Started game 397 of 6000 (null-move vs without)
+Finished game 396 (without vs null-move): 0-1 {Black wins by adjudication}
+Started game 398 of 6000 (without vs null-move)
+Finished game 397 (null-move vs without): 0-1 {Black mates}
+Started game 399 of 6000 (null-move vs without)
+Finished game 398 (without vs null-move): 1-0 {White wins by adjudication}
+Started game 400 of 6000 (without vs null-move)
+Finished game 399 (null-move vs without): 0-1 {Black mates}
+Started game 401 of 6000 (null-move vs without)
+Finished game 400 (without vs null-move): 1-0 {White mates}
+--------------------------------------------------
+Results of null-move vs without (20000 nodes, NULL, 16MB, openings.epd):
+Elo: 24.36 +/- 31.54, nElo: 26.45 +/- 34.05
+LOS: 93.61 %, DrawRatio: 40.00 %, PairsRatio: 1.31
+Games: 400, Wins: 186, Losses: 158, Draws: 56, Points: 214.0 (53.50 %)
+Ptnml(0-2): [31, 21, 80, 25, 43], WL/DD Ratio: 15.00
+LLR: 0.71 (24.0%) (-2.94, 2.94) [0.00, 10.00]
+--------------------------------------------------
+Started game 402 of 6000 (without vs null-move)
+Finished game 401 (null-move vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 403 of 6000 (null-move vs without)
+Finished game 402 (without vs null-move): 1-0 {White mates}
+Started game 404 of 6000 (without vs null-move)
+Finished game 403 (null-move vs without): 0-1 {Black mates}
+Started game 405 of 6000 (null-move vs without)
+Finished game 404 (without vs null-move): 1-0 {White mates}
+Started game 406 of 6000 (without vs null-move)
+Finished game 405 (null-move vs without): 1-0 {White wins by adjudication}
+Started game 407 of 6000 (null-move vs without)
+Finished game 406 (without vs null-move): 0-1 {Black wins by adjudication}
+Started game 408 of 6000 (without vs null-move)
+Finished game 407 (null-move vs without): 0-1 {Black wins by adjudication}
+Started game 409 of 6000 (null-move vs without)
+Finished game 408 (without vs null-move): 0-1 {Black wins by adjudication}
+Started game 410 of 6000 (without vs null-move)
+Finished game 409 (null-move vs without): 0-1 {Black mates}
+Started game 411 of 6000 (null-move vs without)
+Finished game 410 (without vs null-move): 0-1 {Black mates}
+Started game 412 of 6000 (without vs null-move)
+Finished game 412 (without vs null-move): 1-0 {White wins by adjudication}
+Started game 413 of 6000 (null-move vs without)
+Finished game 411 (null-move vs without): 1-0 {White mates}
+Started game 414 of 6000 (without vs null-move)
+Finished game 414 (without vs null-move): 0-1 {Black mates}
+Started game 415 of 6000 (null-move vs without)
+Finished game 413 (null-move vs without): 1-0 {White mates}
+Started game 416 of 6000 (without vs null-move)
+Finished game 415 (null-move vs without): 1-0 {White mates}
+Started game 417 of 6000 (null-move vs without)
+Finished game 416 (without vs null-move): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 418 of 6000 (without vs null-move)
+Finished game 417 (null-move vs without): 1-0 {White mates}
+Started game 419 of 6000 (null-move vs without)
+Finished game 418 (without vs null-move): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 420 of 6000 (without vs null-move)
+Finished game 419 (null-move vs without): 0-1 {Black wins by adjudication}
+Started game 421 of 6000 (null-move vs without)
+Finished game 420 (without vs null-move): 0-1 {Black wins by adjudication}
+Started game 422 of 6000 (without vs null-move)
+Finished game 421 (null-move vs without): 1-0 {White mates}
+Started game 423 of 6000 (null-move vs without)
+Finished game 422 (without vs null-move): 0-1 {Black wins by adjudication}
+Started game 424 of 6000 (without vs null-move)
+Finished game 424 (without vs null-move): 1-0 {White wins by adjudication}
+Started game 425 of 6000 (null-move vs without)
+Finished game 423 (null-move vs without): 1-0 {White mates}
+Started game 426 of 6000 (without vs null-move)
+Finished game 425 (null-move vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 427 of 6000 (null-move vs without)
+Finished game 426 (without vs null-move): 0-1 {Black mates}
+Started game 428 of 6000 (without vs null-move)
+Finished game 427 (null-move vs without): 0-1 {Black wins by adjudication}
+Started game 429 of 6000 (null-move vs without)
+Finished game 428 (without vs null-move): 1-0 {White mates}
+Started game 430 of 6000 (without vs null-move)
+Finished game 430 (without vs null-move): 0-1 {Black mates}
+Started game 431 of 6000 (null-move vs without)
+Finished game 429 (null-move vs without): 1/2-1/2 {Draw by fifty moves rule}
+Started game 432 of 6000 (without vs null-move)
+Finished game 431 (null-move vs without): 1/2-1/2 {Draw by insufficient mating material}
+Started game 433 of 6000 (null-move vs without)
+Finished game 433 (null-move vs without): 0-1 {Black wins by adjudication}
+Started game 434 of 6000 (without vs null-move)
+Finished game 432 (without vs null-move): 0-1 {Black mates}
+Started game 435 of 6000 (null-move vs without)
+Finished game 435 (null-move vs without): 1-0 {White mates}
+Started game 436 of 6000 (without vs null-move)
+Finished game 434 (without vs null-move): 0-1 {Black wins by adjudication}
+Started game 437 of 6000 (null-move vs without)
+Finished game 437 (null-move vs without): 0-1 {Black mates}
+Started game 438 of 6000 (without vs null-move)
+Finished game 436 (without vs null-move): 1-0 {White mates}
+Started game 439 of 6000 (null-move vs without)
+Finished game 438 (without vs null-move): 1-0 {White wins by adjudication}
+Started game 440 of 6000 (without vs null-move)
+Finished game 440 (without vs null-move): 0-1 {Black mates}
+Started game 441 of 6000 (null-move vs without)
+Finished game 439 (null-move vs without): 1-0 {White mates}
+Started game 442 of 6000 (without vs null-move)
+Finished game 441 (null-move vs without): 0-1 {Black mates}
+Started game 443 of 6000 (null-move vs without)
+Finished game 442 (without vs null-move): 0-1 {Black mates}
+Started game 444 of 6000 (without vs null-move)
+Finished game 443 (null-move vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 445 of 6000 (null-move vs without)
+Finished game 444 (without vs null-move): 0-1 {Black wins by adjudication}
+Started game 446 of 6000 (without vs null-move)
+Finished game 445 (null-move vs without): 1-0 {White wins by adjudication}
+Started game 447 of 6000 (null-move vs without)
+Finished game 446 (without vs null-move): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 448 of 6000 (without vs null-move)
+Finished game 447 (null-move vs without): 1-0 {White mates}
+Started game 449 of 6000 (null-move vs without)
+Finished game 448 (without vs null-move): 0-1 {Black mates}
+Started game 450 of 6000 (without vs null-move)
+Finished game 449 (null-move vs without): 1-0 {White wins by adjudication}
+Started game 451 of 6000 (null-move vs without)
+Finished game 450 (without vs null-move): 1-0 {White wins by adjudication}
+Started game 452 of 6000 (without vs null-move)
+Finished game 451 (null-move vs without): 1-0 {White mates}
+Started game 453 of 6000 (null-move vs without)
+Finished game 452 (without vs null-move): 0-1 {Black mates}
+Started game 454 of 6000 (without vs null-move)
+Finished game 453 (null-move vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 455 of 6000 (null-move vs without)
+Finished game 454 (without vs null-move): 0-1 {Black mates}
+Started game 456 of 6000 (without vs null-move)
+Finished game 455 (null-move vs without): 1-0 {White wins by adjudication}
+Started game 457 of 6000 (null-move vs without)
+Finished game 456 (without vs null-move): 0-1 {Black wins by adjudication}
+Started game 458 of 6000 (without vs null-move)
+Finished game 457 (null-move vs without): 0-1 {Black wins by adjudication}
+Started game 459 of 6000 (null-move vs without)
+Finished game 458 (without vs null-move): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 460 of 6000 (without vs null-move)
+Finished game 459 (null-move vs without): 1-0 {White wins by adjudication}
+Started game 461 of 6000 (null-move vs without)
+Finished game 460 (without vs null-move): 0-1 {Black wins by adjudication}
+Started game 462 of 6000 (without vs null-move)
+Finished game 461 (null-move vs without): 0-1 {Black wins by adjudication}
+Started game 463 of 6000 (null-move vs without)
+Finished game 463 (null-move vs without): 1/2-1/2 {Draw by insufficient mating material}
+Started game 464 of 6000 (without vs null-move)
+Finished game 462 (without vs null-move): 0-1 {Black mates}
+Started game 465 of 6000 (null-move vs without)
+Finished game 465 (null-move vs without): 1-0 {White mates}
+Started game 466 of 6000 (without vs null-move)
+Finished game 464 (without vs null-move): 0-1 {Black wins by adjudication}
+Started game 467 of 6000 (null-move vs without)
+Finished game 467 (null-move vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 468 of 6000 (without vs null-move)
+Finished game 468 (without vs null-move): 1-0 {White wins by adjudication}
+Started game 469 of 6000 (null-move vs without)
+Finished game 466 (without vs null-move): 1/2-1/2 {Draw by fifty moves rule}
+Started game 470 of 6000 (without vs null-move)
+Finished game 469 (null-move vs without): 1-0 {White wins by adjudication}
+Started game 471 of 6000 (null-move vs without)
+Finished game 470 (without vs null-move): 0-1 {Black wins by adjudication}
+Started game 472 of 6000 (without vs null-move)
+Finished game 471 (null-move vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 473 of 6000 (null-move vs without)
+Finished game 472 (without vs null-move): 1-0 {White wins by adjudication}
+Started game 474 of 6000 (without vs null-move)
+Finished game 473 (null-move vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 475 of 6000 (null-move vs without)
+Finished game 474 (without vs null-move): 1-0 {White mates}
+Started game 476 of 6000 (without vs null-move)
+Finished game 475 (null-move vs without): 0-1 {Black wins by adjudication}
+Started game 477 of 6000 (null-move vs without)
+Finished game 476 (without vs null-move): 1-0 {White mates}
+Started game 478 of 6000 (without vs null-move)
+Finished game 477 (null-move vs without): 1/2-1/2 {Draw by adjudication}
+Started game 479 of 6000 (null-move vs without)
+Finished game 478 (without vs null-move): 1-0 {White wins by adjudication}
+Started game 480 of 6000 (without vs null-move)
+Finished game 479 (null-move vs without): 1-0 {White mates}
+Started game 481 of 6000 (null-move vs without)
+Finished game 480 (without vs null-move): 0-1 {Black wins by adjudication}
+Started game 482 of 6000 (without vs null-move)
+Finished game 481 (null-move vs without): 0-1 {Black wins by adjudication}
+Started game 483 of 6000 (null-move vs without)
+Finished game 482 (without vs null-move): 0-1 {Black wins by adjudication}
+Started game 484 of 6000 (without vs null-move)
+Finished game 484 (without vs null-move): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 485 of 6000 (null-move vs without)
+Finished game 483 (null-move vs without): 1-0 {White mates}
+Started game 486 of 6000 (without vs null-move)
+Finished game 485 (null-move vs without): 1-0 {White wins by adjudication}
+Started game 487 of 6000 (null-move vs without)
+Finished game 487 (null-move vs without): 1-0 {White mates}
+Started game 488 of 6000 (without vs null-move)
+Finished game 486 (without vs null-move): 0-1 {Black mates}
+Started game 489 of 6000 (null-move vs without)
+Finished game 489 (null-move vs without): 0-1 {Black mates}
+Started game 490 of 6000 (without vs null-move)
+Finished game 488 (without vs null-move): 0-1 {Black mates}
+Started game 491 of 6000 (null-move vs without)
+Finished game 490 (without vs null-move): 1-0 {White wins by adjudication}
+Started game 492 of 6000 (without vs null-move)
+Finished game 491 (null-move vs without): 1-0 {White mates}
+Started game 493 of 6000 (null-move vs without)
+Finished game 492 (without vs null-move): 0-1 {Black mates}
+Started game 494 of 6000 (without vs null-move)
+Finished game 493 (null-move vs without): 1-0 {White wins by adjudication}
+Started game 495 of 6000 (null-move vs without)
+Finished game 494 (without vs null-move): 0-1 {Black mates}
+Started game 496 of 6000 (without vs null-move)
+Finished game 496 (without vs null-move): 1-0 {White wins by adjudication}
+Started game 497 of 6000 (null-move vs without)
+Finished game 495 (null-move vs without): 0-1 {Black mates}
+Started game 498 of 6000 (without vs null-move)
+Finished game 497 (null-move vs without): 0-1 {Black wins by adjudication}
+Started game 499 of 6000 (null-move vs without)
+Finished game 498 (without vs null-move): 0-1 {Black wins by adjudication}
+Started game 500 of 6000 (without vs null-move)
+Finished game 500 (without vs null-move): 0-1 {Black wins by adjudication}
+Started game 501 of 6000 (null-move vs without)
+Finished game 499 (null-move vs without): 0-1 {Black mates}
+--------------------------------------------------
+Results of null-move vs without (20000 nodes, NULL, 16MB, openings.epd):
+Elo: 34.16 +/- 28.56, nElo: 36.74 +/- 30.45
+LOS: 99.10 %, DrawRatio: 37.20 %, PairsRatio: 1.45
+Games: 500, Wins: 238, Losses: 189, Draws: 73, Points: 274.5 (54.90 %)
+Ptnml(0-2): [37, 27, 93, 36, 57], WL/DD Ratio: 17.60
+LLR: 1.30 (44.1%) (-2.94, 2.94) [0.00, 10.00]
+--------------------------------------------------
+Started game 502 of 6000 (without vs null-move)
+Finished game 501 (null-move vs without): 1/2-1/2 {Draw by adjudication}
+Started game 503 of 6000 (null-move vs without)
+Finished game 502 (without vs null-move): 0-1 {Black wins by adjudication}
+Started game 504 of 6000 (without vs null-move)
+Finished game 504 (without vs null-move): 1-0 {White wins by adjudication}
+Started game 505 of 6000 (null-move vs without)
+Finished game 503 (null-move vs without): 1-0 {White mates}
+Started game 506 of 6000 (without vs null-move)
+Finished game 505 (null-move vs without): 1-0 {White wins by adjudication}
+Started game 507 of 6000 (null-move vs without)
+Finished game 507 (null-move vs without): 1-0 {White mates}
+Started game 508 of 6000 (without vs null-move)
+Finished game 506 (without vs null-move): 0-1 {Black wins by adjudication}
+Started game 509 of 6000 (null-move vs without)
+Finished game 508 (without vs null-move): 0-1 {Black mates}
+Started game 510 of 6000 (without vs null-move)
+Finished game 509 (null-move vs without): 1-0 {White mates}
+Started game 511 of 6000 (null-move vs without)
+Finished game 510 (without vs null-move): 0-1 {Black wins by adjudication}
+Started game 512 of 6000 (without vs null-move)
+Finished game 511 (null-move vs without): 0-1 {Black mates}
+Started game 513 of 6000 (null-move vs without)
+Finished game 512 (without vs null-move): 1-0 {White wins by adjudication}
+Started game 514 of 6000 (without vs null-move)
+Finished game 513 (null-move vs without): 1-0 {White wins by adjudication}
+Started game 515 of 6000 (null-move vs without)
+Finished game 514 (without vs null-move): 0-1 {Black mates}
+Started game 516 of 6000 (without vs null-move)
+Finished game 515 (null-move vs without): 1-0 {White wins by adjudication}
+Started game 517 of 6000 (null-move vs without)
+Finished game 516 (without vs null-move): 1-0 {White mates}
+Started game 518 of 6000 (without vs null-move)
+Finished game 517 (null-move vs without): 1-0 {White mates}
+Started game 519 of 6000 (null-move vs without)
+Finished game 518 (without vs null-move): 0-1 {Black wins by adjudication}
+Started game 520 of 6000 (without vs null-move)
+Finished game 519 (null-move vs without): 1-0 {White wins by adjudication}
+Started game 521 of 6000 (null-move vs without)
+Finished game 520 (without vs null-move): 1-0 {White wins by adjudication}
+Started game 522 of 6000 (without vs null-move)
+Finished game 521 (null-move vs without): 1-0 {White wins by adjudication}
+Started game 523 of 6000 (null-move vs without)
+Finished game 522 (without vs null-move): 1-0 {White wins by adjudication}
+Started game 524 of 6000 (without vs null-move)
+Finished game 523 (null-move vs without): 1-0 {White mates}
+Started game 525 of 6000 (null-move vs without)
+Finished game 524 (without vs null-move): 0-1 {Black mates}
+Started game 526 of 6000 (without vs null-move)
+Finished game 526 (without vs null-move): 0-1 {Black wins by adjudication}
+Started game 527 of 6000 (null-move vs without)
+Finished game 525 (null-move vs without): 0-1 {Black wins by adjudication}
+Started game 528 of 6000 (without vs null-move)
+Finished game 527 (null-move vs without): 1-0 {White mates}
+Started game 529 of 6000 (null-move vs without)
+Finished game 528 (without vs null-move): 1-0 {White wins by adjudication}
+Started game 530 of 6000 (without vs null-move)
+Finished game 529 (null-move vs without): 1-0 {White mates}
+Started game 531 of 6000 (null-move vs without)
+Finished game 530 (without vs null-move): 0-1 {Black mates}
+Started game 532 of 6000 (without vs null-move)
+Finished game 531 (null-move vs without): 0-1 {Black wins by adjudication}
+Started game 533 of 6000 (null-move vs without)
+Finished game 533 (null-move vs without): 0-1 {Black wins by adjudication}
+Started game 534 of 6000 (without vs null-move)
+Finished game 532 (without vs null-move): 1-0 {White mates}
+Started game 535 of 6000 (null-move vs without)
+Finished game 535 (null-move vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 536 of 6000 (without vs null-move)
+Finished game 534 (without vs null-move): 0-1 {Black wins by adjudication}
+Started game 537 of 6000 (null-move vs without)
+Finished game 536 (without vs null-move): 0-1 {Black mates}
+Started game 538 of 6000 (without vs null-move)
+Finished game 537 (null-move vs without): 1-0 {White mates}
+Started game 539 of 6000 (null-move vs without)
+Finished game 539 (null-move vs without): 0-1 {Black mates}
+Started game 540 of 6000 (without vs null-move)
+Finished game 538 (without vs null-move): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 541 of 6000 (null-move vs without)
+Finished game 540 (without vs null-move): 0-1 {Black mates}
+Started game 542 of 6000 (without vs null-move)
+Finished game 541 (null-move vs without): 0-1 {Black wins by adjudication}
+Started game 543 of 6000 (null-move vs without)
+Finished game 543 (null-move vs without): 1-0 {White wins by adjudication}
+Started game 544 of 6000 (without vs null-move)
+Finished game 542 (without vs null-move): 0-1 {Black wins by adjudication}
+Started game 545 of 6000 (null-move vs without)
+Finished game 544 (without vs null-move): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 546 of 6000 (without vs null-move)
+Finished game 545 (null-move vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 547 of 6000 (null-move vs without)
+Finished game 546 (without vs null-move): 0-1 {Black wins by adjudication}
+Started game 548 of 6000 (without vs null-move)
+Finished game 547 (null-move vs without): 1-0 {White mates}
+Started game 549 of 6000 (null-move vs without)
+Finished game 549 (null-move vs without): 0-1 {Black wins by adjudication}
+Started game 550 of 6000 (without vs null-move)
+Finished game 548 (without vs null-move): 1-0 {White mates}
+Started game 551 of 6000 (null-move vs without)
+Finished game 550 (without vs null-move): 0-1 {Black wins by adjudication}
+Started game 552 of 6000 (without vs null-move)
+Finished game 552 (without vs null-move): 0-1 {Black mates}
+Started game 553 of 6000 (null-move vs without)
+Finished game 551 (null-move vs without): 1/2-1/2 {Draw by adjudication}
+Started game 554 of 6000 (without vs null-move)
+Finished game 553 (null-move vs without): 1-0 {White mates}
+Started game 555 of 6000 (null-move vs without)
+Finished game 554 (without vs null-move): 0-1 {Black wins by adjudication}
+Started game 556 of 6000 (without vs null-move)
+Finished game 555 (null-move vs without): 1/2-1/2 {Draw by fifty moves rule}
+Started game 557 of 6000 (null-move vs without)
+Finished game 556 (without vs null-move): 0-1 {Black mates}
+Started game 558 of 6000 (without vs null-move)
+Finished game 557 (null-move vs without): 0-1 {Black wins by adjudication}
+Started game 559 of 6000 (null-move vs without)
+Finished game 558 (without vs null-move): 1/2-1/2 {Draw by insufficient mating material}
+Started game 560 of 6000 (without vs null-move)
+Finished game 560 (without vs null-move): 1-0 {White wins by adjudication}
+Started game 561 of 6000 (null-move vs without)
+Finished game 559 (null-move vs without): 1-0 {White wins by adjudication}
+Started game 562 of 6000 (without vs null-move)
+Finished game 562 (without vs null-move): 1-0 {White mates}
+Started game 563 of 6000 (null-move vs without)
+Finished game 561 (null-move vs without): 1/2-1/2 {Draw by fifty moves rule}
+Started game 564 of 6000 (without vs null-move)
+Finished game 563 (null-move vs without): 1-0 {White wins by adjudication}
+Started game 565 of 6000 (null-move vs without)
+Finished game 565 (null-move vs without): 1-0 {White wins by adjudication}
+Started game 566 of 6000 (without vs null-move)
+Finished game 564 (without vs null-move): 0-1 {Black mates}
+Started game 567 of 6000 (null-move vs without)
+Finished game 566 (without vs null-move): 1-0 {White mates}
+Started game 568 of 6000 (without vs null-move)
+Finished game 567 (null-move vs without): 1-0 {White mates}
+Started game 569 of 6000 (null-move vs without)
+Finished game 568 (without vs null-move): 0-1 {Black wins by adjudication}
+Started game 570 of 6000 (without vs null-move)
+Finished game 569 (null-move vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 571 of 6000 (null-move vs without)
+Finished game 570 (without vs null-move): 1-0 {White wins by adjudication}
+Started game 572 of 6000 (without vs null-move)
+Finished game 571 (null-move vs without): 0-1 {Black wins by adjudication}
+Started game 573 of 6000 (null-move vs without)
+Finished game 572 (without vs null-move): 0-1 {Black wins by adjudication}
+Started game 574 of 6000 (without vs null-move)
+Finished game 573 (null-move vs without): 1-0 {White wins by adjudication}
+Started game 575 of 6000 (null-move vs without)
+Finished game 574 (without vs null-move): 0-1 {Black wins by adjudication}
+Started game 576 of 6000 (without vs null-move)
+Finished game 576 (without vs null-move): 0-1 {Black mates}
+Started game 577 of 6000 (null-move vs without)
+Finished game 577 (null-move vs without): 0-1 {Black wins by adjudication}
+Started game 578 of 6000 (without vs null-move)
+Finished game 575 (null-move vs without): 1/2-1/2 {Draw by fifty moves rule}
+Started game 579 of 6000 (null-move vs without)
+Finished game 578 (without vs null-move): 1-0 {White wins by adjudication}
+Started game 580 of 6000 (without vs null-move)
+Finished game 579 (null-move vs without): 0-1 {Black wins by adjudication}
+Started game 581 of 6000 (null-move vs without)
+Finished game 580 (without vs null-move): 0-1 {Black wins by adjudication}
+Started game 582 of 6000 (without vs null-move)
+Finished game 581 (null-move vs without): 1/2-1/2 {Draw by stalemate}
+Started game 583 of 6000 (null-move vs without)
+Finished game 582 (without vs null-move): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 584 of 6000 (without vs null-move)
+Finished game 583 (null-move vs without): 1-0 {White wins by adjudication}
+Started game 585 of 6000 (null-move vs without)
+Finished game 584 (without vs null-move): 0-1 {Black wins by adjudication}
+Started game 586 of 6000 (without vs null-move)
+Finished game 585 (null-move vs without): 1-0 {White wins by adjudication}
+Started game 587 of 6000 (null-move vs without)
+Finished game 586 (without vs null-move): 0-1 {Black wins by adjudication}
+Started game 588 of 6000 (without vs null-move)
+Finished game 587 (null-move vs without): 1-0 {White wins by adjudication}
+Started game 589 of 6000 (null-move vs without)
+Finished game 588 (without vs null-move): 0-1 {Black mates}
+Started game 590 of 6000 (without vs null-move)
+Finished game 589 (null-move vs without): 1-0 {White mates}
+Started game 591 of 6000 (null-move vs without)
+Finished game 590 (without vs null-move): 1-0 {White wins by adjudication}
+Started game 592 of 6000 (without vs null-move)
+Finished game 591 (null-move vs without): 0-1 {Black wins by adjudication}
+Started game 593 of 6000 (null-move vs without)
+Finished game 593 (null-move vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 594 of 6000 (without vs null-move)
+Finished game 592 (without vs null-move): 0-1 {Black wins by adjudication}
+Started game 595 of 6000 (null-move vs without)
+Finished game 594 (without vs null-move): 1-0 {White mates}
+Started game 596 of 6000 (without vs null-move)
+Finished game 595 (null-move vs without): 1-0 {White wins by adjudication}
+Started game 597 of 6000 (null-move vs without)
+Finished game 596 (without vs null-move): 0-1 {Black mates}
+Started game 598 of 6000 (without vs null-move)
+Finished game 598 (without vs null-move): 0-1 {Black wins by adjudication}
+Started game 599 of 6000 (null-move vs without)
+Finished game 597 (null-move vs without): 1-0 {White wins by adjudication}
+Started game 600 of 6000 (without vs null-move)
+Finished game 599 (null-move vs without): 0-1 {Black mates}
+Started game 601 of 6000 (null-move vs without)
+Finished game 600 (without vs null-move): 0-1 {Black wins by adjudication}
+--------------------------------------------------
+Results of null-move vs without (20000 nodes, NULL, 16MB, openings.epd):
+Elo: 46.01 +/- 26.04, nElo: 49.80 +/- 27.80
+LOS: 99.98 %, DrawRatio: 37.33 %, PairsRatio: 1.65
+Games: 600, Wins: 296, Losses: 217, Draws: 87, Points: 339.5 (56.58 %)
+Ptnml(0-2): [40, 31, 112, 44, 73], WL/DD Ratio: 17.67
+LLR: 2.18 (74.0%) (-2.94, 2.94) [0.00, 10.00]
+--------------------------------------------------
+Started game 602 of 6000 (without vs null-move)
+Finished game 601 (null-move vs without): 0-1 {Black wins by adjudication}
+Started game 603 of 6000 (null-move vs without)
+Finished game 602 (without vs null-move): 1/2-1/2 {Draw by insufficient mating material}
+Started game 604 of 6000 (without vs null-move)
+Finished game 603 (null-move vs without): 1/2-1/2 {Draw by insufficient mating material}
+Started game 605 of 6000 (null-move vs without)
+Finished game 604 (without vs null-move): 0-1 {Black wins by adjudication}
+Started game 606 of 6000 (without vs null-move)
+Finished game 605 (null-move vs without): 1-0 {White wins by adjudication}
+Started game 607 of 6000 (null-move vs without)
+Finished game 606 (without vs null-move): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 608 of 6000 (without vs null-move)
+Finished game 607 (null-move vs without): 0-1 {Black wins by adjudication}
+Started game 609 of 6000 (null-move vs without)
+Finished game 608 (without vs null-move): 0-1 {Black mates}
+Started game 610 of 6000 (without vs null-move)
+Finished game 610 (without vs null-move): 1-0 {White wins by adjudication}
+Started game 611 of 6000 (null-move vs without)
+Finished game 609 (null-move vs without): 1/2-1/2 {Draw by insufficient mating material}
+Started game 612 of 6000 (without vs null-move)
+Finished game 611 (null-move vs without): 0-1 {Black wins by adjudication}
+Started game 613 of 6000 (null-move vs without)
+Finished game 612 (without vs null-move): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 614 of 6000 (without vs null-move)
+Finished game 613 (null-move vs without): 1-0 {White wins by adjudication}
+Started game 615 of 6000 (null-move vs without)
+Finished game 614 (without vs null-move): 1-0 {White mates}
+Started game 616 of 6000 (without vs null-move)
+Finished game 615 (null-move vs without): 0-1 {Black mates}
+Started game 617 of 6000 (null-move vs without)
+Finished game 616 (without vs null-move): 0-1 {Black mates}
+Started game 618 of 6000 (without vs null-move)
+Finished game 617 (null-move vs without): 1-0 {White wins by adjudication}
+Started game 619 of 6000 (null-move vs without)
+Finished game 618 (without vs null-move): 1-0 {White wins by adjudication}
+Started game 620 of 6000 (without vs null-move)
+Finished game 620 (without vs null-move): 1-0 {White mates}
+Started game 621 of 6000 (null-move vs without)
+Finished game 619 (null-move vs without): 0-1 {Black wins by adjudication}
+Started game 622 of 6000 (without vs null-move)
+Finished game 621 (null-move vs without): 1-0 {White wins by adjudication}
+Started game 623 of 6000 (null-move vs without)
+Finished game 622 (without vs null-move): 1/2-1/2 {Draw by insufficient mating material}
+Started game 624 of 6000 (without vs null-move)
+Finished game 624 (without vs null-move): 0-1 {Black mates}
+Started game 625 of 6000 (null-move vs without)
+Finished game 623 (null-move vs without): 1-0 {White mates}
+Started game 626 of 6000 (without vs null-move)
+Finished game 625 (null-move vs without): 1-0 {White wins by adjudication}
+Started game 627 of 6000 (null-move vs without)
+Finished game 627 (null-move vs without): 1-0 {White wins by adjudication}
+Started game 628 of 6000 (without vs null-move)
+Finished game 628 (without vs null-move): 0-1 {Black wins by adjudication}
+Started game 629 of 6000 (null-move vs without)
+Finished game 626 (without vs null-move): 0-1 {Black wins by adjudication}
+Started game 630 of 6000 (without vs null-move)
+Finished game 629 (null-move vs without): 0-1 {Black wins by adjudication}
+Started game 631 of 6000 (null-move vs without)
+Finished game 630 (without vs null-move): 0-1 {Black wins by adjudication}
+Started game 632 of 6000 (without vs null-move)
+Finished game 631 (null-move vs without): 1-0 {White wins by adjudication}
+Started game 633 of 6000 (null-move vs without)
+Finished game 633 (null-move vs without): 1-0 {White wins by adjudication}
+Started game 634 of 6000 (without vs null-move)
+Finished game 632 (without vs null-move): 1-0 {White mates}
+Started game 635 of 6000 (null-move vs without)
+Finished game 635 (null-move vs without): 1-0 {White mates}
+Started game 636 of 6000 (without vs null-move)
+Finished game 634 (without vs null-move): 1-0 {White wins by adjudication}
+Started game 637 of 6000 (null-move vs without)
+Finished game 637 (null-move vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 638 of 6000 (without vs null-move)
+Finished game 636 (without vs null-move): 0-1 {Black wins by adjudication}
+Started game 639 of 6000 (null-move vs without)
+Finished game 638 (without vs null-move): 0-1 {Black wins by adjudication}
+Started game 640 of 6000 (without vs null-move)
+Finished game 640 (without vs null-move): 1-0 {White wins by adjudication}
+Started game 641 of 6000 (null-move vs without)
+Finished game 639 (null-move vs without): 1/2-1/2 {Draw by fifty moves rule}
+Started game 642 of 6000 (without vs null-move)
+Finished game 641 (null-move vs without): 1-0 {White wins by adjudication}
+Started game 643 of 6000 (null-move vs without)
+Finished game 642 (without vs null-move): 1-0 {White wins by adjudication}
+Started game 644 of 6000 (without vs null-move)
+Finished game 643 (null-move vs without): 1-0 {White wins by adjudication}
+Started game 645 of 6000 (null-move vs without)
+Finished game 644 (without vs null-move): 0-1 {Black wins by adjudication}
+Started game 646 of 6000 (without vs null-move)
+Finished game 646 (without vs null-move): 1-0 {White wins by adjudication}
+Started game 647 of 6000 (null-move vs without)
+Finished game 647 (null-move vs without): 1-0 {White mates}
+Started game 648 of 6000 (without vs null-move)
+Finished game 645 (null-move vs without): 1/2-1/2 {Draw by adjudication}
+Started game 649 of 6000 (null-move vs without)
+Finished game 648 (without vs null-move): 0-1 {Black wins by adjudication}
+Started game 650 of 6000 (without vs null-move)
+Finished game 649 (null-move vs without): 0-1 {Black wins by adjudication}
+Started game 651 of 6000 (null-move vs without)
+Finished game 650 (without vs null-move): 0-1 {Black wins by adjudication}
+Started game 652 of 6000 (without vs null-move)
+Finished game 651 (null-move vs without): 1-0 {White wins by adjudication}
+Started game 653 of 6000 (null-move vs without)
+Finished game 652 (without vs null-move): 0-1 {Black wins by adjudication}
+Started game 654 of 6000 (without vs null-move)
+Finished game 653 (null-move vs without): 1-0 {White wins by adjudication}
+Started game 655 of 6000 (null-move vs without)
+Finished game 654 (without vs null-move): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 656 of 6000 (without vs null-move)
+Finished game 655 (null-move vs without): 1-0 {White wins by adjudication}
+Started game 657 of 6000 (null-move vs without)
+Finished game 657 (null-move vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 658 of 6000 (without vs null-move)
+Finished game 656 (without vs null-move): 1/2-1/2 {Draw by adjudication}
+Started game 659 of 6000 (null-move vs without)
+Finished game 659 (null-move vs without): 1-0 {White mates}
+Started game 660 of 6000 (without vs null-move)
+Finished game 658 (without vs null-move): 0-1 {Black wins by adjudication}
+Started game 661 of 6000 (null-move vs without)
+Finished game 660 (without vs null-move): 0-1 {Black wins by adjudication}
+Started game 662 of 6000 (without vs null-move)
+Finished game 661 (null-move vs without): 1-0 {White wins by adjudication}
+Started game 663 of 6000 (null-move vs without)
+Finished game 663 (null-move vs without): 1/2-1/2 {Draw by insufficient mating material}
+Started game 664 of 6000 (without vs null-move)
+Finished game 662 (without vs null-move): 0-1 {Black wins by adjudication}
+Started game 665 of 6000 (null-move vs without)
+Finished game 665 (null-move vs without): 1-0 {White mates}
+Started game 666 of 6000 (without vs null-move)
+Finished game 664 (without vs null-move): 0-1 {Black wins by adjudication}
+Started game 667 of 6000 (null-move vs without)
+Finished game 667 (null-move vs without): 0-1 {Black wins by adjudication}
+Started game 668 of 6000 (without vs null-move)
+Finished game 666 (without vs null-move): 1/2-1/2 {Draw by insufficient mating material}
+Started game 669 of 6000 (null-move vs without)
+Finished game 669 (null-move vs without): 0-1 {Black wins by adjudication}
+Started game 670 of 6000 (without vs null-move)
+Finished game 668 (without vs null-move): 1-0 {White mates}
+Started game 671 of 6000 (null-move vs without)
+Finished game 671 (null-move vs without): 1-0 {White mates}
+Started game 672 of 6000 (without vs null-move)
+Finished game 670 (without vs null-move): 0-1 {Black mates}
+Started game 673 of 6000 (null-move vs without)
+Finished game 672 (without vs null-move): 0-1 {Black wins by adjudication}
+Started game 674 of 6000 (without vs null-move)
+Finished game 673 (null-move vs without): 0-1 {Black wins by adjudication}
+Started game 675 of 6000 (null-move vs without)
+Finished game 675 (null-move vs without): 0-1 {Black wins by adjudication}
+Started game 676 of 6000 (without vs null-move)
+Finished game 674 (without vs null-move): 0-1 {Black wins by adjudication}
+Started game 677 of 6000 (null-move vs without)
+Finished game 677 (null-move vs without): 0-1 {Black wins by adjudication}
+Started game 678 of 6000 (without vs null-move)
+Finished game 676 (without vs null-move): 1-0 {White wins by adjudication}
+Started game 679 of 6000 (null-move vs without)
+Finished game 678 (without vs null-move): 1/2-1/2 {Draw by insufficient mating material}
+Started game 680 of 6000 (without vs null-move)
+Finished game 679 (null-move vs without): 1-0 {White wins by adjudication}
+Started game 681 of 6000 (null-move vs without)
+Finished game 680 (without vs null-move): 1/2-1/2 {Draw by insufficient mating material}
+Started game 682 of 6000 (without vs null-move)
+Finished game 681 (null-move vs without): 1-0 {White wins by adjudication}
+Started game 683 of 6000 (null-move vs without)
+Finished game 682 (without vs null-move): 1-0 {White mates}
+Started game 684 of 6000 (without vs null-move)
+Finished game 683 (null-move vs without): 1-0 {White wins by adjudication}
+Started game 685 of 6000 (null-move vs without)
+Finished game 684 (without vs null-move): 1-0 {White mates}
+Started game 686 of 6000 (without vs null-move)
+Finished game 686 (without vs null-move): 1/2-1/2 {Draw by insufficient mating material}
+Started game 687 of 6000 (null-move vs without)
+Finished game 685 (null-move vs without): 0-1 {Black wins by adjudication}
+Started game 688 of 6000 (without vs null-move)
+Finished game 688 (without vs null-move): 0-1 {Black wins by adjudication}
+Started game 689 of 6000 (null-move vs without)
+Finished game 687 (null-move vs without): 1-0 {White mates}
+Started game 690 of 6000 (without vs null-move)
+Finished game 690 (without vs null-move): 1-0 {White wins by adjudication}
+Started game 691 of 6000 (null-move vs without)
+Finished game 689 (null-move vs without): 1-0 {White wins by adjudication}
+Started game 692 of 6000 (without vs null-move)
+Finished game 691 (null-move vs without): 1-0 {White wins by adjudication}
+Started game 693 of 6000 (null-move vs without)
+Finished game 692 (without vs null-move): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 694 of 6000 (without vs null-move)
+Finished game 694 (without vs null-move): 1-0 {White mates}
+Started game 695 of 6000 (null-move vs without)
+Finished game 693 (null-move vs without): 1-0 {White wins by adjudication}
+Started game 696 of 6000 (without vs null-move)
+Finished game 695 (null-move vs without): 1-0 {White mates}
+Started game 697 of 6000 (null-move vs without)
+Finished game 696 (without vs null-move): 0-1 {Black wins by adjudication}
+Started game 698 of 6000 (without vs null-move)
+Finished game 697 (null-move vs without): 1-0 {White wins by adjudication}
+Started game 699 of 6000 (null-move vs without)
+Finished game 698 (without vs null-move): 0-1 {Black wins by adjudication}
+Started game 700 of 6000 (without vs null-move)
+Finished game 699 (null-move vs without): 1-0 {White mates}
+Started game 701 of 6000 (null-move vs without)
+Finished game 700 (without vs null-move): 0-1 {Black mates}
+--------------------------------------------------
+Results of null-move vs without (20000 nodes, NULL, 16MB, openings.epd):
+Elo: 52.51 +/- 24.04, nElo: 57.18 +/- 25.74
+LOS: 100.00 %, DrawRatio: 36.29 %, PairsRatio: 1.75
+Games: 700, Wins: 350, Losses: 245, Draws: 105, Points: 402.5 (57.50 %)
+Ptnml(0-2): [43, 38, 127, 55, 87], WL/DD Ratio: 20.17
+LLR: 2.94 (99.9%) (-2.94, 2.94) [0.00, 10.00]
+--------------------------------------------------
+Started game 702 of 6000 (without vs null-move)
+Finished game 701 (null-move vs without): 1-0 {White wins by adjudication}
+Started game 703 of 6000 (null-move vs without)
+Finished game 702 (without vs null-move): 1-0 {White mates}
+--------------------------------------------------
+Results of null-move vs without (20000 nodes, NULL, 16MB, openings.epd):
+Elo: 52.36 +/- 23.97, nElo: 57.09 +/- 25.70
+LOS: 100.00 %, DrawRatio: 36.47 %, PairsRatio: 1.75
+Games: 702, Wins: 351, Losses: 246, Draws: 105, Points: 403.5 (57.48 %)
+Ptnml(0-2): [43, 38, 128, 55, 87], WL/DD Ratio: 20.33
+LLR: 2.95 (100.0%) (-2.94, 2.94) [0.00, 10.00]
+--------------------------------------------------
+SPRT ([0.00, 10.00]) completed - H1 was accepted
+Finished match
+Total Time: 00:04:00 (hours:minutes:seconds)
+

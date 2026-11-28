@@ -1,0 +1,1646 @@
+Indexing opening suite...
+Started game 1 of 6000 (pvs vs without)
+Started game 2 of 6000 (without vs pvs)
+Finished game 1 (pvs vs without): 0-1 {Black wins by adjudication}
+Started game 3 of 6000 (pvs vs without)
+Finished game 2 (without vs pvs): 0-1 {Black wins by adjudication}
+Started game 4 of 6000 (without vs pvs)
+Finished game 3 (pvs vs without): 0-1 {Black mates}
+Started game 5 of 6000 (pvs vs without)
+Finished game 4 (without vs pvs): 1-0 {White wins by adjudication}
+Started game 6 of 6000 (without vs pvs)
+Finished game 5 (pvs vs without): 0-1 {Black mates}
+Started game 7 of 6000 (pvs vs without)
+Finished game 6 (without vs pvs): 0-1 {Black mates}
+Started game 8 of 6000 (without vs pvs)
+Finished game 7 (pvs vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 9 of 6000 (pvs vs without)
+Finished game 8 (without vs pvs): 0-1 {Black wins by adjudication}
+Started game 10 of 6000 (without vs pvs)
+Finished game 9 (pvs vs without): 1-0 {White mates}
+Started game 11 of 6000 (pvs vs without)
+Finished game 10 (without vs pvs): 0-1 {Black wins by adjudication}
+Started game 12 of 6000 (without vs pvs)
+Finished game 11 (pvs vs without): 1-0 {White mates}
+Started game 13 of 6000 (pvs vs without)
+Finished game 12 (without vs pvs): 0-1 {Black mates}
+Started game 14 of 6000 (without vs pvs)
+Finished game 13 (pvs vs without): 0-1 {Black wins by adjudication}
+Started game 15 of 6000 (pvs vs without)
+Finished game 14 (without vs pvs): 0-1 {Black wins by adjudication}
+Started game 16 of 6000 (without vs pvs)
+Finished game 15 (pvs vs without): 0-1 {Black wins by adjudication}
+Started game 17 of 6000 (pvs vs without)
+Finished game 16 (without vs pvs): 1-0 {White mates}
+Started game 18 of 6000 (without vs pvs)
+Finished game 17 (pvs vs without): 1/2-1/2 {Draw by insufficient mating material}
+Started game 19 of 6000 (pvs vs without)
+Finished game 18 (without vs pvs): 0-1 {Black wins by adjudication}
+Started game 20 of 6000 (without vs pvs)
+Finished game 19 (pvs vs without): 0-1 {Black mates}
+Started game 21 of 6000 (pvs vs without)
+Finished game 20 (without vs pvs): 0-1 {Black mates}
+Started game 22 of 6000 (without vs pvs)
+Finished game 22 (without vs pvs): 0-1 {Black mates}
+Started game 23 of 6000 (pvs vs without)
+Finished game 21 (pvs vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 24 of 6000 (without vs pvs)
+Finished game 23 (pvs vs without): 1/2-1/2 {Draw by adjudication}
+Started game 25 of 6000 (pvs vs without)
+Finished game 24 (without vs pvs): 1-0 {White wins by adjudication}
+Started game 26 of 6000 (without vs pvs)
+Finished game 25 (pvs vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 27 of 6000 (pvs vs without)
+Finished game 26 (without vs pvs): 0-1 {Black mates}
+Started game 28 of 6000 (without vs pvs)
+Finished game 27 (pvs vs without): 1-0 {White mates}
+Started game 29 of 6000 (pvs vs without)
+Finished game 28 (without vs pvs): 1-0 {White wins by adjudication}
+Started game 30 of 6000 (without vs pvs)
+Finished game 29 (pvs vs without): 0-1 {Black wins by adjudication}
+Started game 31 of 6000 (pvs vs without)
+Finished game 31 (pvs vs without): 0-1 {Black wins by adjudication}
+Started game 32 of 6000 (without vs pvs)
+Finished game 30 (without vs pvs): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 33 of 6000 (pvs vs without)
+Finished game 33 (pvs vs without): 1-0 {White mates}
+Started game 34 of 6000 (without vs pvs)
+Finished game 32 (without vs pvs): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 35 of 6000 (pvs vs without)
+Finished game 34 (without vs pvs): 0-1 {Black mates}
+Started game 36 of 6000 (without vs pvs)
+Finished game 35 (pvs vs without): 0-1 {Black wins by adjudication}
+Started game 37 of 6000 (pvs vs without)
+Finished game 36 (without vs pvs): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 38 of 6000 (without vs pvs)
+Finished game 37 (pvs vs without): 0-1 {Black mates}
+Started game 39 of 6000 (pvs vs without)
+Finished game 38 (without vs pvs): 1-0 {White wins by adjudication}
+Started game 40 of 6000 (without vs pvs)
+Finished game 39 (pvs vs without): 0-1 {Black mates}
+Started game 41 of 6000 (pvs vs without)
+Finished game 41 (pvs vs without): 1-0 {White mates}
+Started game 42 of 6000 (without vs pvs)
+Finished game 40 (without vs pvs): 0-1 {Black mates}
+Started game 43 of 6000 (pvs vs without)
+Finished game 43 (pvs vs without): 1-0 {White mates}
+Started game 44 of 6000 (without vs pvs)
+Finished game 42 (without vs pvs): 0-1 {Black wins by adjudication}
+Started game 45 of 6000 (pvs vs without)
+Finished game 44 (without vs pvs): 0-1 {Black wins by adjudication}
+Started game 46 of 6000 (without vs pvs)
+Finished game 45 (pvs vs without): 1-0 {White wins by adjudication}
+Started game 47 of 6000 (pvs vs without)
+Finished game 47 (pvs vs without): 1-0 {White mates}
+Started game 48 of 6000 (without vs pvs)
+Finished game 46 (without vs pvs): 1-0 {White mates}
+Started game 49 of 6000 (pvs vs without)
+Finished game 48 (without vs pvs): 1-0 {White wins by adjudication}
+Started game 50 of 6000 (without vs pvs)
+Finished game 49 (pvs vs without): 1-0 {White mates}
+Started game 51 of 6000 (pvs vs without)
+Finished game 51 (pvs vs without): 0-1 {Black wins by adjudication}
+Started game 52 of 6000 (without vs pvs)
+Finished game 50 (without vs pvs): 1-0 {White mates}
+Started game 53 of 6000 (pvs vs without)
+Finished game 53 (pvs vs without): 1-0 {White wins by adjudication}
+Started game 54 of 6000 (without vs pvs)
+Finished game 52 (without vs pvs): 1-0 {White wins by adjudication}
+Started game 55 of 6000 (pvs vs without)
+Finished game 54 (without vs pvs): 1-0 {White wins by adjudication}
+Started game 56 of 6000 (without vs pvs)
+Finished game 55 (pvs vs without): 0-1 {Black wins by adjudication}
+Started game 57 of 6000 (pvs vs without)
+Finished game 56 (without vs pvs): 1-0 {White wins by adjudication}
+Started game 58 of 6000 (without vs pvs)
+Finished game 58 (without vs pvs): 0-1 {Black wins by adjudication}
+Started game 59 of 6000 (pvs vs without)
+Finished game 57 (pvs vs without): 0-1 {Black wins by adjudication}
+Started game 60 of 6000 (without vs pvs)
+Finished game 59 (pvs vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 61 of 6000 (pvs vs without)
+Finished game 61 (pvs vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 62 of 6000 (without vs pvs)
+Finished game 60 (without vs pvs): 1/2-1/2 {Draw by fifty moves rule}
+Started game 63 of 6000 (pvs vs without)
+Finished game 62 (without vs pvs): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 64 of 6000 (without vs pvs)
+Finished game 63 (pvs vs without): 0-1 {Black wins by adjudication}
+Started game 65 of 6000 (pvs vs without)
+Finished game 64 (without vs pvs): 0-1 {Black wins by adjudication}
+Started game 66 of 6000 (without vs pvs)
+Finished game 66 (without vs pvs): 1-0 {White wins by adjudication}
+Started game 67 of 6000 (pvs vs without)
+Finished game 67 (pvs vs without): 0-1 {Black wins by adjudication}
+Started game 68 of 6000 (without vs pvs)
+Finished game 65 (pvs vs without): 0-1 {Black mates}
+Started game 69 of 6000 (pvs vs without)
+Finished game 68 (without vs pvs): 0-1 {Black wins by adjudication}
+Started game 70 of 6000 (without vs pvs)
+Finished game 69 (pvs vs without): 1-0 {White wins by adjudication}
+Started game 71 of 6000 (pvs vs without)
+Finished game 70 (without vs pvs): 0-1 {Black wins by adjudication}
+Started game 72 of 6000 (without vs pvs)
+Finished game 71 (pvs vs without): 1-0 {White wins by adjudication}
+Started game 73 of 6000 (pvs vs without)
+Finished game 72 (without vs pvs): 1-0 {White wins by adjudication}
+Started game 74 of 6000 (without vs pvs)
+Finished game 73 (pvs vs without): 0-1 {Black wins by adjudication}
+Started game 75 of 6000 (pvs vs without)
+Finished game 74 (without vs pvs): 1-0 {White wins by adjudication}
+Started game 76 of 6000 (without vs pvs)
+Finished game 75 (pvs vs without): 0-1 {Black wins by adjudication}
+Started game 77 of 6000 (pvs vs without)
+Finished game 76 (without vs pvs): 1-0 {White mates}
+Started game 78 of 6000 (without vs pvs)
+Finished game 77 (pvs vs without): 0-1 {Black wins by adjudication}
+Started game 79 of 6000 (pvs vs without)
+Finished game 78 (without vs pvs): 0-1 {Black wins by adjudication}
+Started game 80 of 6000 (without vs pvs)
+Finished game 80 (without vs pvs): 0-1 {Black mates}
+Started game 81 of 6000 (pvs vs without)
+Finished game 79 (pvs vs without): 1-0 {White wins by adjudication}
+Started game 82 of 6000 (without vs pvs)
+Finished game 81 (pvs vs without): 1-0 {White mates}
+Started game 83 of 6000 (pvs vs without)
+Finished game 82 (without vs pvs): 1-0 {White mates}
+Started game 84 of 6000 (without vs pvs)
+Finished game 83 (pvs vs without): 0-1 {Black wins by adjudication}
+Started game 85 of 6000 (pvs vs without)
+Finished game 85 (pvs vs without): 0-1 {Black wins by adjudication}
+Started game 86 of 6000 (without vs pvs)
+Finished game 84 (without vs pvs): 0-1 {Black wins by adjudication}
+Started game 87 of 6000 (pvs vs without)
+Finished game 86 (without vs pvs): 0-1 {Black wins by adjudication}
+Started game 88 of 6000 (without vs pvs)
+Finished game 87 (pvs vs without): 1-0 {White wins by adjudication}
+Started game 89 of 6000 (pvs vs without)
+Finished game 88 (without vs pvs): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 90 of 6000 (without vs pvs)
+Finished game 89 (pvs vs without): 0-1 {Black wins by adjudication}
+Started game 91 of 6000 (pvs vs without)
+Finished game 90 (without vs pvs): 0-1 {Black wins by adjudication}
+Started game 92 of 6000 (without vs pvs)
+Finished game 92 (without vs pvs): 0-1 {Black mates}
+Started game 93 of 6000 (pvs vs without)
+Finished game 93 (pvs vs without): 1/2-1/2 {Draw by insufficient mating material}
+Started game 94 of 6000 (without vs pvs)
+Finished game 91 (pvs vs without): 0-1 {Black mates}
+Started game 95 of 6000 (pvs vs without)
+Finished game 94 (without vs pvs): 0-1 {Black mates}
+Started game 96 of 6000 (without vs pvs)
+Finished game 95 (pvs vs without): 0-1 {Black wins by adjudication}
+Started game 97 of 6000 (pvs vs without)
+Finished game 96 (without vs pvs): 0-1 {Black mates}
+Started game 98 of 6000 (without vs pvs)
+Finished game 97 (pvs vs without): 0-1 {Black mates}
+Started game 99 of 6000 (pvs vs without)
+Finished game 98 (without vs pvs): 0-1 {Black wins by adjudication}
+Started game 100 of 6000 (without vs pvs)
+Finished game 99 (pvs vs without): 0-1 {Black wins by adjudication}
+Started game 101 of 6000 (pvs vs without)
+Finished game 100 (without vs pvs): 0-1 {Black wins by adjudication}
+--------------------------------------------------
+Results of pvs vs without (20000 nodes, NULL, 16MB, openings.epd):
+Elo: -0.00 +/- 57.49, nElo: 0.00 +/- 68.10
+LOS: 50.00 %, DrawRatio: 50.00 %, PairsRatio: 1.08
+Games: 100, Wins: 43, Losses: 43, Draws: 14, Points: 50.0 (50.00 %)
+Ptnml(0-2): [8, 4, 25, 6, 7], WL/DD Ratio: 11.50
+LLR: -0.04 (-1.4%) (-2.94, 2.94) [0.00, 10.00]
+--------------------------------------------------
+Started game 102 of 6000 (without vs pvs)
+Finished game 101 (pvs vs without): 0-1 {Black wins by adjudication}
+Started game 103 of 6000 (pvs vs without)
+Finished game 102 (without vs pvs): 1-0 {White wins by adjudication}
+Started game 104 of 6000 (without vs pvs)
+Finished game 103 (pvs vs without): 0-1 {Black wins by adjudication}
+Started game 105 of 6000 (pvs vs without)
+Finished game 104 (without vs pvs): 0-1 {Black wins by adjudication}
+Started game 106 of 6000 (without vs pvs)
+Finished game 105 (pvs vs without): 0-1 {Black mates}
+Started game 107 of 6000 (pvs vs without)
+Finished game 106 (without vs pvs): 1-0 {White wins by adjudication}
+Started game 108 of 6000 (without vs pvs)
+Finished game 107 (pvs vs without): 1/2-1/2 {Draw by fifty moves rule}
+Started game 109 of 6000 (pvs vs without)
+Finished game 108 (without vs pvs): 1/2-1/2 {Draw by fifty moves rule}
+Started game 110 of 6000 (without vs pvs)
+Finished game 109 (pvs vs without): 1-0 {White wins by adjudication}
+Started game 111 of 6000 (pvs vs without)
+Finished game 110 (without vs pvs): 1/2-1/2 {Draw by insufficient mating material}
+Started game 112 of 6000 (without vs pvs)
+Finished game 111 (pvs vs without): 1-0 {White wins by adjudication}
+Started game 113 of 6000 (pvs vs without)
+Finished game 112 (without vs pvs): 1-0 {White mates}
+Started game 114 of 6000 (without vs pvs)
+Finished game 113 (pvs vs without): 0-1 {Black wins by adjudication}
+Started game 115 of 6000 (pvs vs without)
+Finished game 114 (without vs pvs): 1-0 {White wins by adjudication}
+Started game 116 of 6000 (without vs pvs)
+Finished game 115 (pvs vs without): 0-1 {Black wins by adjudication}
+Started game 117 of 6000 (pvs vs without)
+Finished game 116 (without vs pvs): 0-1 {Black mates}
+Started game 118 of 6000 (without vs pvs)
+Finished game 117 (pvs vs without): 0-1 {Black mates}
+Started game 119 of 6000 (pvs vs without)
+Finished game 118 (without vs pvs): 0-1 {Black wins by adjudication}
+Started game 120 of 6000 (without vs pvs)
+Finished game 119 (pvs vs without): 1-0 {White mates}
+Started game 121 of 6000 (pvs vs without)
+Finished game 121 (pvs vs without): 1-0 {White wins by adjudication}
+Started game 122 of 6000 (without vs pvs)
+Finished game 120 (without vs pvs): 0-1 {Black mates}
+Started game 123 of 6000 (pvs vs without)
+Finished game 122 (without vs pvs): 0-1 {Black mates}
+Started game 124 of 6000 (without vs pvs)
+Finished game 123 (pvs vs without): 0-1 {Black wins by adjudication}
+Started game 125 of 6000 (pvs vs without)
+Finished game 125 (pvs vs without): 1-0 {White wins by adjudication}
+Started game 126 of 6000 (without vs pvs)
+Finished game 124 (without vs pvs): 1-0 {White wins by adjudication}
+Started game 127 of 6000 (pvs vs without)
+Finished game 127 (pvs vs without): 1-0 {White wins by adjudication}
+Started game 128 of 6000 (without vs pvs)
+Finished game 126 (without vs pvs): 1-0 {White mates}
+Started game 129 of 6000 (pvs vs without)
+Finished game 128 (without vs pvs): 0-1 {Black wins by adjudication}
+Started game 130 of 6000 (without vs pvs)
+Finished game 129 (pvs vs without): 0-1 {Black wins by adjudication}
+Started game 131 of 6000 (pvs vs without)
+Finished game 130 (without vs pvs): 0-1 {Black mates}
+Started game 132 of 6000 (without vs pvs)
+Finished game 131 (pvs vs without): 1-0 {White wins by adjudication}
+Started game 133 of 6000 (pvs vs without)
+Finished game 132 (without vs pvs): 1-0 {White mates}
+Started game 134 of 6000 (without vs pvs)
+Finished game 133 (pvs vs without): 1-0 {White wins by adjudication}
+Started game 135 of 6000 (pvs vs without)
+Finished game 134 (without vs pvs): 0-1 {Black wins by adjudication}
+Started game 136 of 6000 (without vs pvs)
+Finished game 135 (pvs vs without): 1-0 {White wins by adjudication}
+Started game 137 of 6000 (pvs vs without)
+Finished game 136 (without vs pvs): 1-0 {White wins by adjudication}
+Started game 138 of 6000 (without vs pvs)
+Finished game 137 (pvs vs without): 1-0 {White mates}
+Started game 139 of 6000 (pvs vs without)
+Finished game 138 (without vs pvs): 1-0 {White wins by adjudication}
+Started game 140 of 6000 (without vs pvs)
+Finished game 139 (pvs vs without): 0-1 {Black wins by adjudication}
+Started game 141 of 6000 (pvs vs without)
+Finished game 140 (without vs pvs): 1-0 {White mates}
+Started game 142 of 6000 (without vs pvs)
+Finished game 141 (pvs vs without): 1/2-1/2 {Draw by insufficient mating material}
+Started game 143 of 6000 (pvs vs without)
+Finished game 142 (without vs pvs): 1-0 {White wins by adjudication}
+Started game 144 of 6000 (without vs pvs)
+Finished game 143 (pvs vs without): 0-1 {Black mates}
+Started game 145 of 6000 (pvs vs without)
+Finished game 144 (without vs pvs): 0-1 {Black mates}
+Started game 146 of 6000 (without vs pvs)
+Finished game 145 (pvs vs without): 1-0 {White wins by adjudication}
+Started game 147 of 6000 (pvs vs without)
+Finished game 146 (without vs pvs): 1-0 {White wins by adjudication}
+Started game 148 of 6000 (without vs pvs)
+Finished game 147 (pvs vs without): 1-0 {White wins by adjudication}
+Started game 149 of 6000 (pvs vs without)
+Finished game 148 (without vs pvs): 1-0 {White mates}
+Started game 150 of 6000 (without vs pvs)
+Finished game 149 (pvs vs without): 1-0 {White wins by adjudication}
+Started game 151 of 6000 (pvs vs without)
+Finished game 150 (without vs pvs): 0-1 {Black wins by adjudication}
+Started game 152 of 6000 (without vs pvs)
+Finished game 151 (pvs vs without): 1-0 {White mates}
+Started game 153 of 6000 (pvs vs without)
+Finished game 152 (without vs pvs): 0-1 {Black wins by adjudication}
+Started game 154 of 6000 (without vs pvs)
+Finished game 154 (without vs pvs): 1-0 {White wins by adjudication}
+Started game 155 of 6000 (pvs vs without)
+Finished game 153 (pvs vs without): 1-0 {White wins by adjudication}
+Started game 156 of 6000 (without vs pvs)
+Finished game 155 (pvs vs without): 0-1 {Black wins by adjudication}
+Started game 157 of 6000 (pvs vs without)
+Finished game 156 (without vs pvs): 1-0 {White wins by adjudication}
+Started game 158 of 6000 (without vs pvs)
+Finished game 157 (pvs vs without): 1-0 {White wins by adjudication}
+Started game 159 of 6000 (pvs vs without)
+Finished game 158 (without vs pvs): 1/2-1/2 {Draw by insufficient mating material}
+Started game 160 of 6000 (without vs pvs)
+Finished game 159 (pvs vs without): 1-0 {White wins by adjudication}
+Started game 161 of 6000 (pvs vs without)
+Finished game 160 (without vs pvs): 1-0 {White wins by adjudication}
+Started game 162 of 6000 (without vs pvs)
+Finished game 161 (pvs vs without): 0-1 {Black wins by adjudication}
+Started game 163 of 6000 (pvs vs without)
+Finished game 162 (without vs pvs): 1-0 {White wins by adjudication}
+Started game 164 of 6000 (without vs pvs)
+Finished game 163 (pvs vs without): 0-1 {Black wins by adjudication}
+Started game 165 of 6000 (pvs vs without)
+Finished game 164 (without vs pvs): 0-1 {Black mates}
+Started game 166 of 6000 (without vs pvs)
+Finished game 165 (pvs vs without): 1-0 {White wins by adjudication}
+Started game 167 of 6000 (pvs vs without)
+Finished game 166 (without vs pvs): 1-0 {White mates}
+Started game 168 of 6000 (without vs pvs)
+Finished game 167 (pvs vs without): 0-1 {Black mates}
+Started game 169 of 6000 (pvs vs without)
+Finished game 168 (without vs pvs): 0-1 {Black mates}
+Started game 170 of 6000 (without vs pvs)
+Finished game 169 (pvs vs without): 0-1 {Black mates}
+Started game 171 of 6000 (pvs vs without)
+Finished game 171 (pvs vs without): 0-1 {Black wins by adjudication}
+Started game 172 of 6000 (without vs pvs)
+Finished game 170 (without vs pvs): 0-1 {Black wins by adjudication}
+Started game 173 of 6000 (pvs vs without)
+Finished game 172 (without vs pvs): 1-0 {White wins by adjudication}
+Started game 174 of 6000 (without vs pvs)
+Finished game 173 (pvs vs without): 0-1 {Black mates}
+Started game 175 of 6000 (pvs vs without)
+Finished game 174 (without vs pvs): 0-1 {Black wins by adjudication}
+Started game 176 of 6000 (without vs pvs)
+Finished game 176 (without vs pvs): 1-0 {White mates}
+Started game 177 of 6000 (pvs vs without)
+Finished game 175 (pvs vs without): 1-0 {White wins by adjudication}
+Started game 178 of 6000 (without vs pvs)
+Finished game 178 (without vs pvs): 0-1 {Black mates}
+Started game 179 of 6000 (pvs vs without)
+Finished game 179 (pvs vs without): 1-0 {White mates}
+Started game 180 of 6000 (without vs pvs)
+Finished game 177 (pvs vs without): 1/2-1/2 {Draw by adjudication}
+Started game 181 of 6000 (pvs vs without)
+Finished game 181 (pvs vs without): 1-0 {White mates}
+Started game 182 of 6000 (without vs pvs)
+Finished game 180 (without vs pvs): 1/2-1/2 {Draw by adjudication}
+Started game 183 of 6000 (pvs vs without)
+Finished game 182 (without vs pvs): 1-0 {White wins by adjudication}
+Started game 184 of 6000 (without vs pvs)
+Finished game 183 (pvs vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 185 of 6000 (pvs vs without)
+Finished game 184 (without vs pvs): 1-0 {White mates}
+Started game 186 of 6000 (without vs pvs)
+Finished game 185 (pvs vs without): 1-0 {White wins by adjudication}
+Started game 187 of 6000 (pvs vs without)
+Finished game 187 (pvs vs without): 1-0 {White wins by adjudication}
+Started game 188 of 6000 (without vs pvs)
+Finished game 186 (without vs pvs): 0-1 {Black mates}
+Started game 189 of 6000 (pvs vs without)
+Finished game 188 (without vs pvs): 0-1 {Black wins by adjudication}
+Started game 190 of 6000 (without vs pvs)
+Finished game 189 (pvs vs without): 1-0 {White mates}
+Started game 191 of 6000 (pvs vs without)
+Finished game 191 (pvs vs without): 1-0 {White wins by adjudication}
+Started game 192 of 6000 (without vs pvs)
+Finished game 190 (without vs pvs): 1-0 {White wins by adjudication}
+Started game 193 of 6000 (pvs vs without)
+Finished game 193 (pvs vs without): 1-0 {White wins by adjudication}
+Started game 194 of 6000 (without vs pvs)
+Finished game 194 (without vs pvs): 0-1 {Black wins by adjudication}
+Started game 195 of 6000 (pvs vs without)
+Finished game 195 (pvs vs without): 1-0 {White wins by adjudication}
+Started game 196 of 6000 (without vs pvs)
+Finished game 192 (without vs pvs): 1/2-1/2 {Draw by fifty moves rule}
+Started game 197 of 6000 (pvs vs without)
+Finished game 197 (pvs vs without): 1/2-1/2 {Draw by insufficient mating material}
+Started game 198 of 6000 (without vs pvs)
+Finished game 196 (without vs pvs): 1-0 {White wins by adjudication}
+Started game 199 of 6000 (pvs vs without)
+Finished game 199 (pvs vs without): 1-0 {White mates}
+Started game 200 of 6000 (without vs pvs)
+Finished game 198 (without vs pvs): 1/2-1/2 {Draw by insufficient mating material}
+Started game 201 of 6000 (pvs vs without)
+Finished game 200 (without vs pvs): 0-1 {Black wins by adjudication}
+--------------------------------------------------
+Results of pvs vs without (20000 nodes, NULL, 16MB, openings.epd):
+Elo: 12.17 +/- 41.74, nElo: 14.11 +/- 48.15
+LOS: 71.72 %, DrawRatio: 50.00 %, PairsRatio: 1.27
+Games: 200, Wins: 91, Losses: 84, Draws: 25, Points: 103.5 (51.75 %)
+Ptnml(0-2): [16, 6, 50, 11, 17], WL/DD Ratio: 11.50
+LLR: 0.15 (5.1%) (-2.94, 2.94) [0.00, 10.00]
+--------------------------------------------------
+Started game 202 of 6000 (without vs pvs)
+Finished game 201 (pvs vs without): 1-0 {White mates}
+Started game 203 of 6000 (pvs vs without)
+Finished game 202 (without vs pvs): 0-1 {Black wins by adjudication}
+Started game 204 of 6000 (without vs pvs)
+Finished game 203 (pvs vs without): 0-1 {Black mates}
+Started game 205 of 6000 (pvs vs without)
+Finished game 204 (without vs pvs): 0-1 {Black mates}
+Started game 206 of 6000 (without vs pvs)
+Finished game 205 (pvs vs without): 1-0 {White wins by adjudication}
+Started game 207 of 6000 (pvs vs without)
+Finished game 206 (without vs pvs): 1-0 {White wins by adjudication}
+Started game 208 of 6000 (without vs pvs)
+Finished game 208 (without vs pvs): 1-0 {White wins by adjudication}
+Started game 209 of 6000 (pvs vs without)
+Finished game 207 (pvs vs without): 1-0 {White wins by adjudication}
+Started game 210 of 6000 (without vs pvs)
+Finished game 210 (without vs pvs): 0-1 {Black wins by adjudication}
+Started game 211 of 6000 (pvs vs without)
+Finished game 209 (pvs vs without): 0-1 {Black wins by adjudication}
+Started game 212 of 6000 (without vs pvs)
+Finished game 212 (without vs pvs): 1-0 {White wins by adjudication}
+Started game 213 of 6000 (pvs vs without)
+Finished game 211 (pvs vs without): 1/2-1/2 {Draw by adjudication}
+Started game 214 of 6000 (without vs pvs)
+Finished game 213 (pvs vs without): 0-1 {Black wins by adjudication}
+Started game 215 of 6000 (pvs vs without)
+Finished game 214 (without vs pvs): 0-1 {Black wins by adjudication}
+Started game 216 of 6000 (without vs pvs)
+Finished game 215 (pvs vs without): 1-0 {White wins by adjudication}
+Started game 217 of 6000 (pvs vs without)
+Finished game 216 (without vs pvs): 1-0 {White wins by adjudication}
+Started game 218 of 6000 (without vs pvs)
+Finished game 217 (pvs vs without): 1-0 {White wins by adjudication}
+Started game 219 of 6000 (pvs vs without)
+Finished game 218 (without vs pvs): 0-1 {Black mates}
+Started game 220 of 6000 (without vs pvs)
+Finished game 220 (without vs pvs): 1-0 {White wins by adjudication}
+Started game 221 of 6000 (pvs vs without)
+Finished game 219 (pvs vs without): 0-1 {Black wins by adjudication}
+Started game 222 of 6000 (without vs pvs)
+Finished game 221 (pvs vs without): 1-0 {White mates}
+Started game 223 of 6000 (pvs vs without)
+Finished game 222 (without vs pvs): 0-1 {Black wins by adjudication}
+Started game 224 of 6000 (without vs pvs)
+Finished game 223 (pvs vs without): 1-0 {White wins by adjudication}
+Started game 225 of 6000 (pvs vs without)
+Finished game 224 (without vs pvs): 1-0 {White wins by adjudication}
+Started game 226 of 6000 (without vs pvs)
+Finished game 225 (pvs vs without): 1-0 {White wins by adjudication}
+Started game 227 of 6000 (pvs vs without)
+Finished game 226 (without vs pvs): 1-0 {White wins by adjudication}
+Started game 228 of 6000 (without vs pvs)
+Finished game 227 (pvs vs without): 0-1 {Black mates}
+Started game 229 of 6000 (pvs vs without)
+Finished game 229 (pvs vs without): 1-0 {White wins by adjudication}
+Started game 230 of 6000 (without vs pvs)
+Finished game 228 (without vs pvs): 1/2-1/2 {Draw by fifty moves rule}
+Started game 231 of 6000 (pvs vs without)
+Finished game 231 (pvs vs without): 1-0 {White wins by adjudication}
+Started game 232 of 6000 (without vs pvs)
+Finished game 230 (without vs pvs): 0-1 {Black mates}
+Started game 233 of 6000 (pvs vs without)
+Finished game 232 (without vs pvs): 0-1 {Black wins by adjudication}
+Started game 234 of 6000 (without vs pvs)
+Finished game 233 (pvs vs without): 0-1 {Black wins by adjudication}
+Started game 235 of 6000 (pvs vs without)
+Finished game 234 (without vs pvs): 1-0 {White wins by adjudication}
+Started game 236 of 6000 (without vs pvs)
+Finished game 235 (pvs vs without): 1-0 {White wins by adjudication}
+Started game 237 of 6000 (pvs vs without)
+Finished game 236 (without vs pvs): 1/2-1/2 {Draw by fifty moves rule}
+Started game 238 of 6000 (without vs pvs)
+Finished game 237 (pvs vs without): 0-1 {Black mates}
+Started game 239 of 6000 (pvs vs without)
+Finished game 238 (without vs pvs): 1-0 {White mates}
+Started game 240 of 6000 (without vs pvs)
+Finished game 240 (without vs pvs): 0-1 {Black wins by adjudication}
+Started game 241 of 6000 (pvs vs without)
+Finished game 239 (pvs vs without): 0-1 {Black mates}
+Started game 242 of 6000 (without vs pvs)
+Finished game 242 (without vs pvs): 0-1 {Black mates}
+Started game 243 of 6000 (pvs vs without)
+Finished game 241 (pvs vs without): 0-1 {Black mates}
+Started game 244 of 6000 (without vs pvs)
+Finished game 244 (without vs pvs): 1-0 {White wins by adjudication}
+Started game 245 of 6000 (pvs vs without)
+Finished game 243 (pvs vs without): 0-1 {Black wins by adjudication}
+Started game 246 of 6000 (without vs pvs)
+Finished game 246 (without vs pvs): 0-1 {Black wins by adjudication}
+Started game 247 of 6000 (pvs vs without)
+Finished game 245 (pvs vs without): 1/2-1/2 {Draw by fifty moves rule}
+Started game 248 of 6000 (without vs pvs)
+Finished game 247 (pvs vs without): 1-0 {White wins by adjudication}
+Started game 249 of 6000 (pvs vs without)
+Finished game 248 (without vs pvs): 1-0 {White mates}
+Started game 250 of 6000 (without vs pvs)
+Finished game 250 (without vs pvs): 1/2-1/2 {Draw by insufficient mating material}
+Started game 251 of 6000 (pvs vs without)
+Finished game 249 (pvs vs without): 0-1 {Black wins by adjudication}
+Started game 252 of 6000 (without vs pvs)
+Finished game 251 (pvs vs without): 1-0 {White wins by adjudication}
+Started game 253 of 6000 (pvs vs without)
+Finished game 252 (without vs pvs): 0-1 {Black wins by adjudication}
+Started game 254 of 6000 (without vs pvs)
+Finished game 253 (pvs vs without): 1-0 {White wins by adjudication}
+Started game 255 of 6000 (pvs vs without)
+Finished game 254 (without vs pvs): 1-0 {White wins by adjudication}
+Started game 256 of 6000 (without vs pvs)
+Finished game 256 (without vs pvs): 1-0 {White wins by adjudication}
+Started game 257 of 6000 (pvs vs without)
+Finished game 255 (pvs vs without): 1-0 {White wins by adjudication}
+Started game 258 of 6000 (without vs pvs)
+Finished game 258 (without vs pvs): 0-1 {Black wins by adjudication}
+Started game 259 of 6000 (pvs vs without)
+Finished game 257 (pvs vs without): 1-0 {White mates}
+Started game 260 of 6000 (without vs pvs)
+Finished game 259 (pvs vs without): 0-1 {Black wins by adjudication}
+Started game 261 of 6000 (pvs vs without)
+Finished game 260 (without vs pvs): 0-1 {Black wins by adjudication}
+Started game 262 of 6000 (without vs pvs)
+Finished game 261 (pvs vs without): 1-0 {White mates}
+Started game 263 of 6000 (pvs vs without)
+Finished game 263 (pvs vs without): 1-0 {White mates}
+Started game 264 of 6000 (without vs pvs)
+Finished game 262 (without vs pvs): 1-0 {White wins by adjudication}
+Started game 265 of 6000 (pvs vs without)
+Finished game 264 (without vs pvs): 1-0 {White wins by adjudication}
+Started game 266 of 6000 (without vs pvs)
+Finished game 265 (pvs vs without): 0-1 {Black wins by adjudication}
+Started game 267 of 6000 (pvs vs without)
+Finished game 266 (without vs pvs): 1-0 {White wins by adjudication}
+Started game 268 of 6000 (without vs pvs)
+Finished game 267 (pvs vs without): 1-0 {White wins by adjudication}
+Started game 269 of 6000 (pvs vs without)
+Finished game 269 (pvs vs without): 1/2-1/2 {Draw by stalemate}
+Started game 270 of 6000 (without vs pvs)
+Finished game 268 (without vs pvs): 0-1 {Black wins by adjudication}
+Started game 271 of 6000 (pvs vs without)
+Finished game 270 (without vs pvs): 1/2-1/2 {Draw by adjudication}
+Started game 272 of 6000 (without vs pvs)
+Finished game 271 (pvs vs without): 0-1 {Black wins by adjudication}
+Started game 273 of 6000 (pvs vs without)
+Finished game 273 (pvs vs without): 0-1 {Black wins by adjudication}
+Started game 274 of 6000 (without vs pvs)
+Finished game 272 (without vs pvs): 1/2-1/2 {Draw by fifty moves rule}
+Started game 275 of 6000 (pvs vs without)
+Finished game 274 (without vs pvs): 1-0 {White wins by adjudication}
+Started game 276 of 6000 (without vs pvs)
+Finished game 276 (without vs pvs): 0-1 {Black wins by adjudication}
+Started game 277 of 6000 (pvs vs without)
+Finished game 275 (pvs vs without): 1-0 {White wins by adjudication}
+Started game 278 of 6000 (without vs pvs)
+Finished game 277 (pvs vs without): 1-0 {White wins by adjudication}
+Started game 279 of 6000 (pvs vs without)
+Finished game 278 (without vs pvs): 1-0 {White mates}
+Started game 280 of 6000 (without vs pvs)
+Finished game 279 (pvs vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 281 of 6000 (pvs vs without)
+Finished game 281 (pvs vs without): 1-0 {White mates}
+Started game 282 of 6000 (without vs pvs)
+Finished game 280 (without vs pvs): 0-1 {Black wins by adjudication}
+Started game 283 of 6000 (pvs vs without)
+Finished game 283 (pvs vs without): 0-1 {Black wins by adjudication}
+Started game 284 of 6000 (without vs pvs)
+Finished game 282 (without vs pvs): 0-1 {Black mates}
+Started game 285 of 6000 (pvs vs without)
+Finished game 285 (pvs vs without): 1-0 {White wins by adjudication}
+Started game 286 of 6000 (without vs pvs)
+Finished game 284 (without vs pvs): 1-0 {White wins by adjudication}
+Started game 287 of 6000 (pvs vs without)
+Finished game 286 (without vs pvs): 0-1 {Black mates}
+Started game 288 of 6000 (without vs pvs)
+Finished game 288 (without vs pvs): 1-0 {White mates}
+Started game 289 of 6000 (pvs vs without)
+Finished game 287 (pvs vs without): 0-1 {Black wins by adjudication}
+Started game 290 of 6000 (without vs pvs)
+Finished game 289 (pvs vs without): 1-0 {White wins by adjudication}
+Started game 291 of 6000 (pvs vs without)
+Finished game 290 (without vs pvs): 0-1 {Black wins by adjudication}
+Started game 292 of 6000 (without vs pvs)
+Finished game 292 (without vs pvs): 0-1 {Black mates}
+Started game 293 of 6000 (pvs vs without)
+Finished game 293 (pvs vs without): 1-0 {White wins by adjudication}
+Started game 294 of 6000 (without vs pvs)
+Finished game 291 (pvs vs without): 0-1 {Black wins by adjudication}
+Started game 295 of 6000 (pvs vs without)
+Finished game 295 (pvs vs without): 0-1 {Black wins by adjudication}
+Started game 296 of 6000 (without vs pvs)
+Finished game 294 (without vs pvs): 1-0 {White wins by adjudication}
+Started game 297 of 6000 (pvs vs without)
+Finished game 296 (without vs pvs): 0-1 {Black mates}
+Started game 298 of 6000 (without vs pvs)
+Finished game 297 (pvs vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 299 of 6000 (pvs vs without)
+Finished game 298 (without vs pvs): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 300 of 6000 (without vs pvs)
+Finished game 299 (pvs vs without): 0-1 {Black wins by adjudication}
+Started game 301 of 6000 (pvs vs without)
+Finished game 300 (without vs pvs): 0-1 {Black wins by adjudication}
+--------------------------------------------------
+Results of pvs vs without (20000 nodes, NULL, 16MB, openings.epd):
+Elo: 16.23 +/- 34.97, nElo: 18.33 +/- 39.32
+LOS: 81.96 %, DrawRatio: 48.67 %, PairsRatio: 1.26
+Games: 300, Wins: 139, Losses: 125, Draws: 36, Points: 157.0 (52.33 %)
+Ptnml(0-2): [24, 10, 73, 14, 29], WL/DD Ratio: 11.17
+LLR: 0.33 (11.2%) (-2.94, 2.94) [0.00, 10.00]
+--------------------------------------------------
+Started game 302 of 6000 (without vs pvs)
+Finished game 301 (pvs vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 303 of 6000 (pvs vs without)
+Finished game 302 (without vs pvs): 0-1 {Black wins by adjudication}
+Started game 304 of 6000 (without vs pvs)
+Finished game 303 (pvs vs without): 0-1 {Black wins by adjudication}
+Started game 305 of 6000 (pvs vs without)
+Finished game 304 (without vs pvs): 1-0 {White wins by adjudication}
+Started game 306 of 6000 (without vs pvs)
+Finished game 305 (pvs vs without): 0-1 {Black wins by adjudication}
+Started game 307 of 6000 (pvs vs without)
+Finished game 306 (without vs pvs): 0-1 {Black wins by adjudication}
+Started game 308 of 6000 (without vs pvs)
+Finished game 307 (pvs vs without): 1-0 {White wins by adjudication}
+Started game 309 of 6000 (pvs vs without)
+Finished game 309 (pvs vs without): 1-0 {White mates}
+Started game 310 of 6000 (without vs pvs)
+Finished game 308 (without vs pvs): 1-0 {White wins by adjudication}
+Started game 311 of 6000 (pvs vs without)
+Finished game 311 (pvs vs without): 0-1 {Black wins by adjudication}
+Started game 312 of 6000 (without vs pvs)
+Finished game 310 (without vs pvs): 1-0 {White wins by adjudication}
+Started game 313 of 6000 (pvs vs without)
+Finished game 313 (pvs vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 314 of 6000 (without vs pvs)
+Finished game 312 (without vs pvs): 1/2-1/2 {Draw by fifty moves rule}
+Started game 315 of 6000 (pvs vs without)
+Finished game 314 (without vs pvs): 0-1 {Black wins by adjudication}
+Started game 316 of 6000 (without vs pvs)
+Finished game 316 (without vs pvs): 0-1 {Black wins by adjudication}
+Started game 317 of 6000 (pvs vs without)
+Finished game 315 (pvs vs without): 0-1 {Black mates}
+Started game 318 of 6000 (without vs pvs)
+Finished game 318 (without vs pvs): 0-1 {Black mates}
+Started game 319 of 6000 (pvs vs without)
+Finished game 317 (pvs vs without): 1/2-1/2 {Draw by adjudication}
+Started game 320 of 6000 (without vs pvs)
+Finished game 320 (without vs pvs): 0-1 {Black mates}
+Started game 321 of 6000 (pvs vs without)
+Finished game 319 (pvs vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 322 of 6000 (without vs pvs)
+Finished game 322 (without vs pvs): 0-1 {Black mates}
+Started game 323 of 6000 (pvs vs without)
+Finished game 321 (pvs vs without): 1/2-1/2 {Draw by fifty moves rule}
+Started game 324 of 6000 (without vs pvs)
+Finished game 323 (pvs vs without): 1-0 {White wins by adjudication}
+Started game 325 of 6000 (pvs vs without)
+Finished game 324 (without vs pvs): 0-1 {Black wins by adjudication}
+Started game 326 of 6000 (without vs pvs)
+Finished game 326 (without vs pvs): 1-0 {White wins by adjudication}
+Started game 327 of 6000 (pvs vs without)
+Finished game 327 (pvs vs without): 1-0 {White mates}
+Started game 328 of 6000 (without vs pvs)
+Finished game 325 (pvs vs without): 1-0 {White mates}
+Started game 329 of 6000 (pvs vs without)
+Finished game 328 (without vs pvs): 0-1 {Black mates}
+Started game 330 of 6000 (without vs pvs)
+Finished game 329 (pvs vs without): 0-1 {Black mates}
+Started game 331 of 6000 (pvs vs without)
+Finished game 330 (without vs pvs): 0-1 {Black wins by adjudication}
+Started game 332 of 6000 (without vs pvs)
+Finished game 332 (without vs pvs): 1-0 {White mates}
+Started game 333 of 6000 (pvs vs without)
+Finished game 331 (pvs vs without): 0-1 {Black wins by adjudication}
+Started game 334 of 6000 (without vs pvs)
+Finished game 333 (pvs vs without): 1-0 {White wins by adjudication}
+Started game 335 of 6000 (pvs vs without)
+Finished game 334 (without vs pvs): 0-1 {Black wins by adjudication}
+Started game 336 of 6000 (without vs pvs)
+Finished game 335 (pvs vs without): 0-1 {Black wins by adjudication}
+Started game 337 of 6000 (pvs vs without)
+Finished game 336 (without vs pvs): 0-1 {Black mates}
+Started game 338 of 6000 (without vs pvs)
+Finished game 337 (pvs vs without): 1-0 {White wins by adjudication}
+Started game 339 of 6000 (pvs vs without)
+Finished game 338 (without vs pvs): 0-1 {Black mates}
+Started game 340 of 6000 (without vs pvs)
+Finished game 339 (pvs vs without): 1/2-1/2 {Draw by fifty moves rule}
+Started game 341 of 6000 (pvs vs without)
+Finished game 340 (without vs pvs): 0-1 {Black mates}
+Started game 342 of 6000 (without vs pvs)
+Finished game 342 (without vs pvs): 1-0 {White mates}
+Started game 343 of 6000 (pvs vs without)
+Finished game 341 (pvs vs without): 0-1 {Black mates}
+Started game 344 of 6000 (without vs pvs)
+Finished game 344 (without vs pvs): 1-0 {White wins by adjudication}
+Started game 345 of 6000 (pvs vs without)
+Finished game 343 (pvs vs without): 1-0 {White wins by adjudication}
+Started game 346 of 6000 (without vs pvs)
+Finished game 345 (pvs vs without): 1-0 {White wins by adjudication}
+Started game 347 of 6000 (pvs vs without)
+Finished game 346 (without vs pvs): 1-0 {White wins by adjudication}
+Started game 348 of 6000 (without vs pvs)
+Finished game 347 (pvs vs without): 1-0 {White wins by adjudication}
+Started game 349 of 6000 (pvs vs without)
+Finished game 348 (without vs pvs): 1-0 {White wins by adjudication}
+Started game 350 of 6000 (without vs pvs)
+Finished game 349 (pvs vs without): 1-0 {White wins by adjudication}
+Started game 351 of 6000 (pvs vs without)
+Finished game 351 (pvs vs without): 1-0 {White wins by adjudication}
+Started game 352 of 6000 (without vs pvs)
+Finished game 352 (without vs pvs): 0-1 {Black mates}
+Started game 353 of 6000 (pvs vs without)
+Finished game 350 (without vs pvs): 1-0 {White wins by adjudication}
+Started game 354 of 6000 (without vs pvs)
+Finished game 353 (pvs vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 355 of 6000 (pvs vs without)
+Finished game 354 (without vs pvs): 0-1 {Black wins by adjudication}
+Started game 356 of 6000 (without vs pvs)
+Finished game 355 (pvs vs without): 0-1 {Black wins by adjudication}
+Started game 357 of 6000 (pvs vs without)
+Finished game 357 (pvs vs without): 1-0 {White mates}
+Started game 358 of 6000 (without vs pvs)
+Finished game 356 (without vs pvs): 0-1 {Black mates}
+Started game 359 of 6000 (pvs vs without)
+Finished game 358 (without vs pvs): 0-1 {Black wins by adjudication}
+Started game 360 of 6000 (without vs pvs)
+Finished game 359 (pvs vs without): 1-0 {White mates}
+Started game 361 of 6000 (pvs vs without)
+Finished game 360 (without vs pvs): 1-0 {White wins by adjudication}
+Started game 362 of 6000 (without vs pvs)
+Finished game 362 (without vs pvs): 0-1 {Black wins by adjudication}
+Started game 363 of 6000 (pvs vs without)
+Finished game 363 (pvs vs without): 1-0 {White mates}
+Started game 364 of 6000 (without vs pvs)
+Finished game 361 (pvs vs without): 1-0 {White mates}
+Started game 365 of 6000 (pvs vs without)
+Finished game 365 (pvs vs without): 1-0 {White wins by adjudication}
+Started game 366 of 6000 (without vs pvs)
+Finished game 364 (without vs pvs): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 367 of 6000 (pvs vs without)
+Finished game 366 (without vs pvs): 1-0 {White wins by adjudication}
+Started game 368 of 6000 (without vs pvs)
+Finished game 368 (without vs pvs): 0-1 {Black mates}
+Started game 369 of 6000 (pvs vs without)
+Finished game 367 (pvs vs without): 1-0 {White mates}
+Started game 370 of 6000 (without vs pvs)
+Finished game 369 (pvs vs without): 0-1 {Black mates}
+Started game 371 of 6000 (pvs vs without)
+Finished game 370 (without vs pvs): 1-0 {White wins by adjudication}
+Started game 372 of 6000 (without vs pvs)
+Finished game 371 (pvs vs without): 1-0 {White wins by adjudication}
+Started game 373 of 6000 (pvs vs without)
+Finished game 372 (without vs pvs): 0-1 {Black wins by adjudication}
+Started game 374 of 6000 (without vs pvs)
+Finished game 374 (without vs pvs): 0-1 {Black wins by adjudication}
+Started game 375 of 6000 (pvs vs without)
+Finished game 373 (pvs vs without): 0-1 {Black wins by adjudication}
+Started game 376 of 6000 (without vs pvs)
+Finished game 375 (pvs vs without): 1-0 {White mates}
+Started game 377 of 6000 (pvs vs without)
+Finished game 376 (without vs pvs): 0-1 {Black wins by adjudication}
+Started game 378 of 6000 (without vs pvs)
+Finished game 377 (pvs vs without): 0-1 {Black wins by adjudication}
+Started game 379 of 6000 (pvs vs without)
+Finished game 378 (without vs pvs): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 380 of 6000 (without vs pvs)
+Finished game 379 (pvs vs without): 0-1 {Black mates}
+Started game 381 of 6000 (pvs vs without)
+Finished game 380 (without vs pvs): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 382 of 6000 (without vs pvs)
+Finished game 381 (pvs vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 383 of 6000 (pvs vs without)
+Finished game 382 (without vs pvs): 0-1 {Black wins by adjudication}
+Started game 384 of 6000 (without vs pvs)
+Finished game 383 (pvs vs without): 1-0 {White mates}
+Started game 385 of 6000 (pvs vs without)
+Finished game 384 (without vs pvs): 0-1 {Black mates}
+Started game 386 of 6000 (without vs pvs)
+Finished game 385 (pvs vs without): 1-0 {White mates}
+Started game 387 of 6000 (pvs vs without)
+Finished game 386 (without vs pvs): 0-1 {Black wins by adjudication}
+Started game 388 of 6000 (without vs pvs)
+Finished game 388 (without vs pvs): 1-0 {White mates}
+Started game 389 of 6000 (pvs vs without)
+Finished game 387 (pvs vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 390 of 6000 (without vs pvs)
+Finished game 389 (pvs vs without): 1-0 {White wins by adjudication}
+Started game 391 of 6000 (pvs vs without)
+Finished game 390 (without vs pvs): 0-1 {Black wins by adjudication}
+Started game 392 of 6000 (without vs pvs)
+Finished game 391 (pvs vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 393 of 6000 (pvs vs without)
+Finished game 393 (pvs vs without): 0-1 {Black wins by adjudication}
+Started game 394 of 6000 (without vs pvs)
+Finished game 394 (without vs pvs): 1-0 {White mates}
+Started game 395 of 6000 (pvs vs without)
+Finished game 392 (without vs pvs): 1/2-1/2 {Draw by fifty moves rule}
+Started game 396 of 6000 (without vs pvs)
+Finished game 396 (without vs pvs): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 397 of 6000 (pvs vs without)
+Finished game 395 (pvs vs without): 1/2-1/2 {Draw by insufficient mating material}
+Started game 398 of 6000 (without vs pvs)
+Finished game 398 (without vs pvs): 1-0 {White mates}
+Started game 399 of 6000 (pvs vs without)
+Finished game 397 (pvs vs without): 0-1 {Black wins by adjudication}
+Started game 400 of 6000 (without vs pvs)
+Finished game 400 (without vs pvs): 0-1 {Black wins by adjudication}
+Started game 401 of 6000 (pvs vs without)
+Finished game 399 (pvs vs without): 1/2-1/2 {Draw by fifty moves rule}
+--------------------------------------------------
+Results of pvs vs without (20000 nodes, NULL, 16MB, openings.epd):
+Elo: 29.60 +/- 30.77, nElo: 33.01 +/- 34.05
+LOS: 97.13 %, DrawRatio: 45.00 %, PairsRatio: 1.50
+Games: 400, Wins: 190, Losses: 156, Draws: 54, Points: 217.0 (54.25 %)
+Ptnml(0-2): [30, 14, 90, 24, 42], WL/DD Ratio: 10.25
+LLR: 0.92 (31.1%) (-2.94, 2.94) [0.00, 10.00]
+--------------------------------------------------
+Started game 402 of 6000 (without vs pvs)
+Finished game 401 (pvs vs without): 0-1 {Black wins by adjudication}
+Started game 403 of 6000 (pvs vs without)
+Finished game 402 (without vs pvs): 0-1 {Black wins by adjudication}
+Started game 404 of 6000 (without vs pvs)
+Finished game 404 (without vs pvs): 0-1 {Black wins by adjudication}
+Started game 405 of 6000 (pvs vs without)
+Finished game 403 (pvs vs without): 1/2-1/2 {Draw by insufficient mating material}
+Started game 406 of 6000 (without vs pvs)
+Finished game 406 (without vs pvs): 0-1 {Black wins by adjudication}
+Started game 407 of 6000 (pvs vs without)
+Finished game 405 (pvs vs without): 1-0 {White wins by adjudication}
+Started game 408 of 6000 (without vs pvs)
+Finished game 408 (without vs pvs): 0-1 {Black wins by adjudication}
+Started game 409 of 6000 (pvs vs without)
+Finished game 407 (pvs vs without): 1-0 {White mates}
+Started game 410 of 6000 (without vs pvs)
+Finished game 410 (without vs pvs): 0-1 {Black mates}
+Started game 411 of 6000 (pvs vs without)
+Finished game 409 (pvs vs without): 0-1 {Black wins by adjudication}
+Started game 412 of 6000 (without vs pvs)
+Finished game 411 (pvs vs without): 0-1 {Black wins by adjudication}
+Started game 413 of 6000 (pvs vs without)
+Finished game 413 (pvs vs without): 0-1 {Black wins by adjudication}
+Started game 414 of 6000 (without vs pvs)
+Finished game 412 (without vs pvs): 0-1 {Black wins by adjudication}
+Started game 415 of 6000 (pvs vs without)
+Finished game 415 (pvs vs without): 0-1 {Black mates}
+Started game 416 of 6000 (without vs pvs)
+Finished game 414 (without vs pvs): 1-0 {White mates}
+Started game 417 of 6000 (pvs vs without)
+Finished game 416 (without vs pvs): 0-1 {Black wins by adjudication}
+Started game 418 of 6000 (without vs pvs)
+Finished game 417 (pvs vs without): 1-0 {White wins by adjudication}
+Started game 419 of 6000 (pvs vs without)
+Finished game 418 (without vs pvs): 1-0 {White wins by adjudication}
+Started game 420 of 6000 (without vs pvs)
+Finished game 419 (pvs vs without): 0-1 {Black wins by adjudication}
+Started game 421 of 6000 (pvs vs without)
+Finished game 420 (without vs pvs): 1-0 {White wins by adjudication}
+Started game 422 of 6000 (without vs pvs)
+Finished game 421 (pvs vs without): 0-1 {Black mates}
+Started game 423 of 6000 (pvs vs without)
+Finished game 422 (without vs pvs): 0-1 {Black mates}
+Started game 424 of 6000 (without vs pvs)
+Finished game 423 (pvs vs without): 1-0 {White wins by adjudication}
+Started game 425 of 6000 (pvs vs without)
+Finished game 424 (without vs pvs): 0-1 {Black wins by adjudication}
+Started game 426 of 6000 (without vs pvs)
+Finished game 426 (without vs pvs): 0-1 {Black wins by adjudication}
+Started game 427 of 6000 (pvs vs without)
+Finished game 425 (pvs vs without): 0-1 {Black wins by adjudication}
+Started game 428 of 6000 (without vs pvs)
+Finished game 428 (without vs pvs): 0-1 {Black mates}
+Started game 429 of 6000 (pvs vs without)
+Finished game 427 (pvs vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 430 of 6000 (without vs pvs)
+Finished game 430 (without vs pvs): 1-0 {White wins by adjudication}
+Started game 431 of 6000 (pvs vs without)
+Finished game 429 (pvs vs without): 1/2-1/2 {Draw by adjudication}
+Started game 432 of 6000 (without vs pvs)
+Finished game 431 (pvs vs without): 1-0 {White mates}
+Started game 433 of 6000 (pvs vs without)
+Finished game 432 (without vs pvs): 0-1 {Black wins by adjudication}
+Started game 434 of 6000 (without vs pvs)
+Finished game 433 (pvs vs without): 1-0 {White wins by adjudication}
+Started game 435 of 6000 (pvs vs without)
+Finished game 435 (pvs vs without): 1-0 {White wins by adjudication}
+Started game 436 of 6000 (without vs pvs)
+Finished game 434 (without vs pvs): 1/2-1/2 {Draw by adjudication}
+Started game 437 of 6000 (pvs vs without)
+Finished game 436 (without vs pvs): 0-1 {Black wins by adjudication}
+Started game 438 of 6000 (without vs pvs)
+Finished game 437 (pvs vs without): 0-1 {Black wins by adjudication}
+Started game 439 of 6000 (pvs vs without)
+Finished game 438 (without vs pvs): 1-0 {White wins by adjudication}
+Started game 440 of 6000 (without vs pvs)
+Finished game 440 (without vs pvs): 1-0 {White wins by adjudication}
+Started game 441 of 6000 (pvs vs without)
+Finished game 441 (pvs vs without): 0-1 {Black mates}
+Started game 442 of 6000 (without vs pvs)
+Finished game 439 (pvs vs without): 1-0 {White mates}
+Started game 443 of 6000 (pvs vs without)
+Finished game 442 (without vs pvs): 0-1 {Black wins by adjudication}
+Started game 444 of 6000 (without vs pvs)
+Finished game 443 (pvs vs without): 1-0 {White wins by adjudication}
+Started game 445 of 6000 (pvs vs without)
+Finished game 445 (pvs vs without): 1-0 {White mates}
+Started game 446 of 6000 (without vs pvs)
+Finished game 444 (without vs pvs): 1/2-1/2 {Draw by insufficient mating material}
+Started game 447 of 6000 (pvs vs without)
+Finished game 446 (without vs pvs): 0-1 {Black wins by adjudication}
+Started game 448 of 6000 (without vs pvs)
+Finished game 447 (pvs vs without): 0-1 {Black mates}
+Started game 449 of 6000 (pvs vs without)
+Finished game 448 (without vs pvs): 1-0 {White wins by adjudication}
+Started game 450 of 6000 (without vs pvs)
+Finished game 449 (pvs vs without): 1-0 {White wins by adjudication}
+Started game 451 of 6000 (pvs vs without)
+Finished game 450 (without vs pvs): 1-0 {White wins by adjudication}
+Started game 452 of 6000 (without vs pvs)
+Finished game 451 (pvs vs without): 1-0 {White wins by adjudication}
+Started game 453 of 6000 (pvs vs without)
+Finished game 452 (without vs pvs): 0-1 {Black mates}
+Started game 454 of 6000 (without vs pvs)
+Finished game 453 (pvs vs without): 0-1 {Black mates}
+Started game 455 of 6000 (pvs vs without)
+Finished game 455 (pvs vs without): 0-1 {Black wins by adjudication}
+Started game 456 of 6000 (without vs pvs)
+Finished game 454 (without vs pvs): 1-0 {White wins by adjudication}
+Started game 457 of 6000 (pvs vs without)
+Finished game 457 (pvs vs without): 0-1 {Black wins by adjudication}
+Started game 458 of 6000 (without vs pvs)
+Finished game 456 (without vs pvs): 1-0 {White wins by adjudication}
+Started game 459 of 6000 (pvs vs without)
+Finished game 459 (pvs vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 460 of 6000 (without vs pvs)
+Finished game 458 (without vs pvs): 1/2-1/2 {Draw by insufficient mating material}
+Started game 461 of 6000 (pvs vs without)
+Finished game 461 (pvs vs without): 0-1 {Black wins by adjudication}
+Started game 462 of 6000 (without vs pvs)
+Finished game 460 (without vs pvs): 1/2-1/2 {Draw by fifty moves rule}
+Started game 463 of 6000 (pvs vs without)
+Finished game 462 (without vs pvs): 1-0 {White wins by adjudication}
+Started game 464 of 6000 (without vs pvs)
+Finished game 464 (without vs pvs): 0-1 {Black wins by adjudication}
+Started game 465 of 6000 (pvs vs without)
+Finished game 463 (pvs vs without): 0-1 {Black mates}
+Started game 466 of 6000 (without vs pvs)
+Finished game 465 (pvs vs without): 0-1 {Black wins by adjudication}
+Started game 467 of 6000 (pvs vs without)
+Finished game 467 (pvs vs without): 1-0 {White wins by adjudication}
+Started game 468 of 6000 (without vs pvs)
+Finished game 466 (without vs pvs): 0-1 {Black wins by adjudication}
+Started game 469 of 6000 (pvs vs without)
+Finished game 469 (pvs vs without): 1-0 {White mates}
+Started game 470 of 6000 (without vs pvs)
+Finished game 468 (without vs pvs): 1-0 {White wins by adjudication}
+Started game 471 of 6000 (pvs vs without)
+Finished game 470 (without vs pvs): 0-1 {Black wins by adjudication}
+Started game 472 of 6000 (without vs pvs)
+Finished game 471 (pvs vs without): 1-0 {White mates}
+Started game 473 of 6000 (pvs vs without)
+Finished game 472 (without vs pvs): 1-0 {White wins by adjudication}
+Started game 474 of 6000 (without vs pvs)
+Finished game 473 (pvs vs without): 1-0 {White wins by adjudication}
+Started game 475 of 6000 (pvs vs without)
+Finished game 474 (without vs pvs): 1-0 {White wins by adjudication}
+Started game 476 of 6000 (without vs pvs)
+Finished game 475 (pvs vs without): 1-0 {White mates}
+Started game 477 of 6000 (pvs vs without)
+Finished game 476 (without vs pvs): 1/2-1/2 {Draw by insufficient mating material}
+Started game 478 of 6000 (without vs pvs)
+Finished game 477 (pvs vs without): 1-0 {White wins by adjudication}
+Started game 479 of 6000 (pvs vs without)
+Finished game 478 (without vs pvs): 0-1 {Black wins by adjudication}
+Started game 480 of 6000 (without vs pvs)
+Finished game 479 (pvs vs without): 0-1 {Black wins by adjudication}
+Started game 481 of 6000 (pvs vs without)
+Finished game 480 (without vs pvs): 1-0 {White wins by adjudication}
+Started game 482 of 6000 (without vs pvs)
+Finished game 481 (pvs vs without): 1-0 {White wins by adjudication}
+Started game 483 of 6000 (pvs vs without)
+Finished game 482 (without vs pvs): 1-0 {White wins by adjudication}
+Started game 484 of 6000 (without vs pvs)
+Finished game 483 (pvs vs without): 1-0 {White wins by adjudication}
+Started game 485 of 6000 (pvs vs without)
+Finished game 484 (without vs pvs): 1-0 {White wins by adjudication}
+Started game 486 of 6000 (without vs pvs)
+Finished game 485 (pvs vs without): 0-1 {Black wins by adjudication}
+Started game 487 of 6000 (pvs vs without)
+Finished game 486 (without vs pvs): 1/2-1/2 {Draw by fifty moves rule}
+Started game 488 of 6000 (without vs pvs)
+Finished game 487 (pvs vs without): 0-1 {Black wins by adjudication}
+Started game 489 of 6000 (pvs vs without)
+Finished game 488 (without vs pvs): 0-1 {Black wins by adjudication}
+Started game 490 of 6000 (without vs pvs)
+Finished game 489 (pvs vs without): 1-0 {White wins by adjudication}
+Started game 491 of 6000 (pvs vs without)
+Finished game 490 (without vs pvs): 0-1 {Black wins by adjudication}
+Started game 492 of 6000 (without vs pvs)
+Finished game 491 (pvs vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 493 of 6000 (pvs vs without)
+Finished game 492 (without vs pvs): 0-1 {Black wins by adjudication}
+Started game 494 of 6000 (without vs pvs)
+Finished game 494 (without vs pvs): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 495 of 6000 (pvs vs without)
+Finished game 493 (pvs vs without): 1/2-1/2 {Draw by fifty moves rule}
+Started game 496 of 6000 (without vs pvs)
+Finished game 495 (pvs vs without): 0-1 {Black mates}
+Started game 497 of 6000 (pvs vs without)
+Finished game 497 (pvs vs without): 0-1 {Black wins by adjudication}
+Started game 498 of 6000 (without vs pvs)
+Finished game 496 (without vs pvs): 0-1 {Black wins by adjudication}
+Started game 499 of 6000 (pvs vs without)
+Finished game 498 (without vs pvs): 1-0 {White mates}
+Started game 500 of 6000 (without vs pvs)
+Finished game 500 (without vs pvs): 0-1 {Black wins by adjudication}
+Started game 501 of 6000 (pvs vs without)
+Finished game 499 (pvs vs without): 0-1 {Black mates}
+--------------------------------------------------
+Results of pvs vs without (20000 nodes, NULL, 16MB, openings.epd):
+Elo: 27.16 +/- 27.63, nElo: 30.11 +/- 30.45
+LOS: 97.37 %, DrawRatio: 44.80 %, PairsRatio: 1.46
+Games: 500, Wins: 236, Losses: 197, Draws: 67, Points: 269.5 (53.90 %)
+Ptnml(0-2): [39, 17, 112, 30, 52], WL/DD Ratio: 10.20
+LLR: 1.03 (34.9%) (-2.94, 2.94) [0.00, 10.00]
+--------------------------------------------------
+Started game 502 of 6000 (without vs pvs)
+Finished game 501 (pvs vs without): 1-0 {White wins by adjudication}
+Started game 503 of 6000 (pvs vs without)
+Finished game 502 (without vs pvs): 0-1 {Black mates}
+Started game 504 of 6000 (without vs pvs)
+Finished game 504 (without vs pvs): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 505 of 6000 (pvs vs without)
+Finished game 503 (pvs vs without): 1-0 {White mates}
+Started game 506 of 6000 (without vs pvs)
+Finished game 505 (pvs vs without): 1-0 {White wins by adjudication}
+Started game 507 of 6000 (pvs vs without)
+Finished game 506 (without vs pvs): 0-1 {Black wins by adjudication}
+Started game 508 of 6000 (without vs pvs)
+Finished game 508 (without vs pvs): 0-1 {Black mates}
+Started game 509 of 6000 (pvs vs without)
+Finished game 507 (pvs vs without): 0-1 {Black wins by adjudication}
+Started game 510 of 6000 (without vs pvs)
+Finished game 509 (pvs vs without): 1-0 {White wins by adjudication}
+Started game 511 of 6000 (pvs vs without)
+Finished game 510 (without vs pvs): 1-0 {White wins by adjudication}
+Started game 512 of 6000 (without vs pvs)
+Finished game 511 (pvs vs without): 1-0 {White wins by adjudication}
+Started game 513 of 6000 (pvs vs without)
+Finished game 512 (without vs pvs): 0-1 {Black mates}
+Started game 514 of 6000 (without vs pvs)
+Finished game 513 (pvs vs without): 1-0 {White wins by adjudication}
+Started game 515 of 6000 (pvs vs without)
+Finished game 514 (without vs pvs): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 516 of 6000 (without vs pvs)
+Finished game 515 (pvs vs without): 1-0 {White wins by adjudication}
+Started game 517 of 6000 (pvs vs without)
+Finished game 516 (without vs pvs): 1-0 {White mates}
+Started game 518 of 6000 (without vs pvs)
+Finished game 517 (pvs vs without): 1-0 {White mates}
+Started game 519 of 6000 (pvs vs without)
+Finished game 519 (pvs vs without): 1-0 {White wins by adjudication}
+Started game 520 of 6000 (without vs pvs)
+Finished game 518 (without vs pvs): 0-1 {Black mates}
+Started game 521 of 6000 (pvs vs without)
+Finished game 521 (pvs vs without): 0-1 {Black wins by adjudication}
+Started game 522 of 6000 (without vs pvs)
+Finished game 520 (without vs pvs): 1-0 {White mates}
+Started game 523 of 6000 (pvs vs without)
+Finished game 523 (pvs vs without): 1-0 {White wins by adjudication}
+Started game 524 of 6000 (without vs pvs)
+Finished game 522 (without vs pvs): 0-1 {Black wins by adjudication}
+Started game 525 of 6000 (pvs vs without)
+Finished game 524 (without vs pvs): 1-0 {White mates}
+Started game 526 of 6000 (without vs pvs)
+Finished game 525 (pvs vs without): 0-1 {Black mates}
+Started game 527 of 6000 (pvs vs without)
+Finished game 527 (pvs vs without): 0-1 {Black wins by adjudication}
+Started game 528 of 6000 (without vs pvs)
+Finished game 526 (without vs pvs): 1-0 {White mates}
+Started game 529 of 6000 (pvs vs without)
+Finished game 528 (without vs pvs): 0-1 {Black mates}
+Started game 530 of 6000 (without vs pvs)
+Finished game 529 (pvs vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 531 of 6000 (pvs vs without)
+Finished game 530 (without vs pvs): 1-0 {White mates}
+Started game 532 of 6000 (without vs pvs)
+Finished game 531 (pvs vs without): 1-0 {White wins by adjudication}
+Started game 533 of 6000 (pvs vs without)
+Finished game 532 (without vs pvs): 0-1 {Black wins by adjudication}
+Started game 534 of 6000 (without vs pvs)
+Finished game 533 (pvs vs without): 1-0 {White mates}
+Started game 535 of 6000 (pvs vs without)
+Finished game 534 (without vs pvs): 1-0 {White wins by adjudication}
+Started game 536 of 6000 (without vs pvs)
+Finished game 535 (pvs vs without): 0-1 {Black mates}
+Started game 537 of 6000 (pvs vs without)
+Finished game 536 (without vs pvs): 1-0 {White mates}
+Started game 538 of 6000 (without vs pvs)
+Finished game 537 (pvs vs without): 0-1 {Black wins by adjudication}
+Started game 539 of 6000 (pvs vs without)
+Finished game 538 (without vs pvs): 1-0 {White wins by adjudication}
+Started game 540 of 6000 (without vs pvs)
+Finished game 539 (pvs vs without): 1-0 {White wins by adjudication}
+Started game 541 of 6000 (pvs vs without)
+Finished game 541 (pvs vs without): 1-0 {White mates}
+Started game 542 of 6000 (without vs pvs)
+Finished game 542 (without vs pvs): 0-1 {Black wins by adjudication}
+Started game 543 of 6000 (pvs vs without)
+Finished game 540 (without vs pvs): 1/2-1/2 {Draw by insufficient mating material}
+Started game 544 of 6000 (without vs pvs)
+Finished game 543 (pvs vs without): 1-0 {White wins by adjudication}
+Started game 545 of 6000 (pvs vs without)
+Finished game 544 (without vs pvs): 0-1 {Black wins by adjudication}
+Started game 546 of 6000 (without vs pvs)
+Finished game 545 (pvs vs without): 1-0 {White mates}
+Started game 547 of 6000 (pvs vs without)
+Finished game 547 (pvs vs without): 1-0 {White mates}
+Started game 548 of 6000 (without vs pvs)
+Finished game 546 (without vs pvs): 1/2-1/2 {Draw by adjudication}
+Started game 549 of 6000 (pvs vs without)
+Finished game 549 (pvs vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 550 of 6000 (without vs pvs)
+Finished game 548 (without vs pvs): 1/2-1/2 {Draw by fifty moves rule}
+Started game 551 of 6000 (pvs vs without)
+Finished game 550 (without vs pvs): 0-1 {Black wins by adjudication}
+Started game 552 of 6000 (without vs pvs)
+Finished game 551 (pvs vs without): 1-0 {White wins by adjudication}
+Started game 553 of 6000 (pvs vs without)
+Finished game 553 (pvs vs without): 0-1 {Black wins by adjudication}
+Started game 554 of 6000 (without vs pvs)
+Finished game 552 (without vs pvs): 0-1 {Black wins by adjudication}
+Started game 555 of 6000 (pvs vs without)
+Finished game 554 (without vs pvs): 1-0 {White mates}
+Started game 556 of 6000 (without vs pvs)
+Finished game 556 (without vs pvs): 0-1 {Black wins by adjudication}
+Started game 557 of 6000 (pvs vs without)
+Finished game 555 (pvs vs without): 0-1 {Black wins by adjudication}
+Started game 558 of 6000 (without vs pvs)
+Finished game 557 (pvs vs without): 1-0 {White mates}
+Started game 559 of 6000 (pvs vs without)
+Finished game 558 (without vs pvs): 0-1 {Black mates}
+Started game 560 of 6000 (without vs pvs)
+Finished game 559 (pvs vs without): 0-1 {Black wins by adjudication}
+Started game 561 of 6000 (pvs vs without)
+Finished game 560 (without vs pvs): 1-0 {White wins by adjudication}
+Started game 562 of 6000 (without vs pvs)
+Finished game 561 (pvs vs without): 1-0 {White mates}
+Started game 563 of 6000 (pvs vs without)
+Finished game 563 (pvs vs without): 0-1 {Black mates}
+Started game 564 of 6000 (without vs pvs)
+Finished game 562 (without vs pvs): 0-1 {Black wins by adjudication}
+Started game 565 of 6000 (pvs vs without)
+Finished game 564 (without vs pvs): 0-1 {Black wins by adjudication}
+Started game 566 of 6000 (without vs pvs)
+Finished game 565 (pvs vs without): 0-1 {Black wins by adjudication}
+Started game 567 of 6000 (pvs vs without)
+Finished game 566 (without vs pvs): 0-1 {Black wins by adjudication}
+Started game 568 of 6000 (without vs pvs)
+Finished game 568 (without vs pvs): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 569 of 6000 (pvs vs without)
+Finished game 569 (pvs vs without): 1-0 {White wins by adjudication}
+Started game 570 of 6000 (without vs pvs)
+Finished game 567 (pvs vs without): 1/2-1/2 {Draw by fifty moves rule}
+Started game 571 of 6000 (pvs vs without)
+Finished game 570 (without vs pvs): 0-1 {Black wins by adjudication}
+Started game 572 of 6000 (without vs pvs)
+Finished game 571 (pvs vs without): 0-1 {Black wins by adjudication}
+Started game 573 of 6000 (pvs vs without)
+Finished game 572 (without vs pvs): 0-1 {Black mates}
+Started game 574 of 6000 (without vs pvs)
+Finished game 574 (without vs pvs): 0-1 {Black wins by adjudication}
+Started game 575 of 6000 (pvs vs without)
+Finished game 573 (pvs vs without): 1-0 {White wins by adjudication}
+Started game 576 of 6000 (without vs pvs)
+Finished game 575 (pvs vs without): 0-1 {Black mates}
+Started game 577 of 6000 (pvs vs without)
+Finished game 576 (without vs pvs): 1-0 {White wins by adjudication}
+Started game 578 of 6000 (without vs pvs)
+Finished game 577 (pvs vs without): 0-1 {Black wins by adjudication}
+Started game 579 of 6000 (pvs vs without)
+Finished game 579 (pvs vs without): 1-0 {White mates}
+Started game 580 of 6000 (without vs pvs)
+Finished game 578 (without vs pvs): 1/2-1/2 {Draw by fifty moves rule}
+Started game 581 of 6000 (pvs vs without)
+Finished game 580 (without vs pvs): 0-1 {Black wins by adjudication}
+Started game 582 of 6000 (without vs pvs)
+Finished game 581 (pvs vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 583 of 6000 (pvs vs without)
+Finished game 582 (without vs pvs): 1-0 {White wins by adjudication}
+Started game 584 of 6000 (without vs pvs)
+Finished game 583 (pvs vs without): 1/2-1/2 {Draw by stalemate}
+Started game 585 of 6000 (pvs vs without)
+Finished game 584 (without vs pvs): 0-1 {Black mates}
+Started game 586 of 6000 (without vs pvs)
+Finished game 585 (pvs vs without): 0-1 {Black wins by adjudication}
+Started game 587 of 6000 (pvs vs without)
+Finished game 586 (without vs pvs): 1-0 {White mates}
+Started game 588 of 6000 (without vs pvs)
+Finished game 587 (pvs vs without): 1-0 {White wins by adjudication}
+Started game 589 of 6000 (pvs vs without)
+Finished game 588 (without vs pvs): 0-1 {Black wins by adjudication}
+Started game 590 of 6000 (without vs pvs)
+Finished game 589 (pvs vs without): 0-1 {Black mates}
+Started game 591 of 6000 (pvs vs without)
+Finished game 591 (pvs vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 592 of 6000 (without vs pvs)
+Finished game 590 (without vs pvs): 1/2-1/2 {Draw by fifty moves rule}
+Started game 593 of 6000 (pvs vs without)
+Finished game 592 (without vs pvs): 0-1 {Black wins by adjudication}
+Started game 594 of 6000 (without vs pvs)
+Finished game 593 (pvs vs without): 1-0 {White wins by adjudication}
+Started game 595 of 6000 (pvs vs without)
+Finished game 594 (without vs pvs): 0-1 {Black mates}
+Started game 596 of 6000 (without vs pvs)
+Finished game 595 (pvs vs without): 1-0 {White wins by adjudication}
+Started game 597 of 6000 (pvs vs without)
+Finished game 596 (without vs pvs): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 598 of 6000 (without vs pvs)
+Finished game 597 (pvs vs without): 1-0 {White mates}
+Started game 599 of 6000 (pvs vs without)
+Finished game 598 (without vs pvs): 0-1 {Black mates}
+Started game 600 of 6000 (without vs pvs)
+Finished game 599 (pvs vs without): 1-0 {White wins by adjudication}
+Started game 601 of 6000 (pvs vs without)
+Finished game 600 (without vs pvs): 0-1 {Black wins by adjudication}
+--------------------------------------------------
+Results of pvs vs without (20000 nodes, NULL, 16MB, openings.epd):
+Elo: 37.20 +/- 25.88, nElo: 40.34 +/- 27.80
+LOS: 99.78 %, DrawRatio: 41.67 %, PairsRatio: 1.61
+Games: 600, Wins: 291, Losses: 227, Draws: 82, Points: 332.0 (55.33 %)
+Ptnml(0-2): [46, 21, 125, 39, 69], WL/DD Ratio: 10.36
+LLR: 1.72 (58.6%) (-2.94, 2.94) [0.00, 10.00]
+--------------------------------------------------
+Started game 602 of 6000 (without vs pvs)
+Finished game 601 (pvs vs without): 1-0 {White wins by adjudication}
+Started game 603 of 6000 (pvs vs without)
+Finished game 602 (without vs pvs): 1-0 {White wins by adjudication}
+Started game 604 of 6000 (without vs pvs)
+Finished game 603 (pvs vs without): 0-1 {Black wins by adjudication}
+Started game 605 of 6000 (pvs vs without)
+Finished game 604 (without vs pvs): 0-1 {Black mates}
+Started game 606 of 6000 (without vs pvs)
+Finished game 606 (without vs pvs): 0-1 {Black wins by adjudication}
+Started game 607 of 6000 (pvs vs without)
+Finished game 605 (pvs vs without): 1-0 {White wins by adjudication}
+Started game 608 of 6000 (without vs pvs)
+Finished game 607 (pvs vs without): 1-0 {White wins by adjudication}
+Started game 609 of 6000 (pvs vs without)
+Finished game 608 (without vs pvs): 0-1 {Black wins by adjudication}
+Started game 610 of 6000 (without vs pvs)
+Finished game 609 (pvs vs without): 1-0 {White wins by adjudication}
+Started game 611 of 6000 (pvs vs without)
+Finished game 610 (without vs pvs): 0-1 {Black mates}
+Started game 612 of 6000 (without vs pvs)
+Finished game 611 (pvs vs without): 0-1 {Black wins by adjudication}
+Started game 613 of 6000 (pvs vs without)
+Finished game 612 (without vs pvs): 0-1 {Black wins by adjudication}
+Started game 614 of 6000 (without vs pvs)
+Finished game 613 (pvs vs without): 0-1 {Black wins by adjudication}
+Started game 615 of 6000 (pvs vs without)
+Finished game 615 (pvs vs without): 1-0 {White mates}
+Started game 616 of 6000 (without vs pvs)
+Finished game 614 (without vs pvs): 1/2-1/2 {Draw by insufficient mating material}
+Started game 617 of 6000 (pvs vs without)
+Finished game 616 (without vs pvs): 0-1 {Black mates}
+Started game 618 of 6000 (without vs pvs)
+Finished game 617 (pvs vs without): 0-1 {Black wins by adjudication}
+Started game 619 of 6000 (pvs vs without)
+Finished game 618 (without vs pvs): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 620 of 6000 (without vs pvs)
+Finished game 619 (pvs vs without): 1-0 {White mates}
+Started game 621 of 6000 (pvs vs without)
+Finished game 620 (without vs pvs): 1-0 {White wins by adjudication}
+Started game 622 of 6000 (without vs pvs)
+Finished game 621 (pvs vs without): 0-1 {Black wins by adjudication}
+Started game 623 of 6000 (pvs vs without)
+Finished game 622 (without vs pvs): 0-1 {Black wins by adjudication}
+Started game 624 of 6000 (without vs pvs)
+Finished game 623 (pvs vs without): 1-0 {White mates}
+Started game 625 of 6000 (pvs vs without)
+Finished game 624 (without vs pvs): 1-0 {White wins by adjudication}
+Started game 626 of 6000 (without vs pvs)
+Finished game 625 (pvs vs without): 1-0 {White mates}
+Started game 627 of 6000 (pvs vs without)
+Finished game 626 (without vs pvs): 0-1 {Black wins by adjudication}
+Started game 628 of 6000 (without vs pvs)
+Finished game 627 (pvs vs without): 1-0 {White wins by adjudication}
+Started game 629 of 6000 (pvs vs without)
+Finished game 628 (without vs pvs): 0-1 {Black wins by adjudication}
+Started game 630 of 6000 (without vs pvs)
+Finished game 629 (pvs vs without): 1-0 {White wins by adjudication}
+Started game 631 of 6000 (pvs vs without)
+Finished game 631 (pvs vs without): 1-0 {White wins by adjudication}
+Started game 632 of 6000 (without vs pvs)
+Finished game 630 (without vs pvs): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 633 of 6000 (pvs vs without)
+Finished game 633 (pvs vs without): 0-1 {Black wins by adjudication}
+Started game 634 of 6000 (without vs pvs)
+Finished game 632 (without vs pvs): 0-1 {Black wins by adjudication}
+Started game 635 of 6000 (pvs vs without)
+Finished game 635 (pvs vs without): 1-0 {White mates}
+Started game 636 of 6000 (without vs pvs)
+Finished game 634 (without vs pvs): 1-0 {White wins by adjudication}
+Started game 637 of 6000 (pvs vs without)
+Finished game 636 (without vs pvs): 0-1 {Black wins by adjudication}
+Started game 638 of 6000 (without vs pvs)
+Finished game 637 (pvs vs without): 1/2-1/2 {Draw by insufficient mating material}
+Started game 639 of 6000 (pvs vs without)
+Finished game 638 (without vs pvs): 0-1 {Black wins by adjudication}
+Started game 640 of 6000 (without vs pvs)
+Finished game 639 (pvs vs without): 1-0 {White wins by adjudication}
+Started game 641 of 6000 (pvs vs without)
+Finished game 640 (without vs pvs): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 642 of 6000 (without vs pvs)
+Finished game 641 (pvs vs without): 0-1 {Black wins by adjudication}
+Started game 643 of 6000 (pvs vs without)
+Finished game 642 (without vs pvs): 0-1 {Black wins by adjudication}
+Started game 644 of 6000 (without vs pvs)
+Finished game 644 (without vs pvs): 0-1 {Black wins by adjudication}
+Started game 645 of 6000 (pvs vs without)
+Finished game 643 (pvs vs without): 1-0 {White wins by adjudication}
+Started game 646 of 6000 (without vs pvs)
+Finished game 646 (without vs pvs): 0-1 {Black wins by adjudication}
+Started game 647 of 6000 (pvs vs without)
+Finished game 645 (pvs vs without): 1/2-1/2 {Draw by fifty moves rule}
+Started game 648 of 6000 (without vs pvs)
+Finished game 647 (pvs vs without): 0-1 {Black wins by adjudication}
+Started game 649 of 6000 (pvs vs without)
+Finished game 648 (without vs pvs): 0-1 {Black wins by adjudication}
+Started game 650 of 6000 (without vs pvs)
+Finished game 649 (pvs vs without): 1-0 {White mates}
+Started game 651 of 6000 (pvs vs without)
+Finished game 650 (without vs pvs): 0-1 {Black wins by adjudication}
+Started game 652 of 6000 (without vs pvs)
+Finished game 651 (pvs vs without): 1-0 {White wins by adjudication}
+Started game 653 of 6000 (pvs vs without)
+Finished game 653 (pvs vs without): 1-0 {White wins by adjudication}
+Started game 654 of 6000 (without vs pvs)
+Finished game 652 (without vs pvs): 1-0 {White wins by adjudication}
+Started game 655 of 6000 (pvs vs without)
+Finished game 654 (without vs pvs): 1-0 {White mates}
+Started game 656 of 6000 (without vs pvs)
+Finished game 655 (pvs vs without): 1/2-1/2 {Draw by adjudication}
+Started game 657 of 6000 (pvs vs without)
+Finished game 656 (without vs pvs): 1-0 {White mates}
+Started game 658 of 6000 (without vs pvs)
+Finished game 657 (pvs vs without): 0-1 {Black wins by adjudication}
+Started game 659 of 6000 (pvs vs without)
+Finished game 659 (pvs vs without): 1-0 {White wins by adjudication}
+Started game 660 of 6000 (without vs pvs)
+Finished game 658 (without vs pvs): 1/2-1/2 {Draw by stalemate}
+Started game 661 of 6000 (pvs vs without)
+Finished game 660 (without vs pvs): 1-0 {White mates}
+Started game 662 of 6000 (without vs pvs)
+Finished game 661 (pvs vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 663 of 6000 (pvs vs without)
+Finished game 662 (without vs pvs): 0-1 {Black wins by adjudication}
+Started game 664 of 6000 (without vs pvs)
+Finished game 663 (pvs vs without): 0-1 {Black wins by adjudication}
+Started game 665 of 6000 (pvs vs without)
+Finished game 664 (without vs pvs): 1-0 {White wins by adjudication}
+Started game 666 of 6000 (without vs pvs)
+Finished game 665 (pvs vs without): 1/2-1/2 {Draw by adjudication}
+Started game 667 of 6000 (pvs vs without)
+Finished game 666 (without vs pvs): 0-1 {Black wins by adjudication}
+Started game 668 of 6000 (without vs pvs)
+Finished game 668 (without vs pvs): 0-1 {Black mates}
+Started game 669 of 6000 (pvs vs without)
+Finished game 667 (pvs vs without): 1-0 {White mates}
+Started game 670 of 6000 (without vs pvs)
+Finished game 669 (pvs vs without): 0-1 {Black wins by adjudication}
+Started game 671 of 6000 (pvs vs without)
+Finished game 670 (without vs pvs): 1-0 {White wins by adjudication}
+Started game 672 of 6000 (without vs pvs)
+Finished game 672 (without vs pvs): 0-1 {Black wins by adjudication}
+Started game 673 of 6000 (pvs vs without)
+Finished game 671 (pvs vs without): 0-1 {Black mates}
+Started game 674 of 6000 (without vs pvs)
+Finished game 673 (pvs vs without): 0-1 {Black mates}
+Started game 675 of 6000 (pvs vs without)
+Finished game 675 (pvs vs without): 1-0 {White mates}
+Started game 676 of 6000 (without vs pvs)
+Finished game 674 (without vs pvs): 0-1 {Black wins by adjudication}
+Started game 677 of 6000 (pvs vs without)
+Finished game 676 (without vs pvs): 0-1 {Black wins by adjudication}
+Started game 678 of 6000 (without vs pvs)
+Finished game 678 (without vs pvs): 0-1 {Black wins by adjudication}
+Started game 679 of 6000 (pvs vs without)
+Finished game 677 (pvs vs without): 0-1 {Black mates}
+Started game 680 of 6000 (without vs pvs)
+Finished game 679 (pvs vs without): 1-0 {White wins by adjudication}
+Started game 681 of 6000 (pvs vs without)
+Finished game 681 (pvs vs without): 0-1 {Black mates}
+Started game 682 of 6000 (without vs pvs)
+Finished game 680 (without vs pvs): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 683 of 6000 (pvs vs without)
+Finished game 682 (without vs pvs): 1-0 {White wins by adjudication}
+Started game 684 of 6000 (without vs pvs)
+Finished game 683 (pvs vs without): 0-1 {Black wins by adjudication}
+Started game 685 of 6000 (pvs vs without)
+Finished game 685 (pvs vs without): 1/2-1/2 {Draw by stalemate}
+Started game 686 of 6000 (without vs pvs)
+Finished game 684 (without vs pvs): 1-0 {White wins by adjudication}
+Started game 687 of 6000 (pvs vs without)
+Finished game 686 (without vs pvs): 0-1 {Black mates}
+Started game 688 of 6000 (without vs pvs)
+Finished game 687 (pvs vs without): 1-0 {White wins by adjudication}
+Started game 689 of 6000 (pvs vs without)
+Finished game 688 (without vs pvs): 0-1 {Black wins by adjudication}
+Started game 690 of 6000 (without vs pvs)
+Finished game 689 (pvs vs without): 1-0 {White mates}
+Started game 691 of 6000 (pvs vs without)
+Finished game 690 (without vs pvs): 0-1 {Black mates}
+Started game 692 of 6000 (without vs pvs)
+Finished game 691 (pvs vs without): 0-1 {Black mates}
+Started game 693 of 6000 (pvs vs without)
+Finished game 692 (without vs pvs): 0-1 {Black mates}
+Started game 694 of 6000 (without vs pvs)
+Finished game 693 (pvs vs without): 1-0 {White wins by adjudication}
+Started game 695 of 6000 (pvs vs without)
+Finished game 694 (without vs pvs): 1-0 {White mates}
+Started game 696 of 6000 (without vs pvs)
+Finished game 695 (pvs vs without): 0-1 {Black mates}
+Started game 697 of 6000 (pvs vs without)
+Finished game 696 (without vs pvs): 1-0 {White mates}
+Started game 698 of 6000 (without vs pvs)
+Finished game 697 (pvs vs without): 0-1 {Black wins by adjudication}
+Started game 699 of 6000 (pvs vs without)
+Finished game 698 (without vs pvs): 1/2-1/2 {Draw by insufficient mating material}
+Started game 700 of 6000 (without vs pvs)
+Finished game 699 (pvs vs without): 1/2-1/2 {Draw by insufficient mating material}
+Started game 701 of 6000 (pvs vs without)
+Finished game 700 (without vs pvs): 0-1 {Black wins by adjudication}
+--------------------------------------------------
+Results of pvs vs without (20000 nodes, NULL, 16MB, openings.epd):
+Elo: 41.89 +/- 24.09, nElo: 45.27 +/- 25.74
+LOS: 99.97 %, DrawRatio: 40.29 %, PairsRatio: 1.68
+Games: 700, Wins: 344, Losses: 260, Draws: 96, Points: 392.0 (56.00 %)
+Ptnml(0-2): [52, 26, 141, 48, 83], WL/DD Ratio: 11.82
+LLR: 2.28 (77.6%) (-2.94, 2.94) [0.00, 10.00]
+--------------------------------------------------
+Started game 702 of 6000 (without vs pvs)
+Finished game 702 (without vs pvs): 0-1 {Black wins by adjudication}
+Started game 703 of 6000 (pvs vs without)
+Finished game 701 (pvs vs without): 1-0 {White mates}
+Started game 704 of 6000 (without vs pvs)
+Finished game 703 (pvs vs without): 0-1 {Black wins by adjudication}
+Started game 705 of 6000 (pvs vs without)
+Finished game 704 (without vs pvs): 0-1 {Black wins by adjudication}
+Started game 706 of 6000 (without vs pvs)
+Finished game 705 (pvs vs without): 0-1 {Black wins by adjudication}
+Started game 707 of 6000 (pvs vs without)
+Finished game 706 (without vs pvs): 0-1 {Black wins by adjudication}
+Started game 708 of 6000 (without vs pvs)
+Finished game 707 (pvs vs without): 0-1 {Black mates}
+Started game 709 of 6000 (pvs vs without)
+Finished game 708 (without vs pvs): 1-0 {White mates}
+Started game 710 of 6000 (without vs pvs)
+Finished game 709 (pvs vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 711 of 6000 (pvs vs without)
+Finished game 710 (without vs pvs): 0-1 {Black wins by adjudication}
+Started game 712 of 6000 (without vs pvs)
+Finished game 711 (pvs vs without): 1-0 {White mates}
+Started game 713 of 6000 (pvs vs without)
+Finished game 712 (without vs pvs): 0-1 {Black mates}
+Started game 714 of 6000 (without vs pvs)
+Finished game 714 (without vs pvs): 0-1 {Black wins by adjudication}
+Started game 715 of 6000 (pvs vs without)
+Finished game 713 (pvs vs without): 1/2-1/2 {Draw by insufficient mating material}
+Started game 716 of 6000 (without vs pvs)
+Finished game 715 (pvs vs without): 1-0 {White wins by adjudication}
+Started game 717 of 6000 (pvs vs without)
+Finished game 716 (without vs pvs): 0-1 {Black wins by adjudication}
+Started game 718 of 6000 (without vs pvs)
+Finished game 717 (pvs vs without): 1-0 {White wins by adjudication}
+Started game 719 of 6000 (pvs vs without)
+Finished game 718 (without vs pvs): 0-1 {Black wins by adjudication}
+Started game 720 of 6000 (without vs pvs)
+Finished game 720 (without vs pvs): 0-1 {Black mates}
+Started game 721 of 6000 (pvs vs without)
+Finished game 719 (pvs vs without): 0-1 {Black wins by adjudication}
+Started game 722 of 6000 (without vs pvs)
+Finished game 721 (pvs vs without): 0-1 {Black wins by adjudication}
+Started game 723 of 6000 (pvs vs without)
+Finished game 722 (without vs pvs): 1-0 {White wins by adjudication}
+Started game 724 of 6000 (without vs pvs)
+Finished game 723 (pvs vs without): 0-1 {Black mates}
+Started game 725 of 6000 (pvs vs without)
+Finished game 724 (without vs pvs): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 726 of 6000 (without vs pvs)
+Finished game 725 (pvs vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 727 of 6000 (pvs vs without)
+Finished game 726 (without vs pvs): 0-1 {Black mates}
+Started game 728 of 6000 (without vs pvs)
+Finished game 727 (pvs vs without): 0-1 {Black wins by adjudication}
+Started game 729 of 6000 (pvs vs without)
+Finished game 728 (without vs pvs): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 730 of 6000 (without vs pvs)
+Finished game 729 (pvs vs without): 0-1 {Black mates}
+Started game 731 of 6000 (pvs vs without)
+Finished game 731 (pvs vs without): 1-0 {White mates}
+Started game 732 of 6000 (without vs pvs)
+Finished game 730 (without vs pvs): 1-0 {White mates}
+Started game 733 of 6000 (pvs vs without)
+Finished game 732 (without vs pvs): 1-0 {White wins by adjudication}
+Started game 734 of 6000 (without vs pvs)
+Finished game 733 (pvs vs without): 1/2-1/2 {Draw by insufficient mating material}
+Started game 735 of 6000 (pvs vs without)
+Finished game 735 (pvs vs without): 1-0 {White mates}
+Started game 736 of 6000 (without vs pvs)
+Finished game 734 (without vs pvs): 0-1 {Black wins by adjudication}
+Started game 737 of 6000 (pvs vs without)
+Finished game 737 (pvs vs without): 1-0 {White mates}
+Started game 738 of 6000 (without vs pvs)
+Finished game 736 (without vs pvs): 0-1 {Black mates}
+Started game 739 of 6000 (pvs vs without)
+Finished game 738 (without vs pvs): 0-1 {Black wins by adjudication}
+Started game 740 of 6000 (without vs pvs)
+Finished game 739 (pvs vs without): 1-0 {White wins by adjudication}
+Started game 741 of 6000 (pvs vs without)
+Finished game 740 (without vs pvs): 0-1 {Black mates}
+Started game 742 of 6000 (without vs pvs)
+Finished game 741 (pvs vs without): 1-0 {White wins by adjudication}
+Started game 743 of 6000 (pvs vs without)
+Finished game 742 (without vs pvs): 1-0 {White wins by adjudication}
+Started game 744 of 6000 (without vs pvs)
+Finished game 744 (without vs pvs): 0-1 {Black wins by adjudication}
+Started game 745 of 6000 (pvs vs without)
+Finished game 743 (pvs vs without): 0-1 {Black mates}
+Started game 746 of 6000 (without vs pvs)
+Finished game 745 (pvs vs without): 1-0 {White mates}
+Started game 747 of 6000 (pvs vs without)
+Finished game 746 (without vs pvs): 1-0 {White mates}
+Started game 748 of 6000 (without vs pvs)
+Finished game 748 (without vs pvs): 0-1 {Black mates}
+Started game 749 of 6000 (pvs vs without)
+Finished game 747 (pvs vs without): 1-0 {White mates}
+Started game 750 of 6000 (without vs pvs)
+Finished game 749 (pvs vs without): 1-0 {White mates}
+Started game 751 of 6000 (pvs vs without)
+Finished game 750 (without vs pvs): 0-1 {Black wins by adjudication}
+Started game 752 of 6000 (without vs pvs)
+Finished game 751 (pvs vs without): 1-0 {White wins by adjudication}
+Started game 753 of 6000 (pvs vs without)
+Finished game 752 (without vs pvs): 1-0 {White mates}
+Started game 754 of 6000 (without vs pvs)
+Finished game 753 (pvs vs without): 1-0 {White wins by adjudication}
+Started game 755 of 6000 (pvs vs without)
+Finished game 754 (without vs pvs): 1-0 {White wins by adjudication}
+Started game 756 of 6000 (without vs pvs)
+Finished game 755 (pvs vs without): 1-0 {White wins by adjudication}
+Started game 757 of 6000 (pvs vs without)
+Finished game 756 (without vs pvs): 0-1 {Black wins by adjudication}
+Started game 758 of 6000 (without vs pvs)
+Finished game 757 (pvs vs without): 1-0 {White wins by adjudication}
+Started game 759 of 6000 (pvs vs without)
+Finished game 758 (without vs pvs): 1/2-1/2 {Draw by insufficient mating material}
+Started game 760 of 6000 (without vs pvs)
+Finished game 759 (pvs vs without): 1-0 {White wins by adjudication}
+Started game 761 of 6000 (pvs vs without)
+Finished game 760 (without vs pvs): 1-0 {White wins by adjudication}
+Started game 762 of 6000 (without vs pvs)
+Finished game 761 (pvs vs without): 0-1 {Black mates}
+Started game 763 of 6000 (pvs vs without)
+Finished game 762 (without vs pvs): 1/2-1/2 {Draw by fifty moves rule}
+Started game 764 of 6000 (without vs pvs)
+Finished game 763 (pvs vs without): 0-1 {Black wins by adjudication}
+Started game 765 of 6000 (pvs vs without)
+Finished game 764 (without vs pvs): 0-1 {Black wins by adjudication}
+Started game 766 of 6000 (without vs pvs)
+Finished game 765 (pvs vs without): 0-1 {Black mates}
+Started game 767 of 6000 (pvs vs without)
+Finished game 766 (without vs pvs): 0-1 {Black wins by adjudication}
+Started game 768 of 6000 (without vs pvs)
+Finished game 767 (pvs vs without): 1-0 {White wins by adjudication}
+Started game 769 of 6000 (pvs vs without)
+Finished game 769 (pvs vs without): 1-0 {White mates}
+Started game 770 of 6000 (without vs pvs)
+Finished game 768 (without vs pvs): 0-1 {Black wins by adjudication}
+Started game 771 of 6000 (pvs vs without)
+Finished game 770 (without vs pvs): 1-0 {White wins by adjudication}
+Started game 772 of 6000 (without vs pvs)
+Finished game 771 (pvs vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 773 of 6000 (pvs vs without)
+Finished game 773 (pvs vs without): 1-0 {White mates}
+Started game 774 of 6000 (without vs pvs)
+Finished game 772 (without vs pvs): 0-1 {Black mates}
+Started game 775 of 6000 (pvs vs without)
+Finished game 774 (without vs pvs): 1-0 {White mates}
+Started game 776 of 6000 (without vs pvs)
+Finished game 775 (pvs vs without): 1-0 {White mates}
+Started game 777 of 6000 (pvs vs without)
+Finished game 777 (pvs vs without): 1-0 {White mates}
+Started game 778 of 6000 (without vs pvs)
+Finished game 776 (without vs pvs): 1-0 {White mates}
+Started game 779 of 6000 (pvs vs without)
+Finished game 778 (without vs pvs): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 780 of 6000 (without vs pvs)
+Finished game 780 (without vs pvs): 0-1 {Black wins by adjudication}
+Started game 781 of 6000 (pvs vs without)
+Finished game 779 (pvs vs without): 0-1 {Black wins by adjudication}
+Started game 782 of 6000 (without vs pvs)
+Finished game 781 (pvs vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 783 of 6000 (pvs vs without)
+Finished game 783 (pvs vs without): 1-0 {White wins by adjudication}
+Started game 784 of 6000 (without vs pvs)
+Finished game 782 (without vs pvs): 1-0 {White mates}
+Started game 785 of 6000 (pvs vs without)
+Finished game 784 (without vs pvs): 1-0 {White wins by adjudication}
+Started game 786 of 6000 (without vs pvs)
+Finished game 785 (pvs vs without): 1-0 {White wins by adjudication}
+Started game 787 of 6000 (pvs vs without)
+Finished game 786 (without vs pvs): 0-1 {Black mates}
+Started game 788 of 6000 (without vs pvs)
+Finished game 788 (without vs pvs): 0-1 {Black wins by adjudication}
+Started game 789 of 6000 (pvs vs without)
+Finished game 787 (pvs vs without): 1-0 {White wins by adjudication}
+--------------------------------------------------
+Results of pvs vs without (20000 nodes, NULL, 16MB, openings.epd):
+Elo: 47.47 +/- 22.65, nElo: 51.55 +/- 24.26
+LOS: 100.00 %, DrawRatio: 40.10 %, PairsRatio: 1.78
+Games: 788, Wins: 394, Losses: 287, Draws: 107, Points: 447.5 (56.79 %)
+Ptnml(0-2): [55, 30, 158, 55, 96], WL/DD Ratio: 13.36
+LLR: 2.96 (100.4%) (-2.94, 2.94) [0.00, 10.00]
+--------------------------------------------------
+SPRT ([0.00, 10.00]) completed - H1 was accepted
+Finished match
+Total Time: 00:05:10 (hours:minutes:seconds)
+

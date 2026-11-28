@@ -1,0 +1,12 @@
+{
+  "llr": 2.95,
+  "lower": -2.94,
+  "upper": 2.94,
+  "games": 288,
+  "wins": 171,
+  "losses": 72,
+  "draws": 45,
+  "elo": "145.17",
+  "elo_error": "40.13",
+  "decision": "accept"
+}

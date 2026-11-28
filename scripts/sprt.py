@@ -38,7 +38,7 @@ def engine_args(side):
 
 
 def parse(transcript):
-    llr = re.findall(r"LLR: ([-+.\d]+) \(([-+.\d]+), ([-+.\d]+)\)", transcript)
+    llr = re.findall(r"LLR: ([-+.\d]+) (?:\([-+.\d]+%\) )?\(([-+.\d]+), ([-+.\d]+)\)", transcript)
     games = re.findall(r"Games: (\d+), Wins: (\d+), Losses: (\d+), Draws: (\d+)", transcript)
     elo = re.findall(r"Elo: ([-+.\w]+) \+/- ([-+.\w]+)", transcript)
     out = {}
@@ -65,6 +65,7 @@ def main():
     p.add_argument("--max-games", type=int, default=6000)
     p.add_argument("--concurrency", type=int, default=2)
     p.add_argument("--seed", type=int, default=20261127)
+    p.add_argument("--fixed", action="store_true", help="play max-games without a sequential stop")
     a = p.parse_args()
     folder = RESULTS / "v2" / "sprt" / a.label
     folder.mkdir(parents=True, exist_ok=True)
@@ -80,7 +81,7 @@ def main():
         else:
             plan = dict(candidate=freeze(a.candidate), baseline=freeze(a.baseline), nodes=a.nodes,
                         elo0=a.elo0, elo1=a.elo1, alpha=0.05, beta=0.05, max_games=a.max_games,
-                        seed=a.seed, opening_sha256=digest(BOOK), runner_sha256=digest(CACHE / "fastchess.exe"),
+                        seed=a.seed, fixed=a.fixed, opening_sha256=digest(BOOK), runner_sha256=digest(CACHE / "fastchess.exe"),
                         adjudication="draw after move 40 when |score| <= 10 cp for 8 moves; resign at 1000 cp for 4 moves")
             save(plan_file, plan)
         cmd = [str(CACHE / "fastchess.exe"), *engine_args(plan["candidate"]), *engine_args(plan["baseline"]),
@@ -88,7 +89,7 @@ def main():
                "-openings", f"file={BOOK}", "format=epd", "order=random",
                "-srand", str(plan["seed"]), "-repeat", "-games", "2", "-rounds", str(plan["max_games"] // 2),
                "-concurrency", str(a.concurrency),
-               "-sprt", f"elo0={plan['elo0']}", f"elo1={plan['elo1']}", "alpha=0.05", "beta=0.05", "model=normalized",
+               *([] if plan.get("fixed") else ["-sprt", f"elo0={plan['elo0']}", f"elo1={plan['elo1']}", "alpha=0.05", "beta=0.05", "model=normalized"]),
                "-draw", "movenumber=40", "movecount=8", "score=10",
                "-resign", "movecount=4", "score=1000",
                "-pgnout", "file=games.pgn", "notation=uci", "min=true",
@@ -106,5 +107,14 @@ def main():
         print(decision)
 
 
+def reparse(label):
+    folder = RESULTS / "v2" / "sprt" / label
+    save(folder / "decision.json", parse((folder / "runner.txt").read_text()))
+
+
 if __name__ == "__main__":
-    main()
+    if sys.argv[1:2] == ["--reparse"]:
+        for label in sys.argv[2:]:
+            reparse(label)
+    else:
+        main()

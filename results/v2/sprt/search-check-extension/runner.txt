@@ -1,0 +1,2886 @@
+Indexing opening suite...
+Started game 1 of 6000 (check-extension vs without)
+Started game 2 of 6000 (without vs check-extension)
+Finished game 2 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 3 of 6000 (check-extension vs without)
+Finished game 1 (check-extension vs without): 0-1 {Black mates}
+Started game 4 of 6000 (without vs check-extension)
+Finished game 4 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 5 of 6000 (check-extension vs without)
+Finished game 3 (check-extension vs without): 0-1 {Black mates}
+Started game 6 of 6000 (without vs check-extension)
+Finished game 5 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 7 of 6000 (check-extension vs without)
+Finished game 7 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 8 of 6000 (without vs check-extension)
+Finished game 6 (without vs check-extension): 1/2-1/2 {Draw by fifty moves rule}
+Started game 9 of 6000 (check-extension vs without)
+Finished game 8 (without vs check-extension): 1/2-1/2 {Draw by adjudication}
+Started game 10 of 6000 (without vs check-extension)
+Finished game 9 (check-extension vs without): 1-0 {White mates}
+Started game 11 of 6000 (check-extension vs without)
+Finished game 11 (check-extension vs without): 1/2-1/2 {Draw by fifty moves rule}
+Started game 12 of 6000 (without vs check-extension)
+Finished game 10 (without vs check-extension): 1/2-1/2 {Draw by fifty moves rule}
+Started game 13 of 6000 (check-extension vs without)
+Finished game 12 (without vs check-extension): 1/2-1/2 {Draw by adjudication}
+Started game 14 of 6000 (without vs check-extension)
+Finished game 13 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 15 of 6000 (check-extension vs without)
+Finished game 15 (check-extension vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 16 of 6000 (without vs check-extension)
+Finished game 14 (without vs check-extension): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 17 of 6000 (check-extension vs without)
+Finished game 16 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 18 of 6000 (without vs check-extension)
+Finished game 18 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 19 of 6000 (check-extension vs without)
+Finished game 17 (check-extension vs without): 1/2-1/2 {Draw by fifty moves rule}
+Started game 20 of 6000 (without vs check-extension)
+Finished game 19 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 21 of 6000 (check-extension vs without)
+Finished game 20 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 22 of 6000 (without vs check-extension)
+Finished game 21 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 23 of 6000 (check-extension vs without)
+Finished game 22 (without vs check-extension): 0-1 {Black mates}
+Started game 24 of 6000 (without vs check-extension)
+Finished game 24 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 25 of 6000 (check-extension vs without)
+Finished game 25 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 26 of 6000 (without vs check-extension)
+Finished game 23 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 27 of 6000 (check-extension vs without)
+Finished game 27 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 28 of 6000 (without vs check-extension)
+Finished game 26 (without vs check-extension): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 29 of 6000 (check-extension vs without)
+Finished game 29 (check-extension vs without): 0-1 {Black mates}
+Started game 30 of 6000 (without vs check-extension)
+Finished game 28 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 31 of 6000 (check-extension vs without)
+Finished game 31 (check-extension vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 32 of 6000 (without vs check-extension)
+Finished game 30 (without vs check-extension): 1/2-1/2 {Draw by adjudication}
+Started game 33 of 6000 (check-extension vs without)
+Finished game 32 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 34 of 6000 (without vs check-extension)
+Finished game 33 (check-extension vs without): 1-0 {White mates}
+Started game 35 of 6000 (check-extension vs without)
+Finished game 34 (without vs check-extension): 0-1 {Black mates}
+Started game 36 of 6000 (without vs check-extension)
+Finished game 36 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 37 of 6000 (check-extension vs without)
+Finished game 35 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 38 of 6000 (without vs check-extension)
+Finished game 37 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 39 of 6000 (check-extension vs without)
+Finished game 38 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 40 of 6000 (without vs check-extension)
+Finished game 39 (check-extension vs without): 1/2-1/2 {Draw by insufficient mating material}
+Started game 41 of 6000 (check-extension vs without)
+Finished game 40 (without vs check-extension): 0-1 {Black mates}
+Started game 42 of 6000 (without vs check-extension)
+Finished game 42 (without vs check-extension): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 43 of 6000 (check-extension vs without)
+Finished game 43 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 44 of 6000 (without vs check-extension)
+Finished game 41 (check-extension vs without): 1/2-1/2 {Draw by fifty moves rule}
+Started game 45 of 6000 (check-extension vs without)
+Finished game 44 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 46 of 6000 (without vs check-extension)
+Finished game 45 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 47 of 6000 (check-extension vs without)
+Finished game 47 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 48 of 6000 (without vs check-extension)
+Finished game 46 (without vs check-extension): 0-1 {Black mates}
+Started game 49 of 6000 (check-extension vs without)
+Finished game 48 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 50 of 6000 (without vs check-extension)
+Finished game 49 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 51 of 6000 (check-extension vs without)
+Finished game 50 (without vs check-extension): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 52 of 6000 (without vs check-extension)
+Finished game 51 (check-extension vs without): 1/2-1/2 {Draw by insufficient mating material}
+Started game 53 of 6000 (check-extension vs without)
+Finished game 52 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 54 of 6000 (without vs check-extension)
+Finished game 53 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 55 of 6000 (check-extension vs without)
+Finished game 54 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 56 of 6000 (without vs check-extension)
+Finished game 55 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 57 of 6000 (check-extension vs without)
+Finished game 56 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 58 of 6000 (without vs check-extension)
+Finished game 57 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 59 of 6000 (check-extension vs without)
+Finished game 59 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 60 of 6000 (without vs check-extension)
+Finished game 58 (without vs check-extension): 0-1 {Black mates}
+Started game 61 of 6000 (check-extension vs without)
+Finished game 60 (without vs check-extension): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 62 of 6000 (without vs check-extension)
+Finished game 62 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 63 of 6000 (check-extension vs without)
+Finished game 63 (check-extension vs without): 1-0 {White mates}
+Started game 64 of 6000 (without vs check-extension)
+Finished game 61 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 65 of 6000 (check-extension vs without)
+Finished game 64 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 66 of 6000 (without vs check-extension)
+Finished game 66 (without vs check-extension): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 67 of 6000 (check-extension vs without)
+Finished game 65 (check-extension vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 68 of 6000 (without vs check-extension)
+Finished game 68 (without vs check-extension): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 69 of 6000 (check-extension vs without)
+Finished game 67 (check-extension vs without): 0-1 {Black mates}
+Started game 70 of 6000 (without vs check-extension)
+Finished game 69 (check-extension vs without): 1/2-1/2 {Draw by insufficient mating material}
+Started game 71 of 6000 (check-extension vs without)
+Finished game 70 (without vs check-extension): 1/2-1/2 {Draw by insufficient mating material}
+Started game 72 of 6000 (without vs check-extension)
+Finished game 72 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 73 of 6000 (check-extension vs without)
+Finished game 71 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 74 of 6000 (without vs check-extension)
+Finished game 73 (check-extension vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 75 of 6000 (check-extension vs without)
+Finished game 74 (without vs check-extension): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 76 of 6000 (without vs check-extension)
+Finished game 75 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 77 of 6000 (check-extension vs without)
+Finished game 77 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 78 of 6000 (without vs check-extension)
+Finished game 76 (without vs check-extension): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 79 of 6000 (check-extension vs without)
+Finished game 78 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 80 of 6000 (without vs check-extension)
+Finished game 79 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 81 of 6000 (check-extension vs without)
+Finished game 81 (check-extension vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 82 of 6000 (without vs check-extension)
+Finished game 80 (without vs check-extension): 1-0 {White mates}
+Started game 83 of 6000 (check-extension vs without)
+Finished game 82 (without vs check-extension): 1-0 {White mates}
+Started game 84 of 6000 (without vs check-extension)
+Finished game 83 (check-extension vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 85 of 6000 (check-extension vs without)
+Finished game 84 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 86 of 6000 (without vs check-extension)
+Finished game 85 (check-extension vs without): 1-0 {White mates}
+Started game 87 of 6000 (check-extension vs without)
+Finished game 86 (without vs check-extension): 0-1 {Black mates}
+Started game 88 of 6000 (without vs check-extension)
+Finished game 87 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 89 of 6000 (check-extension vs without)
+Finished game 88 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 90 of 6000 (without vs check-extension)
+Finished game 89 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 91 of 6000 (check-extension vs without)
+Finished game 90 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 92 of 6000 (without vs check-extension)
+Finished game 92 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 93 of 6000 (check-extension vs without)
+Finished game 91 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 94 of 6000 (without vs check-extension)
+Finished game 93 (check-extension vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 95 of 6000 (check-extension vs without)
+Finished game 94 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 96 of 6000 (without vs check-extension)
+Finished game 95 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 97 of 6000 (check-extension vs without)
+Finished game 96 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 98 of 6000 (without vs check-extension)
+Finished game 97 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 99 of 6000 (check-extension vs without)
+Finished game 98 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 100 of 6000 (without vs check-extension)
+Finished game 99 (check-extension vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 101 of 6000 (check-extension vs without)
+Finished game 101 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 102 of 6000 (without vs check-extension)
+Finished game 100 (without vs check-extension): 1/2-1/2 {Draw by insufficient mating material}
+--------------------------------------------------
+Results of check-extension vs without (20000 nodes, NULL, 16MB, openings.epd):
+Elo: -0.00 +/- 57.49, nElo: 0.00 +/- 68.10
+LOS: 50.00 %, DrawRatio: 38.00 %, PairsRatio: 0.82
+Games: 100, Wins: 35, Losses: 35, Draws: 30, Points: 50.0 (50.00 %)
+Ptnml(0-2): [5, 12, 19, 6, 8], WL/DD Ratio: 2.17
+LLR: -0.04 (-1.4%) (-2.94, 2.94) [0.00, 10.00]
+--------------------------------------------------
+Started game 103 of 6000 (check-extension vs without)
+Finished game 103 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 104 of 6000 (without vs check-extension)
+Finished game 102 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 105 of 6000 (check-extension vs without)
+Finished game 105 (check-extension vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 106 of 6000 (without vs check-extension)
+Finished game 104 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 107 of 6000 (check-extension vs without)
+Finished game 106 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 108 of 6000 (without vs check-extension)
+Finished game 107 (check-extension vs without): 1/2-1/2 {Draw by insufficient mating material}
+Started game 109 of 6000 (check-extension vs without)
+Finished game 108 (without vs check-extension): 1/2-1/2 {Draw by fifty moves rule}
+Started game 110 of 6000 (without vs check-extension)
+Finished game 109 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 111 of 6000 (check-extension vs without)
+Finished game 111 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 112 of 6000 (without vs check-extension)
+Finished game 112 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 113 of 6000 (check-extension vs without)
+Finished game 110 (without vs check-extension): 1/2-1/2 {Draw by fifty moves rule}
+Started game 114 of 6000 (without vs check-extension)
+Finished game 114 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 115 of 6000 (check-extension vs without)
+Finished game 113 (check-extension vs without): 1/2-1/2 {Draw by fifty moves rule}
+Started game 116 of 6000 (without vs check-extension)
+Finished game 116 (without vs check-extension): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 117 of 6000 (check-extension vs without)
+Finished game 115 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 118 of 6000 (without vs check-extension)
+Finished game 117 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 119 of 6000 (check-extension vs without)
+Finished game 118 (without vs check-extension): 0-1 {Black mates}
+Started game 120 of 6000 (without vs check-extension)
+Finished game 119 (check-extension vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 121 of 6000 (check-extension vs without)
+Finished game 120 (without vs check-extension): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 122 of 6000 (without vs check-extension)
+Finished game 121 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 123 of 6000 (check-extension vs without)
+Finished game 122 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 124 of 6000 (without vs check-extension)
+Finished game 123 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 125 of 6000 (check-extension vs without)
+Finished game 124 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 126 of 6000 (without vs check-extension)
+Finished game 125 (check-extension vs without): 1-0 {White mates}
+Started game 127 of 6000 (check-extension vs without)
+Finished game 126 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 128 of 6000 (without vs check-extension)
+Finished game 128 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 129 of 6000 (check-extension vs without)
+Finished game 127 (check-extension vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 130 of 6000 (without vs check-extension)
+Finished game 129 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 131 of 6000 (check-extension vs without)
+Finished game 130 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 132 of 6000 (without vs check-extension)
+Finished game 131 (check-extension vs without): 1/2-1/2 {Draw by fifty moves rule}
+Started game 133 of 6000 (check-extension vs without)
+Finished game 132 (without vs check-extension): 0-1 {Black mates}
+Started game 134 of 6000 (without vs check-extension)
+Finished game 133 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 135 of 6000 (check-extension vs without)
+Finished game 134 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 136 of 6000 (without vs check-extension)
+Finished game 135 (check-extension vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 137 of 6000 (check-extension vs without)
+Finished game 137 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 138 of 6000 (without vs check-extension)
+Finished game 136 (without vs check-extension): 1/2-1/2 {Draw by fifty moves rule}
+Started game 139 of 6000 (check-extension vs without)
+Finished game 138 (without vs check-extension): 1/2-1/2 {Draw by fifty moves rule}
+Started game 140 of 6000 (without vs check-extension)
+Finished game 139 (check-extension vs without): 0-1 {Black mates}
+Started game 141 of 6000 (check-extension vs without)
+Finished game 140 (without vs check-extension): 0-1 {Black mates}
+Started game 142 of 6000 (without vs check-extension)
+Finished game 142 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 143 of 6000 (check-extension vs without)
+Finished game 141 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 144 of 6000 (without vs check-extension)
+Finished game 143 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 145 of 6000 (check-extension vs without)
+Finished game 145 (check-extension vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 146 of 6000 (without vs check-extension)
+Finished game 144 (without vs check-extension): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 147 of 6000 (check-extension vs without)
+Finished game 146 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 148 of 6000 (without vs check-extension)
+Finished game 148 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 149 of 6000 (check-extension vs without)
+Finished game 147 (check-extension vs without): 1/2-1/2 {Draw by fifty moves rule}
+Started game 150 of 6000 (without vs check-extension)
+Finished game 149 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 151 of 6000 (check-extension vs without)
+Finished game 150 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 152 of 6000 (without vs check-extension)
+Finished game 151 (check-extension vs without): 1/2-1/2 {Draw by adjudication}
+Started game 153 of 6000 (check-extension vs without)
+Finished game 152 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 154 of 6000 (without vs check-extension)
+Finished game 153 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 155 of 6000 (check-extension vs without)
+Finished game 154 (without vs check-extension): 1/2-1/2 {Draw by adjudication}
+Started game 156 of 6000 (without vs check-extension)
+Finished game 155 (check-extension vs without): 1/2-1/2 {Draw by fifty moves rule}
+Started game 157 of 6000 (check-extension vs without)
+Finished game 157 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 158 of 6000 (without vs check-extension)
+Finished game 156 (without vs check-extension): 1-0 {White mates}
+Started game 159 of 6000 (check-extension vs without)
+Finished game 158 (without vs check-extension): 1/2-1/2 {Draw by fifty moves rule}
+Started game 160 of 6000 (without vs check-extension)
+Finished game 159 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 161 of 6000 (check-extension vs without)
+Finished game 161 (check-extension vs without): 0-1 {Black mates}
+Started game 162 of 6000 (without vs check-extension)
+Finished game 160 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 163 of 6000 (check-extension vs without)
+Finished game 162 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 164 of 6000 (without vs check-extension)
+Finished game 163 (check-extension vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 165 of 6000 (check-extension vs without)
+Finished game 164 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 166 of 6000 (without vs check-extension)
+Finished game 165 (check-extension vs without): 1-0 {White mates}
+Started game 167 of 6000 (check-extension vs without)
+Finished game 166 (without vs check-extension): 1-0 {White mates}
+Started game 168 of 6000 (without vs check-extension)
+Finished game 167 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 169 of 6000 (check-extension vs without)
+Finished game 168 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 170 of 6000 (without vs check-extension)
+Finished game 169 (check-extension vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 171 of 6000 (check-extension vs without)
+Finished game 170 (without vs check-extension): 1-0 {White mates}
+Started game 172 of 6000 (without vs check-extension)
+Finished game 171 (check-extension vs without): 1-0 {White mates}
+Started game 173 of 6000 (check-extension vs without)
+Finished game 172 (without vs check-extension): 1-0 {White mates}
+Started game 174 of 6000 (without vs check-extension)
+Finished game 174 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 175 of 6000 (check-extension vs without)
+Finished game 173 (check-extension vs without): 1/2-1/2 {Draw by fifty moves rule}
+Started game 176 of 6000 (without vs check-extension)
+Finished game 175 (check-extension vs without): 1-0 {White mates}
+Started game 177 of 6000 (check-extension vs without)
+Finished game 176 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 178 of 6000 (without vs check-extension)
+Finished game 177 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 179 of 6000 (check-extension vs without)
+Finished game 179 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 180 of 6000 (without vs check-extension)
+Finished game 178 (without vs check-extension): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 181 of 6000 (check-extension vs without)
+Finished game 180 (without vs check-extension): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 182 of 6000 (without vs check-extension)
+Finished game 181 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 183 of 6000 (check-extension vs without)
+Finished game 183 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 184 of 6000 (without vs check-extension)
+Finished game 182 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 185 of 6000 (check-extension vs without)
+Finished game 184 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 186 of 6000 (without vs check-extension)
+Finished game 185 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 187 of 6000 (check-extension vs without)
+Finished game 186 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 188 of 6000 (without vs check-extension)
+Finished game 187 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 189 of 6000 (check-extension vs without)
+Finished game 188 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 190 of 6000 (without vs check-extension)
+Finished game 189 (check-extension vs without): 1-0 {White mates}
+Started game 191 of 6000 (check-extension vs without)
+Finished game 191 (check-extension vs without): 1-0 {White mates}
+Started game 192 of 6000 (without vs check-extension)
+Finished game 190 (without vs check-extension): 1/2-1/2 {Draw by adjudication}
+Started game 193 of 6000 (check-extension vs without)
+Finished game 192 (without vs check-extension): 0-1 {Black mates}
+Started game 194 of 6000 (without vs check-extension)
+Finished game 194 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 195 of 6000 (check-extension vs without)
+Finished game 193 (check-extension vs without): 1/2-1/2 {Draw by fifty moves rule}
+Started game 196 of 6000 (without vs check-extension)
+Finished game 196 (without vs check-extension): 0-1 {Black mates}
+Started game 197 of 6000 (check-extension vs without)
+Finished game 195 (check-extension vs without): 1-0 {White mates}
+Started game 198 of 6000 (without vs check-extension)
+Finished game 198 (without vs check-extension): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 199 of 6000 (check-extension vs without)
+Finished game 197 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 200 of 6000 (without vs check-extension)
+Finished game 200 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 201 of 6000 (check-extension vs without)
+Finished game 199 (check-extension vs without): 1/2-1/2 {Draw by 3-fold repetition}
+--------------------------------------------------
+Results of check-extension vs without (20000 nodes, NULL, 16MB, openings.epd):
+Elo: 40.13 +/- 39.78, nElo: 49.24 +/- 48.15
+LOS: 97.75 %, DrawRatio: 35.00 %, PairsRatio: 1.41
+Games: 200, Wins: 82, Losses: 59, Draws: 59, Points: 111.5 (55.75 %)
+Ptnml(0-2): [6, 21, 35, 20, 18], WL/DD Ratio: 2.89
+LLR: 0.73 (24.8%) (-2.94, 2.94) [0.00, 10.00]
+--------------------------------------------------
+Started game 202 of 6000 (without vs check-extension)
+Finished game 201 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 203 of 6000 (check-extension vs without)
+Finished game 203 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 204 of 6000 (without vs check-extension)
+Finished game 202 (without vs check-extension): 1-0 {White mates}
+Started game 205 of 6000 (check-extension vs without)
+Finished game 204 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 206 of 6000 (without vs check-extension)
+Finished game 205 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 207 of 6000 (check-extension vs without)
+Finished game 207 (check-extension vs without): 1-0 {White mates}
+Started game 208 of 6000 (without vs check-extension)
+Finished game 206 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 209 of 6000 (check-extension vs without)
+Finished game 208 (without vs check-extension): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 210 of 6000 (without vs check-extension)
+Finished game 209 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 211 of 6000 (check-extension vs without)
+Finished game 210 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 212 of 6000 (without vs check-extension)
+Finished game 211 (check-extension vs without): 1/2-1/2 {Draw by adjudication}
+Started game 213 of 6000 (check-extension vs without)
+Finished game 212 (without vs check-extension): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 214 of 6000 (without vs check-extension)
+Finished game 213 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 215 of 6000 (check-extension vs without)
+Finished game 214 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 216 of 6000 (without vs check-extension)
+Finished game 215 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 217 of 6000 (check-extension vs without)
+Finished game 216 (without vs check-extension): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 218 of 6000 (without vs check-extension)
+Finished game 217 (check-extension vs without): 1/2-1/2 {Draw by insufficient mating material}
+Started game 219 of 6000 (check-extension vs without)
+Finished game 218 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 220 of 6000 (without vs check-extension)
+Finished game 220 (without vs check-extension): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 221 of 6000 (check-extension vs without)
+Finished game 219 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 222 of 6000 (without vs check-extension)
+Finished game 221 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 223 of 6000 (check-extension vs without)
+Finished game 222 (without vs check-extension): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 224 of 6000 (without vs check-extension)
+Finished game 223 (check-extension vs without): 1-0 {White mates}
+Started game 225 of 6000 (check-extension vs without)
+Finished game 225 (check-extension vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 226 of 6000 (without vs check-extension)
+Finished game 224 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 227 of 6000 (check-extension vs without)
+Finished game 226 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 228 of 6000 (without vs check-extension)
+Finished game 228 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 229 of 6000 (check-extension vs without)
+Finished game 227 (check-extension vs without): 1/2-1/2 {Draw by adjudication}
+Started game 230 of 6000 (without vs check-extension)
+Finished game 229 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 231 of 6000 (check-extension vs without)
+Finished game 230 (without vs check-extension): 1-0 {White mates}
+Started game 232 of 6000 (without vs check-extension)
+Finished game 231 (check-extension vs without): 1-0 {White mates}
+Started game 233 of 6000 (check-extension vs without)
+Finished game 233 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 234 of 6000 (without vs check-extension)
+Finished game 232 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 235 of 6000 (check-extension vs without)
+Finished game 235 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 236 of 6000 (without vs check-extension)
+Finished game 234 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 237 of 6000 (check-extension vs without)
+Finished game 237 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 238 of 6000 (without vs check-extension)
+Finished game 236 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 239 of 6000 (check-extension vs without)
+Finished game 238 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 240 of 6000 (without vs check-extension)
+Finished game 239 (check-extension vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 241 of 6000 (check-extension vs without)
+Finished game 241 (check-extension vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 242 of 6000 (without vs check-extension)
+Finished game 240 (without vs check-extension): 1-0 {White mates}
+Started game 243 of 6000 (check-extension vs without)
+Finished game 242 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 244 of 6000 (without vs check-extension)
+Finished game 244 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 245 of 6000 (check-extension vs without)
+Finished game 243 (check-extension vs without): 1-0 {White mates}
+Started game 246 of 6000 (without vs check-extension)
+Finished game 246 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 247 of 6000 (check-extension vs without)
+Finished game 245 (check-extension vs without): 1/2-1/2 {Draw by fifty moves rule}
+Started game 248 of 6000 (without vs check-extension)
+Finished game 247 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 249 of 6000 (check-extension vs without)
+Finished game 248 (without vs check-extension): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 250 of 6000 (without vs check-extension)
+Finished game 249 (check-extension vs without): 1-0 {White mates}
+Started game 251 of 6000 (check-extension vs without)
+Finished game 250 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 252 of 6000 (without vs check-extension)
+Finished game 251 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 253 of 6000 (check-extension vs without)
+Finished game 253 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 254 of 6000 (without vs check-extension)
+Finished game 252 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 255 of 6000 (check-extension vs without)
+Finished game 255 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 256 of 6000 (without vs check-extension)
+Finished game 254 (without vs check-extension): 0-1 {Black mates}
+Started game 257 of 6000 (check-extension vs without)
+Finished game 257 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 258 of 6000 (without vs check-extension)
+Finished game 256 (without vs check-extension): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 259 of 6000 (check-extension vs without)
+Finished game 258 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 260 of 6000 (without vs check-extension)
+Finished game 260 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 261 of 6000 (check-extension vs without)
+Finished game 259 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 262 of 6000 (without vs check-extension)
+Finished game 262 (without vs check-extension): 0-1 {Black mates}
+Started game 263 of 6000 (check-extension vs without)
+Finished game 261 (check-extension vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 264 of 6000 (without vs check-extension)
+Finished game 263 (check-extension vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 265 of 6000 (check-extension vs without)
+Finished game 264 (without vs check-extension): 0-1 {Black mates}
+Started game 266 of 6000 (without vs check-extension)
+Finished game 265 (check-extension vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 267 of 6000 (check-extension vs without)
+Finished game 266 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 268 of 6000 (without vs check-extension)
+Finished game 267 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 269 of 6000 (check-extension vs without)
+Finished game 269 (check-extension vs without): 1/2-1/2 {Draw by insufficient mating material}
+Started game 270 of 6000 (without vs check-extension)
+Finished game 268 (without vs check-extension): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 271 of 6000 (check-extension vs without)
+Finished game 270 (without vs check-extension): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 272 of 6000 (without vs check-extension)
+Finished game 271 (check-extension vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 273 of 6000 (check-extension vs without)
+Finished game 273 (check-extension vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 274 of 6000 (without vs check-extension)
+Finished game 274 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 275 of 6000 (check-extension vs without)
+Finished game 272 (without vs check-extension): 1/2-1/2 {Draw by fifty moves rule}
+Started game 276 of 6000 (without vs check-extension)
+Finished game 275 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 277 of 6000 (check-extension vs without)
+Finished game 276 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 278 of 6000 (without vs check-extension)
+Finished game 277 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 279 of 6000 (check-extension vs without)
+Finished game 278 (without vs check-extension): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 280 of 6000 (without vs check-extension)
+Finished game 279 (check-extension vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 281 of 6000 (check-extension vs without)
+Finished game 280 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 282 of 6000 (without vs check-extension)
+Finished game 281 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 283 of 6000 (check-extension vs without)
+Finished game 282 (without vs check-extension): 0-1 {Black mates}
+Started game 284 of 6000 (without vs check-extension)
+Finished game 284 (without vs check-extension): 0-1 {Black mates}
+Started game 285 of 6000 (check-extension vs without)
+Finished game 283 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 286 of 6000 (without vs check-extension)
+Finished game 285 (check-extension vs without): 0-1 {Black mates}
+Started game 287 of 6000 (check-extension vs without)
+Finished game 286 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 288 of 6000 (without vs check-extension)
+Finished game 287 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 289 of 6000 (check-extension vs without)
+Finished game 288 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 290 of 6000 (without vs check-extension)
+Finished game 289 (check-extension vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 291 of 6000 (check-extension vs without)
+Finished game 290 (without vs check-extension): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 292 of 6000 (without vs check-extension)
+Finished game 292 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 293 of 6000 (check-extension vs without)
+Finished game 291 (check-extension vs without): 1/2-1/2 {Draw by fifty moves rule}
+Started game 294 of 6000 (without vs check-extension)
+Finished game 293 (check-extension vs without): 0-1 {Black mates}
+Started game 295 of 6000 (check-extension vs without)
+Finished game 294 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 296 of 6000 (without vs check-extension)
+Finished game 295 (check-extension vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 297 of 6000 (check-extension vs without)
+Finished game 296 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 298 of 6000 (without vs check-extension)
+Finished game 298 (without vs check-extension): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 299 of 6000 (check-extension vs without)
+Finished game 297 (check-extension vs without): 1/2-1/2 {Draw by fifty moves rule}
+Started game 300 of 6000 (without vs check-extension)
+Finished game 299 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 301 of 6000 (check-extension vs without)
+Finished game 300 (without vs check-extension): 1/2-1/2 {Draw by insufficient mating material}
+--------------------------------------------------
+Results of check-extension vs without (20000 nodes, NULL, 16MB, openings.epd):
+Elo: 22.03 +/- 32.37, nElo: 26.91 +/- 39.32
+LOS: 91.01 %, DrawRatio: 34.67 %, PairsRatio: 1.18
+Games: 300, Wins: 114, Losses: 95, Draws: 91, Points: 159.5 (53.17 %)
+Ptnml(0-2): [12, 33, 52, 30, 23], WL/DD Ratio: 2.71
+LLR: 0.55 (18.5%) (-2.94, 2.94) [0.00, 10.00]
+--------------------------------------------------
+Started game 302 of 6000 (without vs check-extension)
+Finished game 301 (check-extension vs without): 1-0 {White mates}
+Started game 303 of 6000 (check-extension vs without)
+Finished game 302 (without vs check-extension): 0-1 {Black mates}
+Started game 304 of 6000 (without vs check-extension)
+Finished game 303 (check-extension vs without): 1/2-1/2 {Draw by insufficient mating material}
+Started game 305 of 6000 (check-extension vs without)
+Finished game 304 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 306 of 6000 (without vs check-extension)
+Finished game 305 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 307 of 6000 (check-extension vs without)
+Finished game 306 (without vs check-extension): 1-0 {White mates}
+Started game 308 of 6000 (without vs check-extension)
+Finished game 307 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 309 of 6000 (check-extension vs without)
+Finished game 309 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 310 of 6000 (without vs check-extension)
+Finished game 308 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 311 of 6000 (check-extension vs without)
+Finished game 311 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 312 of 6000 (without vs check-extension)
+Finished game 310 (without vs check-extension): 0-1 {Black mates}
+Started game 313 of 6000 (check-extension vs without)
+Finished game 312 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 314 of 6000 (without vs check-extension)
+Finished game 314 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 315 of 6000 (check-extension vs without)
+Finished game 313 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 316 of 6000 (without vs check-extension)
+Finished game 315 (check-extension vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 317 of 6000 (check-extension vs without)
+Finished game 316 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 318 of 6000 (without vs check-extension)
+Finished game 317 (check-extension vs without): 1/2-1/2 {Draw by adjudication}
+Started game 319 of 6000 (check-extension vs without)
+Finished game 318 (without vs check-extension): 1-0 {White mates}
+Started game 320 of 6000 (without vs check-extension)
+Finished game 319 (check-extension vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 321 of 6000 (check-extension vs without)
+Finished game 320 (without vs check-extension): 1-0 {White mates}
+Started game 322 of 6000 (without vs check-extension)
+Finished game 322 (without vs check-extension): 1-0 {White mates}
+Started game 323 of 6000 (check-extension vs without)
+Finished game 323 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 324 of 6000 (without vs check-extension)
+Finished game 321 (check-extension vs without): 1/2-1/2 {Draw by fifty moves rule}
+Started game 325 of 6000 (check-extension vs without)
+Finished game 325 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 326 of 6000 (without vs check-extension)
+Finished game 324 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 327 of 6000 (check-extension vs without)
+Finished game 327 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 328 of 6000 (without vs check-extension)
+Finished game 326 (without vs check-extension): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 329 of 6000 (check-extension vs without)
+Finished game 328 (without vs check-extension): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 330 of 6000 (without vs check-extension)
+Finished game 329 (check-extension vs without): 1/2-1/2 {Draw by insufficient mating material}
+Started game 331 of 6000 (check-extension vs without)
+Finished game 330 (without vs check-extension): 1/2-1/2 {Draw by fifty moves rule}
+Started game 332 of 6000 (without vs check-extension)
+Finished game 332 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 333 of 6000 (check-extension vs without)
+Finished game 331 (check-extension vs without): 1/2-1/2 {Draw by fifty moves rule}
+Started game 334 of 6000 (without vs check-extension)
+Finished game 333 (check-extension vs without): 0-1 {Black mates}
+Started game 335 of 6000 (check-extension vs without)
+Finished game 334 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 336 of 6000 (without vs check-extension)
+Finished game 335 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 337 of 6000 (check-extension vs without)
+Finished game 336 (without vs check-extension): 1/2-1/2 {Draw by insufficient mating material}
+Started game 338 of 6000 (without vs check-extension)
+Finished game 337 (check-extension vs without): 1-0 {White mates}
+Started game 339 of 6000 (check-extension vs without)
+Finished game 339 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 340 of 6000 (without vs check-extension)
+Finished game 338 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 341 of 6000 (check-extension vs without)
+Finished game 340 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 342 of 6000 (without vs check-extension)
+Finished game 341 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 343 of 6000 (check-extension vs without)
+Finished game 342 (without vs check-extension): 1-0 {White mates}
+Started game 344 of 6000 (without vs check-extension)
+Finished game 343 (check-extension vs without): 0-1 {Black mates}
+Started game 345 of 6000 (check-extension vs without)
+Finished game 345 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 346 of 6000 (without vs check-extension)
+Finished game 344 (without vs check-extension): 1/2-1/2 {Draw by adjudication}
+Started game 347 of 6000 (check-extension vs without)
+Finished game 346 (without vs check-extension): 1-0 {White mates}
+Started game 348 of 6000 (without vs check-extension)
+Finished game 347 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 349 of 6000 (check-extension vs without)
+Finished game 348 (without vs check-extension): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 350 of 6000 (without vs check-extension)
+Finished game 350 (without vs check-extension): 0-1 {Black mates}
+Started game 351 of 6000 (check-extension vs without)
+Finished game 349 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 352 of 6000 (without vs check-extension)
+Finished game 351 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 353 of 6000 (check-extension vs without)
+Finished game 353 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 354 of 6000 (without vs check-extension)
+Finished game 352 (without vs check-extension): 1/2-1/2 {Draw by insufficient mating material}
+Started game 355 of 6000 (check-extension vs without)
+Finished game 354 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 356 of 6000 (without vs check-extension)
+Finished game 355 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 357 of 6000 (check-extension vs without)
+Finished game 356 (without vs check-extension): 1/2-1/2 {Draw by insufficient mating material}
+Started game 358 of 6000 (without vs check-extension)
+Finished game 357 (check-extension vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 359 of 6000 (check-extension vs without)
+Finished game 358 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 360 of 6000 (without vs check-extension)
+Finished game 360 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 361 of 6000 (check-extension vs without)
+Finished game 359 (check-extension vs without): 1/2-1/2 {Draw by insufficient mating material}
+Started game 362 of 6000 (without vs check-extension)
+Finished game 361 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 363 of 6000 (check-extension vs without)
+Finished game 362 (without vs check-extension): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 364 of 6000 (without vs check-extension)
+Finished game 363 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 365 of 6000 (check-extension vs without)
+Finished game 364 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 366 of 6000 (without vs check-extension)
+Finished game 365 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 367 of 6000 (check-extension vs without)
+Finished game 366 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 368 of 6000 (without vs check-extension)
+Finished game 367 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 369 of 6000 (check-extension vs without)
+Finished game 369 (check-extension vs without): 1-0 {White mates}
+Started game 370 of 6000 (without vs check-extension)
+Finished game 368 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 371 of 6000 (check-extension vs without)
+Finished game 371 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 372 of 6000 (without vs check-extension)
+Finished game 370 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 373 of 6000 (check-extension vs without)
+Finished game 372 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 374 of 6000 (without vs check-extension)
+Finished game 373 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 375 of 6000 (check-extension vs without)
+Finished game 375 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 376 of 6000 (without vs check-extension)
+Finished game 374 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 377 of 6000 (check-extension vs without)
+Finished game 377 (check-extension vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 378 of 6000 (without vs check-extension)
+Finished game 376 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 379 of 6000 (check-extension vs without)
+Finished game 378 (without vs check-extension): 0-1 {Black mates}
+Started game 380 of 6000 (without vs check-extension)
+Finished game 379 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 381 of 6000 (check-extension vs without)
+Finished game 380 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 382 of 6000 (without vs check-extension)
+Finished game 381 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 383 of 6000 (check-extension vs without)
+Finished game 383 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 384 of 6000 (without vs check-extension)
+Finished game 384 (without vs check-extension): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 385 of 6000 (check-extension vs without)
+Finished game 382 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 386 of 6000 (without vs check-extension)
+Finished game 385 (check-extension vs without): 0-1 {Black mates}
+Started game 387 of 6000 (check-extension vs without)
+Finished game 387 (check-extension vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 388 of 6000 (without vs check-extension)
+Finished game 386 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 389 of 6000 (check-extension vs without)
+Finished game 388 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 390 of 6000 (without vs check-extension)
+Finished game 389 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 391 of 6000 (check-extension vs without)
+Finished game 390 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 392 of 6000 (without vs check-extension)
+Finished game 391 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 393 of 6000 (check-extension vs without)
+Finished game 392 (without vs check-extension): 1/2-1/2 {Draw by insufficient mating material}
+Started game 394 of 6000 (without vs check-extension)
+Finished game 393 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 395 of 6000 (check-extension vs without)
+Finished game 394 (without vs check-extension): 0-1 {Black mates}
+Started game 396 of 6000 (without vs check-extension)
+Finished game 395 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 397 of 6000 (check-extension vs without)
+Finished game 396 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 398 of 6000 (without vs check-extension)
+Finished game 397 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 399 of 6000 (check-extension vs without)
+Finished game 398 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 400 of 6000 (without vs check-extension)
+Finished game 399 (check-extension vs without): 0-1 {Black mates}
+Started game 401 of 6000 (check-extension vs without)
+Finished game 400 (without vs check-extension): 0-1 {Black wins by adjudication}
+--------------------------------------------------
+Results of check-extension vs without (20000 nodes, NULL, 16MB, openings.epd):
+Elo: 16.52 +/- 28.47, nElo: 19.82 +/- 34.05
+LOS: 87.31 %, DrawRatio: 34.00 %, PairsRatio: 1.10
+Games: 400, Wins: 153, Losses: 134, Draws: 113, Points: 209.5 (52.38 %)
+Ptnml(0-2): [18, 45, 68, 38, 31], WL/DD Ratio: 3.53
+LLR: 0.49 (16.7%) (-2.94, 2.94) [0.00, 10.00]
+--------------------------------------------------
+Started game 402 of 6000 (without vs check-extension)
+Finished game 401 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 403 of 6000 (check-extension vs without)
+Finished game 402 (without vs check-extension): 0-1 {Black mates}
+Started game 404 of 6000 (without vs check-extension)
+Finished game 403 (check-extension vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 405 of 6000 (check-extension vs without)
+Finished game 404 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 406 of 6000 (without vs check-extension)
+Finished game 405 (check-extension vs without): 1/2-1/2 {Draw by insufficient mating material}
+Started game 407 of 6000 (check-extension vs without)
+Finished game 406 (without vs check-extension): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 408 of 6000 (without vs check-extension)
+Finished game 407 (check-extension vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 409 of 6000 (check-extension vs without)
+Finished game 409 (check-extension vs without): 1-0 {White mates}
+Started game 410 of 6000 (without vs check-extension)
+Finished game 408 (without vs check-extension): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 411 of 6000 (check-extension vs without)
+Finished game 410 (without vs check-extension): 0-1 {Black mates}
+Started game 412 of 6000 (without vs check-extension)
+Finished game 411 (check-extension vs without): 1/2-1/2 {Draw by fifty moves rule}
+Started game 413 of 6000 (check-extension vs without)
+Finished game 412 (without vs check-extension): 0-1 {Black mates}
+Started game 414 of 6000 (without vs check-extension)
+Finished game 414 (without vs check-extension): 0-1 {Black mates}
+Started game 415 of 6000 (check-extension vs without)
+Finished game 413 (check-extension vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 416 of 6000 (without vs check-extension)
+Finished game 415 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 417 of 6000 (check-extension vs without)
+Finished game 416 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 418 of 6000 (without vs check-extension)
+Finished game 417 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 419 of 6000 (check-extension vs without)
+Finished game 418 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 420 of 6000 (without vs check-extension)
+Finished game 419 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 421 of 6000 (check-extension vs without)
+Finished game 420 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 422 of 6000 (without vs check-extension)
+Finished game 422 (without vs check-extension): 0-1 {Black mates}
+Started game 423 of 6000 (check-extension vs without)
+Finished game 423 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 424 of 6000 (without vs check-extension)
+Finished game 421 (check-extension vs without): 0-1 {Black mates}
+Started game 425 of 6000 (check-extension vs without)
+Finished game 424 (without vs check-extension): 0-1 {Black mates}
+Started game 426 of 6000 (without vs check-extension)
+Finished game 425 (check-extension vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 427 of 6000 (check-extension vs without)
+Finished game 426 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 428 of 6000 (without vs check-extension)
+Finished game 427 (check-extension vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 429 of 6000 (check-extension vs without)
+Finished game 428 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 430 of 6000 (without vs check-extension)
+Finished game 429 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 431 of 6000 (check-extension vs without)
+Finished game 430 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 432 of 6000 (without vs check-extension)
+Finished game 432 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 433 of 6000 (check-extension vs without)
+Finished game 431 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 434 of 6000 (without vs check-extension)
+Finished game 434 (without vs check-extension): 0-1 {Black mates}
+Started game 435 of 6000 (check-extension vs without)
+Finished game 435 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 436 of 6000 (without vs check-extension)
+Finished game 433 (check-extension vs without): 1/2-1/2 {Draw by fifty moves rule}
+Started game 437 of 6000 (check-extension vs without)
+Finished game 436 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 438 of 6000 (without vs check-extension)
+Finished game 437 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 439 of 6000 (check-extension vs without)
+Finished game 438 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 440 of 6000 (without vs check-extension)
+Finished game 439 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 441 of 6000 (check-extension vs without)
+Finished game 440 (without vs check-extension): 0-1 {Black mates}
+Started game 442 of 6000 (without vs check-extension)
+Finished game 442 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 443 of 6000 (check-extension vs without)
+Finished game 441 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 444 of 6000 (without vs check-extension)
+Finished game 444 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 445 of 6000 (check-extension vs without)
+Finished game 443 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 446 of 6000 (without vs check-extension)
+Finished game 445 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 447 of 6000 (check-extension vs without)
+Finished game 446 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 448 of 6000 (without vs check-extension)
+Finished game 447 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 449 of 6000 (check-extension vs without)
+Finished game 448 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 450 of 6000 (without vs check-extension)
+Finished game 449 (check-extension vs without): 1-0 {White mates}
+Started game 451 of 6000 (check-extension vs without)
+Finished game 451 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 452 of 6000 (without vs check-extension)
+Finished game 450 (without vs check-extension): 1/2-1/2 {Draw by fifty moves rule}
+Started game 453 of 6000 (check-extension vs without)
+Finished game 452 (without vs check-extension): 1-0 {White mates}
+Started game 454 of 6000 (without vs check-extension)
+Finished game 453 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 455 of 6000 (check-extension vs without)
+Finished game 455 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 456 of 6000 (without vs check-extension)
+Finished game 456 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 457 of 6000 (check-extension vs without)
+Finished game 454 (without vs check-extension): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 458 of 6000 (without vs check-extension)
+Finished game 458 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 459 of 6000 (check-extension vs without)
+Finished game 457 (check-extension vs without): 1/2-1/2 {Draw by insufficient mating material}
+Started game 460 of 6000 (without vs check-extension)
+Finished game 460 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 461 of 6000 (check-extension vs without)
+Finished game 459 (check-extension vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 462 of 6000 (without vs check-extension)
+Finished game 461 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 463 of 6000 (check-extension vs without)
+Finished game 462 (without vs check-extension): 1-0 {White mates}
+Started game 464 of 6000 (without vs check-extension)
+Finished game 463 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 465 of 6000 (check-extension vs without)
+Finished game 464 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 466 of 6000 (without vs check-extension)
+Finished game 465 (check-extension vs without): 1/2-1/2 {Draw by insufficient mating material}
+Started game 467 of 6000 (check-extension vs without)
+Finished game 466 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 468 of 6000 (without vs check-extension)
+Finished game 467 (check-extension vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 469 of 6000 (check-extension vs without)
+Finished game 468 (without vs check-extension): 0-1 {Black mates}
+Started game 470 of 6000 (without vs check-extension)
+Finished game 469 (check-extension vs without): 1-0 {White mates}
+Started game 471 of 6000 (check-extension vs without)
+Finished game 470 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 472 of 6000 (without vs check-extension)
+Finished game 471 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 473 of 6000 (check-extension vs without)
+Finished game 472 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 474 of 6000 (without vs check-extension)
+Finished game 473 (check-extension vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 475 of 6000 (check-extension vs without)
+Finished game 474 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 476 of 6000 (without vs check-extension)
+Finished game 475 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 477 of 6000 (check-extension vs without)
+Finished game 476 (without vs check-extension): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 478 of 6000 (without vs check-extension)
+Finished game 477 (check-extension vs without): 1/2-1/2 {Draw by insufficient mating material}
+Started game 479 of 6000 (check-extension vs without)
+Finished game 478 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 480 of 6000 (without vs check-extension)
+Finished game 479 (check-extension vs without): 1/2-1/2 {Draw by insufficient mating material}
+Started game 481 of 6000 (check-extension vs without)
+Finished game 480 (without vs check-extension): 0-1 {Black mates}
+Started game 482 of 6000 (without vs check-extension)
+Finished game 482 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 483 of 6000 (check-extension vs without)
+Finished game 481 (check-extension vs without): 1/2-1/2 {Draw by adjudication}
+Started game 484 of 6000 (without vs check-extension)
+Finished game 483 (check-extension vs without): 1-0 {White mates}
+Started game 485 of 6000 (check-extension vs without)
+Finished game 484 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 486 of 6000 (without vs check-extension)
+Finished game 485 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 487 of 6000 (check-extension vs without)
+Finished game 486 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 488 of 6000 (without vs check-extension)
+Finished game 487 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 489 of 6000 (check-extension vs without)
+Finished game 488 (without vs check-extension): 1-0 {White mates}
+Started game 490 of 6000 (without vs check-extension)
+Finished game 489 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 491 of 6000 (check-extension vs without)
+Finished game 490 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 492 of 6000 (without vs check-extension)
+Finished game 492 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 493 of 6000 (check-extension vs without)
+Finished game 491 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 494 of 6000 (without vs check-extension)
+Finished game 494 (without vs check-extension): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 495 of 6000 (check-extension vs without)
+Finished game 495 (check-extension vs without): 0-1 {Black mates}
+Started game 496 of 6000 (without vs check-extension)
+Finished game 493 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 497 of 6000 (check-extension vs without)
+Finished game 496 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 498 of 6000 (without vs check-extension)
+Finished game 497 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 499 of 6000 (check-extension vs without)
+Finished game 498 (without vs check-extension): 1-0 {White mates}
+Started game 500 of 6000 (without vs check-extension)
+Finished game 499 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 501 of 6000 (check-extension vs without)
+Finished game 500 (without vs check-extension): 1-0 {White wins by adjudication}
+--------------------------------------------------
+Results of check-extension vs without (20000 nodes, NULL, 16MB, openings.epd):
+Elo: 17.39 +/- 25.31, nElo: 20.99 +/- 30.45
+LOS: 91.16 %, DrawRatio: 35.20 %, PairsRatio: 1.16
+Games: 500, Wins: 195, Losses: 170, Draws: 135, Points: 262.5 (52.50 %)
+Ptnml(0-2): [24, 51, 88, 50, 37], WL/DD Ratio: 4.18
+LLR: 0.66 (22.5%) (-2.94, 2.94) [0.00, 10.00]
+--------------------------------------------------
+Started game 502 of 6000 (without vs check-extension)
+Finished game 501 (check-extension vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 503 of 6000 (check-extension vs without)
+Finished game 502 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 504 of 6000 (without vs check-extension)
+Finished game 503 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 505 of 6000 (check-extension vs without)
+Finished game 504 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 506 of 6000 (without vs check-extension)
+Finished game 505 (check-extension vs without): 1-0 {White mates}
+Started game 507 of 6000 (check-extension vs without)
+Finished game 507 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 508 of 6000 (without vs check-extension)
+Finished game 508 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 509 of 6000 (check-extension vs without)
+Finished game 506 (without vs check-extension): 1/2-1/2 {Draw by fifty moves rule}
+Started game 510 of 6000 (without vs check-extension)
+Finished game 510 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 511 of 6000 (check-extension vs without)
+Finished game 509 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 512 of 6000 (without vs check-extension)
+Finished game 511 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 513 of 6000 (check-extension vs without)
+Finished game 512 (without vs check-extension): 0-1 {Black mates}
+Started game 514 of 6000 (without vs check-extension)
+Finished game 513 (check-extension vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 515 of 6000 (check-extension vs without)
+Finished game 515 (check-extension vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 516 of 6000 (without vs check-extension)
+Finished game 514 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 517 of 6000 (check-extension vs without)
+Finished game 516 (without vs check-extension): 1-0 {White mates}
+Started game 518 of 6000 (without vs check-extension)
+Finished game 517 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 519 of 6000 (check-extension vs without)
+Finished game 518 (without vs check-extension): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 520 of 6000 (without vs check-extension)
+Finished game 519 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 521 of 6000 (check-extension vs without)
+Finished game 521 (check-extension vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 522 of 6000 (without vs check-extension)
+Finished game 520 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 523 of 6000 (check-extension vs without)
+Finished game 522 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 524 of 6000 (without vs check-extension)
+Finished game 523 (check-extension vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 525 of 6000 (check-extension vs without)
+Finished game 524 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 526 of 6000 (without vs check-extension)
+Finished game 525 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 527 of 6000 (check-extension vs without)
+Finished game 526 (without vs check-extension): 1-0 {White mates}
+Started game 528 of 6000 (without vs check-extension)
+Finished game 527 (check-extension vs without): 1-0 {White mates}
+Started game 529 of 6000 (check-extension vs without)
+Finished game 528 (without vs check-extension): 0-1 {Black mates}
+Started game 530 of 6000 (without vs check-extension)
+Finished game 529 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 531 of 6000 (check-extension vs without)
+Finished game 531 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 532 of 6000 (without vs check-extension)
+Finished game 530 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 533 of 6000 (check-extension vs without)
+Finished game 533 (check-extension vs without): 0-1 {Black mates}
+Started game 534 of 6000 (without vs check-extension)
+Finished game 534 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 535 of 6000 (check-extension vs without)
+Finished game 532 (without vs check-extension): 1/2-1/2 {Draw by adjudication}
+Started game 536 of 6000 (without vs check-extension)
+Finished game 536 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 537 of 6000 (check-extension vs without)
+Finished game 535 (check-extension vs without): 1/2-1/2 {Draw by fifty moves rule}
+Started game 538 of 6000 (without vs check-extension)
+Finished game 537 (check-extension vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 539 of 6000 (check-extension vs without)
+Finished game 538 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 540 of 6000 (without vs check-extension)
+Finished game 539 (check-extension vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 541 of 6000 (check-extension vs without)
+Finished game 540 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 542 of 6000 (without vs check-extension)
+Finished game 541 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 543 of 6000 (check-extension vs without)
+Finished game 542 (without vs check-extension): 1/2-1/2 {Draw by insufficient mating material}
+Started game 544 of 6000 (without vs check-extension)
+Finished game 543 (check-extension vs without): 1-0 {White mates}
+Started game 545 of 6000 (check-extension vs without)
+Finished game 544 (without vs check-extension): 1/2-1/2 {Draw by insufficient mating material}
+Started game 546 of 6000 (without vs check-extension)
+Finished game 545 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 547 of 6000 (check-extension vs without)
+Finished game 546 (without vs check-extension): 1/2-1/2 {Draw by insufficient mating material}
+Started game 548 of 6000 (without vs check-extension)
+Finished game 547 (check-extension vs without): 1/2-1/2 {Draw by insufficient mating material}
+Started game 549 of 6000 (check-extension vs without)
+Finished game 548 (without vs check-extension): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 550 of 6000 (without vs check-extension)
+Finished game 549 (check-extension vs without): 0-1 {Black mates}
+Started game 551 of 6000 (check-extension vs without)
+Finished game 550 (without vs check-extension): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 552 of 6000 (without vs check-extension)
+Finished game 551 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 553 of 6000 (check-extension vs without)
+Finished game 552 (without vs check-extension): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 554 of 6000 (without vs check-extension)
+Finished game 554 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 555 of 6000 (check-extension vs without)
+Finished game 553 (check-extension vs without): 1/2-1/2 {Draw by fifty moves rule}
+Started game 556 of 6000 (without vs check-extension)
+Finished game 555 (check-extension vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 557 of 6000 (check-extension vs without)
+Finished game 557 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 558 of 6000 (without vs check-extension)
+Finished game 558 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 559 of 6000 (check-extension vs without)
+Finished game 556 (without vs check-extension): 1/2-1/2 {Draw by fifty moves rule}
+Started game 560 of 6000 (without vs check-extension)
+Finished game 560 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 561 of 6000 (check-extension vs without)
+Finished game 559 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 562 of 6000 (without vs check-extension)
+Finished game 561 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 563 of 6000 (check-extension vs without)
+Finished game 562 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 564 of 6000 (without vs check-extension)
+Finished game 564 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 565 of 6000 (check-extension vs without)
+Finished game 563 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 566 of 6000 (without vs check-extension)
+Finished game 565 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 567 of 6000 (check-extension vs without)
+Finished game 566 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 568 of 6000 (without vs check-extension)
+Finished game 568 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 569 of 6000 (check-extension vs without)
+Finished game 567 (check-extension vs without): 1-0 {White mates}
+Started game 570 of 6000 (without vs check-extension)
+Finished game 569 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 571 of 6000 (check-extension vs without)
+Finished game 570 (without vs check-extension): 1/2-1/2 {Draw by insufficient mating material}
+Started game 572 of 6000 (without vs check-extension)
+Finished game 571 (check-extension vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 573 of 6000 (check-extension vs without)
+Finished game 572 (without vs check-extension): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 574 of 6000 (without vs check-extension)
+Finished game 573 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 575 of 6000 (check-extension vs without)
+Finished game 574 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 576 of 6000 (without vs check-extension)
+Finished game 575 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 577 of 6000 (check-extension vs without)
+Finished game 577 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 578 of 6000 (without vs check-extension)
+Finished game 578 (without vs check-extension): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 579 of 6000 (check-extension vs without)
+Finished game 576 (without vs check-extension): 1-0 {White mates}
+Started game 580 of 6000 (without vs check-extension)
+Finished game 579 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 581 of 6000 (check-extension vs without)
+Finished game 580 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 582 of 6000 (without vs check-extension)
+Finished game 581 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 583 of 6000 (check-extension vs without)
+Finished game 582 (without vs check-extension): 1/2-1/2 {Draw by adjudication}
+Started game 584 of 6000 (without vs check-extension)
+Finished game 584 (without vs check-extension): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 585 of 6000 (check-extension vs without)
+Finished game 583 (check-extension vs without): 1/2-1/2 {Draw by adjudication}
+Started game 586 of 6000 (without vs check-extension)
+Finished game 585 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 587 of 6000 (check-extension vs without)
+Finished game 586 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 588 of 6000 (without vs check-extension)
+Finished game 588 (without vs check-extension): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 589 of 6000 (check-extension vs without)
+Finished game 587 (check-extension vs without): 1/2-1/2 {Draw by fifty moves rule}
+Started game 590 of 6000 (without vs check-extension)
+Finished game 590 (without vs check-extension): 0-1 {Black mates}
+Started game 591 of 6000 (check-extension vs without)
+Finished game 589 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 592 of 6000 (without vs check-extension)
+Finished game 591 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 593 of 6000 (check-extension vs without)
+Finished game 592 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 594 of 6000 (without vs check-extension)
+Finished game 594 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 595 of 6000 (check-extension vs without)
+Finished game 593 (check-extension vs without): 1/2-1/2 {Draw by insufficient mating material}
+Started game 596 of 6000 (without vs check-extension)
+Finished game 595 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 597 of 6000 (check-extension vs without)
+Finished game 596 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 598 of 6000 (without vs check-extension)
+Finished game 597 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 599 of 6000 (check-extension vs without)
+Finished game 598 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 600 of 6000 (without vs check-extension)
+Finished game 599 (check-extension vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 601 of 6000 (check-extension vs without)
+Finished game 600 (without vs check-extension): 0-1 {Black mates}
+--------------------------------------------------
+Results of check-extension vs without (20000 nodes, NULL, 16MB, openings.epd):
+Elo: 15.65 +/- 23.25, nElo: 18.76 +/- 27.80
+LOS: 90.71 %, DrawRatio: 34.33 %, PairsRatio: 1.12
+Games: 600, Wins: 230, Losses: 203, Draws: 167, Points: 313.5 (52.25 %)
+Ptnml(0-2): [29, 64, 103, 59, 45], WL/DD Ratio: 3.68
+LLR: 0.68 (23.2%) (-2.94, 2.94) [0.00, 10.00]
+--------------------------------------------------
+Started game 602 of 6000 (without vs check-extension)
+Finished game 602 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 603 of 6000 (check-extension vs without)
+Finished game 601 (check-extension vs without): 1/2-1/2 {Draw by insufficient mating material}
+Started game 604 of 6000 (without vs check-extension)
+Finished game 603 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 605 of 6000 (check-extension vs without)
+Finished game 604 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 606 of 6000 (without vs check-extension)
+Finished game 606 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 607 of 6000 (check-extension vs without)
+Finished game 605 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 608 of 6000 (without vs check-extension)
+Finished game 608 (without vs check-extension): 1/2-1/2 {Draw by insufficient mating material}
+Started game 609 of 6000 (check-extension vs without)
+Finished game 607 (check-extension vs without): 1/2-1/2 {Draw by insufficient mating material}
+Started game 610 of 6000 (without vs check-extension)
+Finished game 610 (without vs check-extension): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 611 of 6000 (check-extension vs without)
+Finished game 611 (check-extension vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 612 of 6000 (without vs check-extension)
+Finished game 609 (check-extension vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 613 of 6000 (check-extension vs without)
+Finished game 613 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 614 of 6000 (without vs check-extension)
+Finished game 612 (without vs check-extension): 1/2-1/2 {Draw by insufficient mating material}
+Started game 615 of 6000 (check-extension vs without)
+Finished game 614 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 616 of 6000 (without vs check-extension)
+Finished game 615 (check-extension vs without): 1/2-1/2 {Draw by insufficient mating material}
+Started game 617 of 6000 (check-extension vs without)
+Finished game 616 (without vs check-extension): 0-1 {Black mates}
+Started game 618 of 6000 (without vs check-extension)
+Finished game 617 (check-extension vs without): 1/2-1/2 {Draw by adjudication}
+Started game 619 of 6000 (check-extension vs without)
+Finished game 618 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 620 of 6000 (without vs check-extension)
+Finished game 619 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 621 of 6000 (check-extension vs without)
+Finished game 620 (without vs check-extension): 1/2-1/2 {Draw by adjudication}
+Started game 622 of 6000 (without vs check-extension)
+Finished game 621 (check-extension vs without): 1-0 {White mates}
+Started game 623 of 6000 (check-extension vs without)
+Finished game 622 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 624 of 6000 (without vs check-extension)
+Finished game 623 (check-extension vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 625 of 6000 (check-extension vs without)
+Finished game 624 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 626 of 6000 (without vs check-extension)
+Finished game 625 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 627 of 6000 (check-extension vs without)
+Finished game 626 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 628 of 6000 (without vs check-extension)
+Finished game 628 (without vs check-extension): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 629 of 6000 (check-extension vs without)
+Finished game 627 (check-extension vs without): 1/2-1/2 {Draw by adjudication}
+Started game 630 of 6000 (without vs check-extension)
+Finished game 629 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 631 of 6000 (check-extension vs without)
+Finished game 630 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 632 of 6000 (without vs check-extension)
+Finished game 631 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 633 of 6000 (check-extension vs without)
+Finished game 632 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 634 of 6000 (without vs check-extension)
+Finished game 634 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 635 of 6000 (check-extension vs without)
+Finished game 633 (check-extension vs without): 1-0 {White mates}
+Started game 636 of 6000 (without vs check-extension)
+Finished game 636 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 637 of 6000 (check-extension vs without)
+Finished game 635 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 638 of 6000 (without vs check-extension)
+Finished game 637 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 639 of 6000 (check-extension vs without)
+Finished game 638 (without vs check-extension): 1-0 {White mates}
+Started game 640 of 6000 (without vs check-extension)
+Finished game 639 (check-extension vs without): 1-0 {White mates}
+Started game 641 of 6000 (check-extension vs without)
+Finished game 640 (without vs check-extension): 1/2-1/2 {Draw by fifty moves rule}
+Started game 642 of 6000 (without vs check-extension)
+Finished game 641 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 643 of 6000 (check-extension vs without)
+Finished game 643 (check-extension vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 644 of 6000 (without vs check-extension)
+Finished game 642 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 645 of 6000 (check-extension vs without)
+Finished game 644 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 646 of 6000 (without vs check-extension)
+Finished game 646 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 647 of 6000 (check-extension vs without)
+Finished game 645 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 648 of 6000 (without vs check-extension)
+Finished game 647 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 649 of 6000 (check-extension vs without)
+Finished game 648 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 650 of 6000 (without vs check-extension)
+Finished game 649 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 651 of 6000 (check-extension vs without)
+Finished game 650 (without vs check-extension): 0-1 {Black mates}
+Started game 652 of 6000 (without vs check-extension)
+Finished game 651 (check-extension vs without): 1/2-1/2 {Draw by insufficient mating material}
+Started game 653 of 6000 (check-extension vs without)
+Finished game 652 (without vs check-extension): 1/2-1/2 {Draw by fifty moves rule}
+Started game 654 of 6000 (without vs check-extension)
+Finished game 653 (check-extension vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 655 of 6000 (check-extension vs without)
+Finished game 654 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 656 of 6000 (without vs check-extension)
+Finished game 655 (check-extension vs without): 1-0 {White mates}
+Started game 657 of 6000 (check-extension vs without)
+Finished game 656 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 658 of 6000 (without vs check-extension)
+Finished game 657 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 659 of 6000 (check-extension vs without)
+Finished game 658 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 660 of 6000 (without vs check-extension)
+Finished game 659 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 661 of 6000 (check-extension vs without)
+Finished game 660 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 662 of 6000 (without vs check-extension)
+Finished game 661 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 663 of 6000 (check-extension vs without)
+Finished game 662 (without vs check-extension): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 664 of 6000 (without vs check-extension)
+Finished game 663 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 665 of 6000 (check-extension vs without)
+Finished game 664 (without vs check-extension): 1/2-1/2 {Draw by fifty moves rule}
+Started game 666 of 6000 (without vs check-extension)
+Finished game 665 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 667 of 6000 (check-extension vs without)
+Finished game 666 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 668 of 6000 (without vs check-extension)
+Finished game 667 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 669 of 6000 (check-extension vs without)
+Finished game 668 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 670 of 6000 (without vs check-extension)
+Finished game 669 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 671 of 6000 (check-extension vs without)
+Finished game 670 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 672 of 6000 (without vs check-extension)
+Finished game 671 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 673 of 6000 (check-extension vs without)
+Finished game 672 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 674 of 6000 (without vs check-extension)
+Finished game 673 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 675 of 6000 (check-extension vs without)
+Finished game 674 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 676 of 6000 (without vs check-extension)
+Finished game 676 (without vs check-extension): 1-0 {White mates}
+Started game 677 of 6000 (check-extension vs without)
+Finished game 675 (check-extension vs without): 1/2-1/2 {Draw by fifty moves rule}
+Started game 678 of 6000 (without vs check-extension)
+Finished game 677 (check-extension vs without): 1-0 {White mates}
+Started game 679 of 6000 (check-extension vs without)
+Finished game 678 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 680 of 6000 (without vs check-extension)
+Finished game 680 (without vs check-extension): 0-1 {Black mates}
+Started game 681 of 6000 (check-extension vs without)
+Finished game 681 (check-extension vs without): 1/2-1/2 {Draw by insufficient mating material}
+Started game 682 of 6000 (without vs check-extension)
+Finished game 679 (check-extension vs without): 1/2-1/2 {Draw by fifty moves rule}
+Started game 683 of 6000 (check-extension vs without)
+Finished game 682 (without vs check-extension): 0-1 {Black mates}
+Started game 684 of 6000 (without vs check-extension)
+Finished game 683 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 685 of 6000 (check-extension vs without)
+Finished game 684 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 686 of 6000 (without vs check-extension)
+Finished game 685 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 687 of 6000 (check-extension vs without)
+Finished game 686 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 688 of 6000 (without vs check-extension)
+Finished game 687 (check-extension vs without): 1-0 {White mates}
+Started game 689 of 6000 (check-extension vs without)
+Finished game 689 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 690 of 6000 (without vs check-extension)
+Finished game 688 (without vs check-extension): 1-0 {White mates}
+Started game 691 of 6000 (check-extension vs without)
+Finished game 690 (without vs check-extension): 1/2-1/2 {Draw by adjudication}
+Started game 692 of 6000 (without vs check-extension)
+Finished game 692 (without vs check-extension): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 693 of 6000 (check-extension vs without)
+Finished game 691 (check-extension vs without): 1-0 {White mates}
+Started game 694 of 6000 (without vs check-extension)
+Finished game 694 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 695 of 6000 (check-extension vs without)
+Finished game 693 (check-extension vs without): 1-0 {White mates}
+Started game 696 of 6000 (without vs check-extension)
+Finished game 695 (check-extension vs without): 1-0 {White mates}
+Started game 697 of 6000 (check-extension vs without)
+Finished game 696 (without vs check-extension): 0-1 {Black mates}
+Started game 698 of 6000 (without vs check-extension)
+Finished game 697 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 699 of 6000 (check-extension vs without)
+Finished game 698 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 700 of 6000 (without vs check-extension)
+Finished game 699 (check-extension vs without): 1/2-1/2 {Draw by fifty moves rule}
+Started game 701 of 6000 (check-extension vs without)
+Finished game 700 (without vs check-extension): 1-0 {White mates}
+--------------------------------------------------
+Results of check-extension vs without (20000 nodes, NULL, 16MB, openings.epd):
+Elo: 25.36 +/- 21.62, nElo: 30.33 +/- 25.74
+LOS: 98.95 %, DrawRatio: 34.86 %, PairsRatio: 1.26
+Games: 700, Wins: 279, Losses: 228, Draws: 193, Points: 375.5 (53.64 %)
+Ptnml(0-2): [32, 69, 122, 70, 57], WL/DD Ratio: 3.52
+LLR: 1.46 (49.7%) (-2.94, 2.94) [0.00, 10.00]
+--------------------------------------------------
+Started game 702 of 6000 (without vs check-extension)
+Finished game 702 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 703 of 6000 (check-extension vs without)
+Finished game 701 (check-extension vs without): 1/2-1/2 {Draw by adjudication}
+Started game 704 of 6000 (without vs check-extension)
+Finished game 703 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 705 of 6000 (check-extension vs without)
+Finished game 704 (without vs check-extension): 0-1 {Black mates}
+Started game 706 of 6000 (without vs check-extension)
+Finished game 705 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 707 of 6000 (check-extension vs without)
+Finished game 706 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 708 of 6000 (without vs check-extension)
+Finished game 707 (check-extension vs without): 1-0 {White mates}
+Started game 709 of 6000 (check-extension vs without)
+Finished game 708 (without vs check-extension): 0-1 {Black mates}
+Started game 710 of 6000 (without vs check-extension)
+Finished game 710 (without vs check-extension): 0-1 {Black mates}
+Started game 711 of 6000 (check-extension vs without)
+Finished game 709 (check-extension vs without): 0-1 {Black mates}
+Started game 712 of 6000 (without vs check-extension)
+Finished game 711 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 713 of 6000 (check-extension vs without)
+Finished game 712 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 714 of 6000 (without vs check-extension)
+Finished game 714 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 715 of 6000 (check-extension vs without)
+Finished game 713 (check-extension vs without): 1/2-1/2 {Draw by insufficient mating material}
+Started game 716 of 6000 (without vs check-extension)
+Finished game 715 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 717 of 6000 (check-extension vs without)
+Finished game 716 (without vs check-extension): 0-1 {Black mates}
+Started game 718 of 6000 (without vs check-extension)
+Finished game 718 (without vs check-extension): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 719 of 6000 (check-extension vs without)
+Finished game 717 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 720 of 6000 (without vs check-extension)
+Finished game 719 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 721 of 6000 (check-extension vs without)
+Finished game 720 (without vs check-extension): 1/2-1/2 {Draw by insufficient mating material}
+Started game 722 of 6000 (without vs check-extension)
+Finished game 721 (check-extension vs without): 1-0 {White mates}
+Started game 723 of 6000 (check-extension vs without)
+Finished game 722 (without vs check-extension): 1/2-1/2 {Draw by fifty moves rule}
+Started game 724 of 6000 (without vs check-extension)
+Finished game 723 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 725 of 6000 (check-extension vs without)
+Finished game 724 (without vs check-extension): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 726 of 6000 (without vs check-extension)
+Finished game 726 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 727 of 6000 (check-extension vs without)
+Finished game 725 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 728 of 6000 (without vs check-extension)
+Finished game 728 (without vs check-extension): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 729 of 6000 (check-extension vs without)
+Finished game 727 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 730 of 6000 (without vs check-extension)
+Finished game 730 (without vs check-extension): 1/2-1/2 {Draw by insufficient mating material}
+Started game 731 of 6000 (check-extension vs without)
+Finished game 729 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 732 of 6000 (without vs check-extension)
+Finished game 732 (without vs check-extension): 0-1 {Black mates}
+Started game 733 of 6000 (check-extension vs without)
+Finished game 731 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 734 of 6000 (without vs check-extension)
+Finished game 733 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 735 of 6000 (check-extension vs without)
+Finished game 734 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 736 of 6000 (without vs check-extension)
+Finished game 736 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 737 of 6000 (check-extension vs without)
+Finished game 735 (check-extension vs without): 1/2-1/2 {Draw by insufficient mating material}
+Started game 738 of 6000 (without vs check-extension)
+Finished game 737 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 739 of 6000 (check-extension vs without)
+Finished game 738 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 740 of 6000 (without vs check-extension)
+Finished game 740 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 741 of 6000 (check-extension vs without)
+Finished game 739 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 742 of 6000 (without vs check-extension)
+Finished game 741 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 743 of 6000 (check-extension vs without)
+Finished game 742 (without vs check-extension): 1-0 {White mates}
+Started game 744 of 6000 (without vs check-extension)
+Finished game 743 (check-extension vs without): 1/2-1/2 {Draw by adjudication}
+Started game 745 of 6000 (check-extension vs without)
+Finished game 744 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 746 of 6000 (without vs check-extension)
+Finished game 745 (check-extension vs without): 1/2-1/2 {Draw by adjudication}
+Started game 747 of 6000 (check-extension vs without)
+Finished game 746 (without vs check-extension): 0-1 {Black mates}
+Started game 748 of 6000 (without vs check-extension)
+Finished game 747 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 749 of 6000 (check-extension vs without)
+Finished game 748 (without vs check-extension): 1-0 {White mates}
+Started game 750 of 6000 (without vs check-extension)
+Finished game 750 (without vs check-extension): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 751 of 6000 (check-extension vs without)
+Finished game 749 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 752 of 6000 (without vs check-extension)
+Finished game 751 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 753 of 6000 (check-extension vs without)
+Finished game 752 (without vs check-extension): 1-0 {White mates}
+Started game 754 of 6000 (without vs check-extension)
+Finished game 753 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 755 of 6000 (check-extension vs without)
+Finished game 755 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 756 of 6000 (without vs check-extension)
+Finished game 754 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 757 of 6000 (check-extension vs without)
+Finished game 757 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 758 of 6000 (without vs check-extension)
+Finished game 756 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 759 of 6000 (check-extension vs without)
+Finished game 759 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 760 of 6000 (without vs check-extension)
+Finished game 758 (without vs check-extension): 0-1 {Black mates}
+Started game 761 of 6000 (check-extension vs without)
+Finished game 760 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 762 of 6000 (without vs check-extension)
+Finished game 761 (check-extension vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 763 of 6000 (check-extension vs without)
+Finished game 762 (without vs check-extension): 0-1 {Black mates}
+Started game 764 of 6000 (without vs check-extension)
+Finished game 763 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 765 of 6000 (check-extension vs without)
+Finished game 764 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 766 of 6000 (without vs check-extension)
+Finished game 765 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 767 of 6000 (check-extension vs without)
+Finished game 767 (check-extension vs without): 0-1 {Black mates}
+Started game 768 of 6000 (without vs check-extension)
+Finished game 766 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 769 of 6000 (check-extension vs without)
+Finished game 769 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 770 of 6000 (without vs check-extension)
+Finished game 770 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 771 of 6000 (check-extension vs without)
+Finished game 768 (without vs check-extension): 1/2-1/2 {Draw by insufficient mating material}
+Started game 772 of 6000 (without vs check-extension)
+Finished game 771 (check-extension vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 773 of 6000 (check-extension vs without)
+Finished game 772 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 774 of 6000 (without vs check-extension)
+Finished game 773 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 775 of 6000 (check-extension vs without)
+Finished game 774 (without vs check-extension): 0-1 {Black mates}
+Started game 776 of 6000 (without vs check-extension)
+Finished game 775 (check-extension vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 777 of 6000 (check-extension vs without)
+Finished game 776 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 778 of 6000 (without vs check-extension)
+Finished game 777 (check-extension vs without): 0-1 {Black mates}
+Started game 779 of 6000 (check-extension vs without)
+Finished game 778 (without vs check-extension): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 780 of 6000 (without vs check-extension)
+Finished game 779 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 781 of 6000 (check-extension vs without)
+Finished game 781 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 782 of 6000 (without vs check-extension)
+Finished game 780 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 783 of 6000 (check-extension vs without)
+Finished game 782 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 784 of 6000 (without vs check-extension)
+Finished game 783 (check-extension vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 785 of 6000 (check-extension vs without)
+Finished game 784 (without vs check-extension): 1-0 {White mates}
+Started game 786 of 6000 (without vs check-extension)
+Finished game 785 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 787 of 6000 (check-extension vs without)
+Finished game 787 (check-extension vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 788 of 6000 (without vs check-extension)
+Finished game 786 (without vs check-extension): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 789 of 6000 (check-extension vs without)
+Finished game 788 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 790 of 6000 (without vs check-extension)
+Finished game 789 (check-extension vs without): 1-0 {White mates}
+Started game 791 of 6000 (check-extension vs without)
+Finished game 790 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 792 of 6000 (without vs check-extension)
+Finished game 792 (without vs check-extension): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 793 of 6000 (check-extension vs without)
+Finished game 791 (check-extension vs without): 1/2-1/2 {Draw by fifty moves rule}
+Started game 794 of 6000 (without vs check-extension)
+Finished game 794 (without vs check-extension): 0-1 {Black mates}
+Started game 795 of 6000 (check-extension vs without)
+Finished game 795 (check-extension vs without): 0-1 {Black mates}
+Started game 796 of 6000 (without vs check-extension)
+Finished game 793 (check-extension vs without): 1/2-1/2 {Draw by fifty moves rule}
+Started game 797 of 6000 (check-extension vs without)
+Finished game 797 (check-extension vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 798 of 6000 (without vs check-extension)
+Finished game 796 (without vs check-extension): 1/2-1/2 {Draw by fifty moves rule}
+Started game 799 of 6000 (check-extension vs without)
+Finished game 798 (without vs check-extension): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 800 of 6000 (without vs check-extension)
+Finished game 799 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 801 of 6000 (check-extension vs without)
+Finished game 800 (without vs check-extension): 1-0 {White wins by adjudication}
+--------------------------------------------------
+Results of check-extension vs without (20000 nodes, NULL, 16MB, openings.epd):
+Elo: 23.92 +/- 20.07, nElo: 28.82 +/- 24.08
+LOS: 99.05 %, DrawRatio: 35.00 %, PairsRatio: 1.20
+Games: 800, Wins: 318, Losses: 263, Draws: 219, Points: 427.5 (53.44 %)
+Ptnml(0-2): [34, 84, 140, 77, 65], WL/DD Ratio: 3.83
+LLR: 1.58 (53.6%) (-2.94, 2.94) [0.00, 10.00]
+--------------------------------------------------
+Started game 802 of 6000 (without vs check-extension)
+Finished game 801 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 803 of 6000 (check-extension vs without)
+Finished game 802 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 804 of 6000 (without vs check-extension)
+Finished game 803 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 805 of 6000 (check-extension vs without)
+Finished game 804 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 806 of 6000 (without vs check-extension)
+Finished game 805 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 807 of 6000 (check-extension vs without)
+Finished game 806 (without vs check-extension): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 808 of 6000 (without vs check-extension)
+Finished game 807 (check-extension vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 809 of 6000 (check-extension vs without)
+Finished game 809 (check-extension vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 810 of 6000 (without vs check-extension)
+Finished game 808 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 811 of 6000 (check-extension vs without)
+Finished game 811 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 812 of 6000 (without vs check-extension)
+Finished game 810 (without vs check-extension): 1-0 {White mates}
+Started game 813 of 6000 (check-extension vs without)
+Finished game 813 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 814 of 6000 (without vs check-extension)
+Finished game 812 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 815 of 6000 (check-extension vs without)
+Finished game 814 (without vs check-extension): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 816 of 6000 (without vs check-extension)
+Finished game 815 (check-extension vs without): 1/2-1/2 {Draw by insufficient mating material}
+Started game 817 of 6000 (check-extension vs without)
+Finished game 817 (check-extension vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 818 of 6000 (without vs check-extension)
+Finished game 816 (without vs check-extension): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 819 of 6000 (check-extension vs without)
+Finished game 818 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 820 of 6000 (without vs check-extension)
+Finished game 819 (check-extension vs without): 0-1 {Black mates}
+Started game 821 of 6000 (check-extension vs without)
+Finished game 820 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 822 of 6000 (without vs check-extension)
+Finished game 822 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 823 of 6000 (check-extension vs without)
+Finished game 821 (check-extension vs without): 1/2-1/2 {Draw by fifty moves rule}
+Started game 824 of 6000 (without vs check-extension)
+Finished game 823 (check-extension vs without): 0-1 {Black mates}
+Started game 825 of 6000 (check-extension vs without)
+Finished game 824 (without vs check-extension): 0-1 {Black mates}
+Started game 826 of 6000 (without vs check-extension)
+Finished game 826 (without vs check-extension): 1/2-1/2 {Draw by insufficient mating material}
+Started game 827 of 6000 (check-extension vs without)
+Finished game 825 (check-extension vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 828 of 6000 (without vs check-extension)
+Finished game 828 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 829 of 6000 (check-extension vs without)
+Finished game 827 (check-extension vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 830 of 6000 (without vs check-extension)
+Finished game 829 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 831 of 6000 (check-extension vs without)
+Finished game 830 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 832 of 6000 (without vs check-extension)
+Finished game 831 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 833 of 6000 (check-extension vs without)
+Finished game 832 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 834 of 6000 (without vs check-extension)
+Finished game 833 (check-extension vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 835 of 6000 (check-extension vs without)
+Finished game 834 (without vs check-extension): 0-1 {Black mates}
+Started game 836 of 6000 (without vs check-extension)
+Finished game 835 (check-extension vs without): 1-0 {White mates}
+Started game 837 of 6000 (check-extension vs without)
+Finished game 836 (without vs check-extension): 0-1 {Black mates}
+Started game 838 of 6000 (without vs check-extension)
+Finished game 837 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 839 of 6000 (check-extension vs without)
+Finished game 838 (without vs check-extension): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 840 of 6000 (without vs check-extension)
+Finished game 839 (check-extension vs without): 1-0 {White mates}
+Started game 841 of 6000 (check-extension vs without)
+Finished game 840 (without vs check-extension): 1/2-1/2 {Draw by fifty moves rule}
+Started game 842 of 6000 (without vs check-extension)
+Finished game 842 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 843 of 6000 (check-extension vs without)
+Finished game 841 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 844 of 6000 (without vs check-extension)
+Finished game 843 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 845 of 6000 (check-extension vs without)
+Finished game 845 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 846 of 6000 (without vs check-extension)
+Finished game 844 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 847 of 6000 (check-extension vs without)
+Finished game 847 (check-extension vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 848 of 6000 (without vs check-extension)
+Finished game 846 (without vs check-extension): 0-1 {Black mates}
+Started game 849 of 6000 (check-extension vs without)
+Finished game 848 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 850 of 6000 (without vs check-extension)
+Finished game 849 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 851 of 6000 (check-extension vs without)
+Finished game 850 (without vs check-extension): 1-0 {White mates}
+Started game 852 of 6000 (without vs check-extension)
+Finished game 851 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 853 of 6000 (check-extension vs without)
+Finished game 852 (without vs check-extension): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 854 of 6000 (without vs check-extension)
+Finished game 853 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 855 of 6000 (check-extension vs without)
+Finished game 855 (check-extension vs without): 0-1 {Black mates}
+Finished game 854 (without vs check-extension): 1-0 {White mates}
+Started game 856 of 6000 (without vs check-extension)
+Started game 857 of 6000 (check-extension vs without)
+Finished game 857 (check-extension vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 858 of 6000 (without vs check-extension)
+Finished game 856 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 859 of 6000 (check-extension vs without)
+Finished game 858 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 860 of 6000 (without vs check-extension)
+Finished game 859 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 861 of 6000 (check-extension vs without)
+Finished game 860 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 862 of 6000 (without vs check-extension)
+Finished game 861 (check-extension vs without): 1/2-1/2 {Draw by adjudication}
+Started game 863 of 6000 (check-extension vs without)
+Finished game 862 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 864 of 6000 (without vs check-extension)
+Finished game 863 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 865 of 6000 (check-extension vs without)
+Finished game 865 (check-extension vs without): 0-1 {Black mates}
+Started game 866 of 6000 (without vs check-extension)
+Finished game 864 (without vs check-extension): 1-0 {White mates}
+Started game 867 of 6000 (check-extension vs without)
+Finished game 866 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 868 of 6000 (without vs check-extension)
+Finished game 867 (check-extension vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 869 of 6000 (check-extension vs without)
+Finished game 868 (without vs check-extension): 0-1 {Black mates}
+Started game 870 of 6000 (without vs check-extension)
+Finished game 869 (check-extension vs without): 1-0 {White mates}
+Started game 871 of 6000 (check-extension vs without)
+Finished game 870 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 872 of 6000 (without vs check-extension)
+Finished game 871 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 873 of 6000 (check-extension vs without)
+Finished game 872 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 874 of 6000 (without vs check-extension)
+Finished game 873 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 875 of 6000 (check-extension vs without)
+Finished game 874 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 876 of 6000 (without vs check-extension)
+Finished game 875 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 877 of 6000 (check-extension vs without)
+Finished game 876 (without vs check-extension): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 878 of 6000 (without vs check-extension)
+Finished game 878 (without vs check-extension): 0-1 {Black mates}
+Started game 879 of 6000 (check-extension vs without)
+Finished game 877 (check-extension vs without): 1/2-1/2 {Draw by fifty moves rule}
+Started game 880 of 6000 (without vs check-extension)
+Finished game 879 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 881 of 6000 (check-extension vs without)
+Finished game 880 (without vs check-extension): 0-1 {Black mates}
+Started game 882 of 6000 (without vs check-extension)
+Finished game 881 (check-extension vs without): 1-0 {White mates}
+Started game 883 of 6000 (check-extension vs without)
+Finished game 883 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 884 of 6000 (without vs check-extension)
+Finished game 882 (without vs check-extension): 1-0 {White mates}
+Started game 885 of 6000 (check-extension vs without)
+Finished game 884 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 886 of 6000 (without vs check-extension)
+Finished game 885 (check-extension vs without): 1/2-1/2 {Draw by insufficient mating material}
+Started game 887 of 6000 (check-extension vs without)
+Finished game 886 (without vs check-extension): 0-1 {Black mates}
+Started game 888 of 6000 (without vs check-extension)
+Finished game 887 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 889 of 6000 (check-extension vs without)
+Finished game 888 (without vs check-extension): 0-1 {Black mates}
+Started game 890 of 6000 (without vs check-extension)
+Finished game 889 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 891 of 6000 (check-extension vs without)
+Finished game 890 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 892 of 6000 (without vs check-extension)
+Finished game 891 (check-extension vs without): 0-1 {Black mates}
+Started game 893 of 6000 (check-extension vs without)
+Finished game 892 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 894 of 6000 (without vs check-extension)
+Finished game 894 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 895 of 6000 (check-extension vs without)
+Finished game 895 (check-extension vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 896 of 6000 (without vs check-extension)
+Finished game 893 (check-extension vs without): 1/2-1/2 {Draw by adjudication}
+Started game 897 of 6000 (check-extension vs without)
+Finished game 896 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 898 of 6000 (without vs check-extension)
+Finished game 897 (check-extension vs without): 1/2-1/2 {Draw by insufficient mating material}
+Started game 899 of 6000 (check-extension vs without)
+Finished game 898 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 900 of 6000 (without vs check-extension)
+Finished game 899 (check-extension vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 901 of 6000 (check-extension vs without)
+Finished game 900 (without vs check-extension): 1-0 {White mates}
+--------------------------------------------------
+Results of check-extension vs without (20000 nodes, NULL, 16MB, openings.epd):
+Elo: 28.24 +/- 18.79, nElo: 34.31 +/- 22.70
+LOS: 99.85 %, DrawRatio: 35.11 %, PairsRatio: 1.28
+Games: 900, Wins: 364, Losses: 291, Draws: 245, Points: 486.5 (54.06 %)
+Ptnml(0-2): [36, 92, 158, 91, 73], WL/DD Ratio: 4.10
+LLR: 2.18 (74.0%) (-2.94, 2.94) [0.00, 10.00]
+--------------------------------------------------
+Started game 902 of 6000 (without vs check-extension)
+Finished game 901 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 903 of 6000 (check-extension vs without)
+Finished game 902 (without vs check-extension): 1-0 {White mates}
+Started game 904 of 6000 (without vs check-extension)
+Finished game 904 (without vs check-extension): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 905 of 6000 (check-extension vs without)
+Finished game 903 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 906 of 6000 (without vs check-extension)
+Finished game 906 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 907 of 6000 (check-extension vs without)
+Finished game 905 (check-extension vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 908 of 6000 (without vs check-extension)
+Finished game 907 (check-extension vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 909 of 6000 (check-extension vs without)
+Finished game 908 (without vs check-extension): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 910 of 6000 (without vs check-extension)
+Finished game 910 (without vs check-extension): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 911 of 6000 (check-extension vs without)
+Finished game 909 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 912 of 6000 (without vs check-extension)
+Finished game 911 (check-extension vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 913 of 6000 (check-extension vs without)
+Finished game 912 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 914 of 6000 (without vs check-extension)
+Finished game 913 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 915 of 6000 (check-extension vs without)
+Finished game 915 (check-extension vs without): 1-0 {White mates}
+Started game 916 of 6000 (without vs check-extension)
+Finished game 914 (without vs check-extension): 1/2-1/2 {Draw by insufficient mating material}
+Started game 917 of 6000 (check-extension vs without)
+Finished game 917 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 918 of 6000 (without vs check-extension)
+Finished game 916 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 919 of 6000 (check-extension vs without)
+Finished game 919 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 920 of 6000 (without vs check-extension)
+Finished game 920 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 921 of 6000 (check-extension vs without)
+Finished game 918 (without vs check-extension): 1/2-1/2 {Draw by fifty moves rule}
+Started game 922 of 6000 (without vs check-extension)
+Finished game 921 (check-extension vs without): 1/2-1/2 {Draw by adjudication}
+Started game 923 of 6000 (check-extension vs without)
+Finished game 922 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 924 of 6000 (without vs check-extension)
+Finished game 924 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 925 of 6000 (check-extension vs without)
+Finished game 923 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 926 of 6000 (without vs check-extension)
+Finished game 925 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 927 of 6000 (check-extension vs without)
+Finished game 926 (without vs check-extension): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 928 of 6000 (without vs check-extension)
+Finished game 927 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 929 of 6000 (check-extension vs without)
+Finished game 928 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 930 of 6000 (without vs check-extension)
+Finished game 929 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 931 of 6000 (check-extension vs without)
+Finished game 930 (without vs check-extension): 1-0 {White mates}
+Started game 932 of 6000 (without vs check-extension)
+Finished game 931 (check-extension vs without): 1/2-1/2 {Draw by insufficient mating material}
+Started game 933 of 6000 (check-extension vs without)
+Finished game 932 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 934 of 6000 (without vs check-extension)
+Finished game 934 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 935 of 6000 (check-extension vs without)
+Finished game 933 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 936 of 6000 (without vs check-extension)
+Finished game 935 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 937 of 6000 (check-extension vs without)
+Finished game 936 (without vs check-extension): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 938 of 6000 (without vs check-extension)
+Finished game 937 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 939 of 6000 (check-extension vs without)
+Finished game 938 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 940 of 6000 (without vs check-extension)
+Finished game 939 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 941 of 6000 (check-extension vs without)
+Finished game 940 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 942 of 6000 (without vs check-extension)
+Finished game 941 (check-extension vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 943 of 6000 (check-extension vs without)
+Finished game 942 (without vs check-extension): 1-0 {White mates}
+Started game 944 of 6000 (without vs check-extension)
+Finished game 943 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 945 of 6000 (check-extension vs without)
+Finished game 944 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 946 of 6000 (without vs check-extension)
+Finished game 945 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 947 of 6000 (check-extension vs without)
+Finished game 946 (without vs check-extension): 1-0 {White mates}
+Started game 948 of 6000 (without vs check-extension)
+Finished game 947 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 949 of 6000 (check-extension vs without)
+Finished game 949 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 950 of 6000 (without vs check-extension)
+Finished game 948 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 951 of 6000 (check-extension vs without)
+Finished game 950 (without vs check-extension): 1-0 {White mates}
+Started game 952 of 6000 (without vs check-extension)
+Finished game 951 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 953 of 6000 (check-extension vs without)
+Finished game 952 (without vs check-extension): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 954 of 6000 (without vs check-extension)
+Finished game 953 (check-extension vs without): 0-1 {Black mates}
+Started game 955 of 6000 (check-extension vs without)
+Finished game 954 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 956 of 6000 (without vs check-extension)
+Finished game 955 (check-extension vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 957 of 6000 (check-extension vs without)
+Finished game 956 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 958 of 6000 (without vs check-extension)
+Finished game 958 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 959 of 6000 (check-extension vs without)
+Finished game 957 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 960 of 6000 (without vs check-extension)
+Finished game 959 (check-extension vs without): 1/2-1/2 {Draw by insufficient mating material}
+Started game 961 of 6000 (check-extension vs without)
+Finished game 960 (without vs check-extension): 1/2-1/2 {Draw by insufficient mating material}
+Started game 962 of 6000 (without vs check-extension)
+Finished game 961 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 963 of 6000 (check-extension vs without)
+Finished game 963 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 964 of 6000 (without vs check-extension)
+Finished game 962 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 965 of 6000 (check-extension vs without)
+Finished game 964 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 966 of 6000 (without vs check-extension)
+Finished game 965 (check-extension vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 967 of 6000 (check-extension vs without)
+Finished game 967 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 968 of 6000 (without vs check-extension)
+Finished game 968 (without vs check-extension): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 969 of 6000 (check-extension vs without)
+Finished game 966 (without vs check-extension): 1/2-1/2 {Draw by fifty moves rule}
+Started game 970 of 6000 (without vs check-extension)
+Finished game 969 (check-extension vs without): 1/2-1/2 {Draw by fifty moves rule}
+Started game 971 of 6000 (check-extension vs without)
+Finished game 970 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 972 of 6000 (without vs check-extension)
+Finished game 971 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 973 of 6000 (check-extension vs without)
+Finished game 972 (without vs check-extension): 1-0 {White mates}
+Started game 974 of 6000 (without vs check-extension)
+Finished game 973 (check-extension vs without): 0-1 {Black mates}
+Started game 975 of 6000 (check-extension vs without)
+Finished game 974 (without vs check-extension): 0-1 {Black mates}
+Started game 976 of 6000 (without vs check-extension)
+Finished game 975 (check-extension vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 977 of 6000 (check-extension vs without)
+Finished game 977 (check-extension vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 978 of 6000 (without vs check-extension)
+Finished game 976 (without vs check-extension): 1-0 {White mates}
+Started game 979 of 6000 (check-extension vs without)
+Finished game 979 (check-extension vs without): 0-1 {Black mates}
+Started game 980 of 6000 (without vs check-extension)
+Finished game 978 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 981 of 6000 (check-extension vs without)
+Finished game 980 (without vs check-extension): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 982 of 6000 (without vs check-extension)
+Finished game 981 (check-extension vs without): 1/2-1/2 {Draw by fifty moves rule}
+Started game 983 of 6000 (check-extension vs without)
+Finished game 982 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 984 of 6000 (without vs check-extension)
+Finished game 984 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 985 of 6000 (check-extension vs without)
+Finished game 983 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 986 of 6000 (without vs check-extension)
+Finished game 985 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 987 of 6000 (check-extension vs without)
+Finished game 986 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 988 of 6000 (without vs check-extension)
+Finished game 987 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 989 of 6000 (check-extension vs without)
+Finished game 988 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 990 of 6000 (without vs check-extension)
+Finished game 989 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 991 of 6000 (check-extension vs without)
+Finished game 991 (check-extension vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 992 of 6000 (without vs check-extension)
+Finished game 990 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 993 of 6000 (check-extension vs without)
+Finished game 993 (check-extension vs without): 1/2-1/2 {Draw by insufficient mating material}
+Started game 994 of 6000 (without vs check-extension)
+Finished game 992 (without vs check-extension): 1/2-1/2 {Draw by fifty moves rule}
+Started game 995 of 6000 (check-extension vs without)
+Finished game 994 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 996 of 6000 (without vs check-extension)
+Finished game 995 (check-extension vs without): 1-0 {White mates}
+Started game 997 of 6000 (check-extension vs without)
+Finished game 997 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 998 of 6000 (without vs check-extension)
+Finished game 996 (without vs check-extension): 1/2-1/2 {Draw by adjudication}
+Started game 999 of 6000 (check-extension vs without)
+Finished game 998 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 1000 of 6000 (without vs check-extension)
+Finished game 999 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 1001 of 6000 (check-extension vs without)
+Finished game 1000 (without vs check-extension): 0-1 {Black wins by adjudication}
+--------------------------------------------------
+Results of check-extension vs without (20000 nodes, NULL, 16MB, openings.epd):
+Elo: 27.16 +/- 18.04, nElo: 32.58 +/- 21.53
+LOS: 99.85 %, DrawRatio: 34.20 %, PairsRatio: 1.25
+Games: 1000, Wins: 402, Losses: 324, Draws: 274, Points: 539.0 (53.90 %)
+Ptnml(0-2): [42, 104, 171, 100, 83], WL/DD Ratio: 3.89
+LLR: 2.28 (77.5%) (-2.94, 2.94) [0.00, 10.00]
+--------------------------------------------------
+Started game 1002 of 6000 (without vs check-extension)
+Finished game 1001 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 1003 of 6000 (check-extension vs without)
+Finished game 1002 (without vs check-extension): 1/2-1/2 {Draw by insufficient mating material}
+Started game 1004 of 6000 (without vs check-extension)
+Finished game 1004 (without vs check-extension): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 1005 of 6000 (check-extension vs without)
+Finished game 1003 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 1006 of 6000 (without vs check-extension)
+Finished game 1006 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 1007 of 6000 (check-extension vs without)
+Finished game 1005 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 1008 of 6000 (without vs check-extension)
+Finished game 1007 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 1009 of 6000 (check-extension vs without)
+Finished game 1008 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 1010 of 6000 (without vs check-extension)
+Finished game 1009 (check-extension vs without): 1-0 {White mates}
+Started game 1011 of 6000 (check-extension vs without)
+Finished game 1011 (check-extension vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 1012 of 6000 (without vs check-extension)
+Finished game 1010 (without vs check-extension): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 1013 of 6000 (check-extension vs without)
+Finished game 1012 (without vs check-extension): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 1014 of 6000 (without vs check-extension)
+Finished game 1013 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 1015 of 6000 (check-extension vs without)
+Finished game 1015 (check-extension vs without): 1-0 {White mates}
+Started game 1016 of 6000 (without vs check-extension)
+Finished game 1014 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 1017 of 6000 (check-extension vs without)
+Finished game 1016 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 1018 of 6000 (without vs check-extension)
+Finished game 1018 (without vs check-extension): 0-1 {Black mates}
+Started game 1019 of 6000 (check-extension vs without)
+Finished game 1017 (check-extension vs without): 1-0 {White mates}
+Started game 1020 of 6000 (without vs check-extension)
+Finished game 1020 (without vs check-extension): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 1021 of 6000 (check-extension vs without)
+Finished game 1019 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 1022 of 6000 (without vs check-extension)
+Finished game 1021 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 1023 of 6000 (check-extension vs without)
+Finished game 1022 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 1024 of 6000 (without vs check-extension)
+Finished game 1023 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 1025 of 6000 (check-extension vs without)
+Finished game 1024 (without vs check-extension): 1-0 {White mates}
+Started game 1026 of 6000 (without vs check-extension)
+Finished game 1025 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 1027 of 6000 (check-extension vs without)
+Finished game 1026 (without vs check-extension): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 1028 of 6000 (without vs check-extension)
+Finished game 1028 (without vs check-extension): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 1029 of 6000 (check-extension vs without)
+Finished game 1027 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 1030 of 6000 (without vs check-extension)
+Finished game 1029 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 1031 of 6000 (check-extension vs without)
+Finished game 1030 (without vs check-extension): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 1032 of 6000 (without vs check-extension)
+Finished game 1031 (check-extension vs without): 0-1 {Black mates}
+Started game 1033 of 6000 (check-extension vs without)
+Finished game 1032 (without vs check-extension): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 1034 of 6000 (without vs check-extension)
+Finished game 1033 (check-extension vs without): 0-1 {Black mates}
+Started game 1035 of 6000 (check-extension vs without)
+Finished game 1034 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 1036 of 6000 (without vs check-extension)
+Finished game 1035 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 1037 of 6000 (check-extension vs without)
+Finished game 1036 (without vs check-extension): 1/2-1/2 {Draw by insufficient mating material}
+Started game 1038 of 6000 (without vs check-extension)
+Finished game 1037 (check-extension vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 1039 of 6000 (check-extension vs without)
+Finished game 1038 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 1040 of 6000 (without vs check-extension)
+Finished game 1040 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 1041 of 6000 (check-extension vs without)
+Finished game 1039 (check-extension vs without): 1-0 {White mates}
+Started game 1042 of 6000 (without vs check-extension)
+Finished game 1041 (check-extension vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 1043 of 6000 (check-extension vs without)
+Finished game 1042 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 1044 of 6000 (without vs check-extension)
+Finished game 1043 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 1045 of 6000 (check-extension vs without)
+Finished game 1044 (without vs check-extension): 1/2-1/2 {Draw by fifty moves rule}
+Started game 1046 of 6000 (without vs check-extension)
+Finished game 1045 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 1047 of 6000 (check-extension vs without)
+Finished game 1046 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 1048 of 6000 (without vs check-extension)
+Finished game 1047 (check-extension vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 1049 of 6000 (check-extension vs without)
+Finished game 1049 (check-extension vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 1050 of 6000 (without vs check-extension)
+Finished game 1048 (without vs check-extension): 0-1 {Black mates}
+Started game 1051 of 6000 (check-extension vs without)
+Finished game 1050 (without vs check-extension): 1/2-1/2 {Draw by insufficient mating material}
+Started game 1052 of 6000 (without vs check-extension)
+Finished game 1051 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 1053 of 6000 (check-extension vs without)
+Finished game 1052 (without vs check-extension): 1-0 {White mates}
+Started game 1054 of 6000 (without vs check-extension)
+Finished game 1053 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 1055 of 6000 (check-extension vs without)
+Finished game 1054 (without vs check-extension): 1/2-1/2 {Draw by insufficient mating material}
+Started game 1056 of 6000 (without vs check-extension)
+Finished game 1056 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 1057 of 6000 (check-extension vs without)
+Finished game 1055 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 1058 of 6000 (without vs check-extension)
+Finished game 1058 (without vs check-extension): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 1059 of 6000 (check-extension vs without)
+Finished game 1059 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 1060 of 6000 (without vs check-extension)
+Finished game 1057 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 1061 of 6000 (check-extension vs without)
+Finished game 1060 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 1062 of 6000 (without vs check-extension)
+Finished game 1061 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 1063 of 6000 (check-extension vs without)
+Finished game 1062 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 1064 of 6000 (without vs check-extension)
+Finished game 1063 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 1065 of 6000 (check-extension vs without)
+Finished game 1064 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 1066 of 6000 (without vs check-extension)
+Finished game 1066 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 1067 of 6000 (check-extension vs without)
+Finished game 1065 (check-extension vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 1068 of 6000 (without vs check-extension)
+Finished game 1067 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 1069 of 6000 (check-extension vs without)
+Finished game 1068 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 1070 of 6000 (without vs check-extension)
+Finished game 1069 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 1071 of 6000 (check-extension vs without)
+Finished game 1070 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 1072 of 6000 (without vs check-extension)
+Finished game 1071 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 1073 of 6000 (check-extension vs without)
+Finished game 1072 (without vs check-extension): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 1074 of 6000 (without vs check-extension)
+Finished game 1074 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 1075 of 6000 (check-extension vs without)
+Finished game 1073 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 1076 of 6000 (without vs check-extension)
+Finished game 1075 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 1077 of 6000 (check-extension vs without)
+Finished game 1076 (without vs check-extension): 1-0 {White mates}
+Started game 1078 of 6000 (without vs check-extension)
+Finished game 1077 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 1079 of 6000 (check-extension vs without)
+Finished game 1079 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 1080 of 6000 (without vs check-extension)
+Finished game 1078 (without vs check-extension): 1-0 {White mates}
+Started game 1081 of 6000 (check-extension vs without)
+Finished game 1080 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 1082 of 6000 (without vs check-extension)
+Finished game 1081 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 1083 of 6000 (check-extension vs without)
+Finished game 1082 (without vs check-extension): 1/2-1/2 {Draw by insufficient mating material}
+Started game 1084 of 6000 (without vs check-extension)
+Finished game 1083 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 1085 of 6000 (check-extension vs without)
+Finished game 1084 (without vs check-extension): 0-1 {Black mates}
+Started game 1086 of 6000 (without vs check-extension)
+Finished game 1085 (check-extension vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 1087 of 6000 (check-extension vs without)
+Finished game 1086 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 1088 of 6000 (without vs check-extension)
+Finished game 1087 (check-extension vs without): 1-0 {White mates}
+Started game 1089 of 6000 (check-extension vs without)
+Finished game 1088 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 1090 of 6000 (without vs check-extension)
+Finished game 1089 (check-extension vs without): 0-1 {Black mates}
+Started game 1091 of 6000 (check-extension vs without)
+Finished game 1090 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 1092 of 6000 (without vs check-extension)
+Finished game 1091 (check-extension vs without): 1/2-1/2 {Draw by insufficient mating material}
+Started game 1093 of 6000 (check-extension vs without)
+Finished game 1092 (without vs check-extension): 1/2-1/2 {Draw by insufficient mating material}
+Started game 1094 of 6000 (without vs check-extension)
+Finished game 1093 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 1095 of 6000 (check-extension vs without)
+Finished game 1094 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 1096 of 6000 (without vs check-extension)
+Finished game 1095 (check-extension vs without): 0-1 {Black mates}
+Started game 1097 of 6000 (check-extension vs without)
+Finished game 1096 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 1098 of 6000 (without vs check-extension)
+Finished game 1097 (check-extension vs without): 1-0 {White mates}
+Started game 1099 of 6000 (check-extension vs without)
+Finished game 1098 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 1100 of 6000 (without vs check-extension)
+Finished game 1099 (check-extension vs without): 1-0 {White mates}
+Started game 1101 of 6000 (check-extension vs without)
+Finished game 1100 (without vs check-extension): 1-0 {White wins by adjudication}
+--------------------------------------------------
+Results of check-extension vs without (20000 nodes, NULL, 16MB, openings.epd):
+Elo: 25.00 +/- 17.26, nElo: 29.87 +/- 20.53
+LOS: 99.78 %, DrawRatio: 34.18 %, PairsRatio: 1.25
+Games: 1100, Wins: 440, Losses: 361, Draws: 299, Points: 589.5 (53.59 %)
+Ptnml(0-2): [50, 111, 188, 112, 89], WL/DD Ratio: 3.95
+LLR: 2.26 (76.7%) (-2.94, 2.94) [0.00, 10.00]
+--------------------------------------------------
+Started game 1102 of 6000 (without vs check-extension)
+Finished game 1102 (without vs check-extension): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 1103 of 6000 (check-extension vs without)
+Finished game 1101 (check-extension vs without): 1-0 {White mates}
+Started game 1104 of 6000 (without vs check-extension)
+Finished game 1103 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 1105 of 6000 (check-extension vs without)
+Finished game 1105 (check-extension vs without): 1-0 {White mates}
+Started game 1106 of 6000 (without vs check-extension)
+Finished game 1104 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 1107 of 6000 (check-extension vs without)
+Finished game 1106 (without vs check-extension): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 1108 of 6000 (without vs check-extension)
+Finished game 1107 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 1109 of 6000 (check-extension vs without)
+Finished game 1108 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 1110 of 6000 (without vs check-extension)
+Finished game 1109 (check-extension vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 1111 of 6000 (check-extension vs without)
+Finished game 1110 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 1112 of 6000 (without vs check-extension)
+Finished game 1111 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 1113 of 6000 (check-extension vs without)
+Finished game 1112 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 1114 of 6000 (without vs check-extension)
+Finished game 1113 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 1115 of 6000 (check-extension vs without)
+Finished game 1114 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 1116 of 6000 (without vs check-extension)
+Finished game 1115 (check-extension vs without): 0-1 {Black mates}
+Started game 1117 of 6000 (check-extension vs without)
+Finished game 1116 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 1118 of 6000 (without vs check-extension)
+Finished game 1117 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 1119 of 6000 (check-extension vs without)
+Finished game 1118 (without vs check-extension): 1/2-1/2 {Draw by insufficient mating material}
+Started game 1120 of 6000 (without vs check-extension)
+Finished game 1119 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 1121 of 6000 (check-extension vs without)
+Finished game 1121 (check-extension vs without): 0-1 {Black mates}
+Started game 1122 of 6000 (without vs check-extension)
+Finished game 1120 (without vs check-extension): 0-1 {Black mates}
+Started game 1123 of 6000 (check-extension vs without)
+Finished game 1122 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 1124 of 6000 (without vs check-extension)
+Finished game 1123 (check-extension vs without): 1-0 {White mates}
+Started game 1125 of 6000 (check-extension vs without)
+Finished game 1124 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 1126 of 6000 (without vs check-extension)
+Finished game 1125 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 1127 of 6000 (check-extension vs without)
+Finished game 1127 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 1128 of 6000 (without vs check-extension)
+Finished game 1126 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 1129 of 6000 (check-extension vs without)
+Finished game 1128 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 1130 of 6000 (without vs check-extension)
+Finished game 1129 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 1131 of 6000 (check-extension vs without)
+Finished game 1130 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 1132 of 6000 (without vs check-extension)
+Finished game 1131 (check-extension vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 1133 of 6000 (check-extension vs without)
+Finished game 1132 (without vs check-extension): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 1134 of 6000 (without vs check-extension)
+Finished game 1133 (check-extension vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 1135 of 6000 (check-extension vs without)
+Finished game 1135 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 1136 of 6000 (without vs check-extension)
+Finished game 1134 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 1137 of 6000 (check-extension vs without)
+Finished game 1136 (without vs check-extension): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 1138 of 6000 (without vs check-extension)
+Finished game 1137 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 1139 of 6000 (check-extension vs without)
+Finished game 1139 (check-extension vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 1140 of 6000 (without vs check-extension)
+Finished game 1138 (without vs check-extension): 1/2-1/2 {Draw by adjudication}
+Started game 1141 of 6000 (check-extension vs without)
+Finished game 1140 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 1142 of 6000 (without vs check-extension)
+Finished game 1141 (check-extension vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 1143 of 6000 (check-extension vs without)
+Finished game 1142 (without vs check-extension): 1-0 {White mates}
+Started game 1144 of 6000 (without vs check-extension)
+Finished game 1143 (check-extension vs without): 0-1 {Black mates}
+Started game 1145 of 6000 (check-extension vs without)
+Finished game 1144 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 1146 of 6000 (without vs check-extension)
+Finished game 1145 (check-extension vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 1147 of 6000 (check-extension vs without)
+Finished game 1147 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 1148 of 6000 (without vs check-extension)
+Finished game 1146 (without vs check-extension): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 1149 of 6000 (check-extension vs without)
+Finished game 1148 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 1150 of 6000 (without vs check-extension)
+Finished game 1149 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 1151 of 6000 (check-extension vs without)
+Finished game 1150 (without vs check-extension): 1/2-1/2 {Draw by insufficient mating material}
+Started game 1152 of 6000 (without vs check-extension)
+Finished game 1151 (check-extension vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 1153 of 6000 (check-extension vs without)
+Finished game 1152 (without vs check-extension): 1/2-1/2 {Draw by fifty moves rule}
+Started game 1154 of 6000 (without vs check-extension)
+Finished game 1153 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 1155 of 6000 (check-extension vs without)
+Finished game 1155 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 1156 of 6000 (without vs check-extension)
+Finished game 1154 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 1157 of 6000 (check-extension vs without)
+Finished game 1156 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 1158 of 6000 (without vs check-extension)
+Finished game 1157 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 1159 of 6000 (check-extension vs without)
+Finished game 1158 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 1160 of 6000 (without vs check-extension)
+Finished game 1159 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 1161 of 6000 (check-extension vs without)
+Finished game 1161 (check-extension vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 1162 of 6000 (without vs check-extension)
+Finished game 1160 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 1163 of 6000 (check-extension vs without)
+Finished game 1163 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 1164 of 6000 (without vs check-extension)
+Finished game 1162 (without vs check-extension): 0-1 {Black mates}
+Started game 1165 of 6000 (check-extension vs without)
+Finished game 1164 (without vs check-extension): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 1166 of 6000 (without vs check-extension)
+Finished game 1165 (check-extension vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 1167 of 6000 (check-extension vs without)
+Finished game 1166 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 1168 of 6000 (without vs check-extension)
+Finished game 1167 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 1169 of 6000 (check-extension vs without)
+Finished game 1168 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 1170 of 6000 (without vs check-extension)
+Finished game 1169 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 1171 of 6000 (check-extension vs without)
+Finished game 1170 (without vs check-extension): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 1172 of 6000 (without vs check-extension)
+Finished game 1171 (check-extension vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 1173 of 6000 (check-extension vs without)
+Finished game 1172 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 1174 of 6000 (without vs check-extension)
+Finished game 1173 (check-extension vs without): 1/2-1/2 {Draw by fifty moves rule}
+Started game 1175 of 6000 (check-extension vs without)
+Finished game 1174 (without vs check-extension): 1/2-1/2 {Draw by insufficient mating material}
+Started game 1176 of 6000 (without vs check-extension)
+Finished game 1176 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 1177 of 6000 (check-extension vs without)
+Finished game 1175 (check-extension vs without): 1/2-1/2 {Draw by fifty moves rule}
+Started game 1178 of 6000 (without vs check-extension)
+Finished game 1177 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 1179 of 6000 (check-extension vs without)
+Finished game 1178 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 1180 of 6000 (without vs check-extension)
+Finished game 1180 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 1181 of 6000 (check-extension vs without)
+Finished game 1179 (check-extension vs without): 1-0 {White mates}
+Started game 1182 of 6000 (without vs check-extension)
+Finished game 1181 (check-extension vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 1183 of 6000 (check-extension vs without)
+Finished game 1183 (check-extension vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 1184 of 6000 (without vs check-extension)
+Finished game 1182 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 1185 of 6000 (check-extension vs without)
+Finished game 1185 (check-extension vs without): 1/2-1/2 {Draw by fifty moves rule}
+Started game 1186 of 6000 (without vs check-extension)
+Finished game 1184 (without vs check-extension): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 1187 of 6000 (check-extension vs without)
+Finished game 1187 (check-extension vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 1188 of 6000 (without vs check-extension)
+Finished game 1186 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 1189 of 6000 (check-extension vs without)
+Finished game 1188 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 1190 of 6000 (without vs check-extension)
+Finished game 1189 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 1191 of 6000 (check-extension vs without)
+Finished game 1190 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 1192 of 6000 (without vs check-extension)
+Finished game 1191 (check-extension vs without): 1-0 {White mates}
+Started game 1193 of 6000 (check-extension vs without)
+Finished game 1192 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 1194 of 6000 (without vs check-extension)
+Finished game 1193 (check-extension vs without): 1-0 {White mates}
+Started game 1195 of 6000 (check-extension vs without)
+Finished game 1194 (without vs check-extension): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 1196 of 6000 (without vs check-extension)
+Finished game 1195 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 1197 of 6000 (check-extension vs without)
+Finished game 1197 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 1198 of 6000 (without vs check-extension)
+Finished game 1198 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 1199 of 6000 (check-extension vs without)
+Finished game 1196 (without vs check-extension): 1/2-1/2 {Draw by fifty moves rule}
+Started game 1200 of 6000 (without vs check-extension)
+Finished game 1199 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 1201 of 6000 (check-extension vs without)
+Finished game 1200 (without vs check-extension): 0-1 {Black wins by adjudication}
+--------------------------------------------------
+Results of check-extension vs without (20000 nodes, NULL, 16MB, openings.epd):
+Elo: 25.52 +/- 16.38, nElo: 30.76 +/- 19.66
+LOS: 99.89 %, DrawRatio: 34.67 %, PairsRatio: 1.27
+Games: 1200, Wins: 479, Losses: 391, Draws: 330, Points: 644.0 (53.67 %)
+Ptnml(0-2): [53, 120, 208, 124, 95], WL/DD Ratio: 3.84
+LLR: 2.55 (86.7%) (-2.94, 2.94) [0.00, 10.00]
+--------------------------------------------------
+Started game 1202 of 6000 (without vs check-extension)
+Finished game 1201 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 1203 of 6000 (check-extension vs without)
+Finished game 1202 (without vs check-extension): 1-0 {White mates}
+Started game 1204 of 6000 (without vs check-extension)
+Finished game 1203 (check-extension vs without): 1/2-1/2 {Draw by adjudication}
+Started game 1205 of 6000 (check-extension vs without)
+Finished game 1204 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 1206 of 6000 (without vs check-extension)
+Finished game 1205 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 1207 of 6000 (check-extension vs without)
+Finished game 1206 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 1208 of 6000 (without vs check-extension)
+Finished game 1208 (without vs check-extension): 0-1 {Black mates}
+Started game 1209 of 6000 (check-extension vs without)
+Finished game 1207 (check-extension vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 1210 of 6000 (without vs check-extension)
+Finished game 1210 (without vs check-extension): 1-0 {White mates}
+Started game 1211 of 6000 (check-extension vs without)
+Finished game 1209 (check-extension vs without): 0-1 {Black mates}
+Started game 1212 of 6000 (without vs check-extension)
+Finished game 1211 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 1213 of 6000 (check-extension vs without)
+Finished game 1213 (check-extension vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 1214 of 6000 (without vs check-extension)
+Finished game 1212 (without vs check-extension): 0-1 {Black mates}
+Started game 1215 of 6000 (check-extension vs without)
+Finished game 1214 (without vs check-extension): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 1216 of 6000 (without vs check-extension)
+Finished game 1215 (check-extension vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 1217 of 6000 (check-extension vs without)
+Finished game 1216 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 1218 of 6000 (without vs check-extension)
+Finished game 1217 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 1219 of 6000 (check-extension vs without)
+Finished game 1218 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 1220 of 6000 (without vs check-extension)
+Finished game 1219 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 1221 of 6000 (check-extension vs without)
+Finished game 1221 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 1222 of 6000 (without vs check-extension)
+Finished game 1220 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 1223 of 6000 (check-extension vs without)
+Finished game 1222 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 1224 of 6000 (without vs check-extension)
+Finished game 1223 (check-extension vs without): 1/2-1/2 {Draw by fifty moves rule}
+Started game 1225 of 6000 (check-extension vs without)
+Finished game 1224 (without vs check-extension): 0-1 {Black mates}
+Started game 1226 of 6000 (without vs check-extension)
+Finished game 1225 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 1227 of 6000 (check-extension vs without)
+Finished game 1226 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 1228 of 6000 (without vs check-extension)
+Finished game 1227 (check-extension vs without): 1/2-1/2 {Draw by insufficient mating material}
+Started game 1229 of 6000 (check-extension vs without)
+Finished game 1229 (check-extension vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 1230 of 6000 (without vs check-extension)
+Finished game 1228 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 1231 of 6000 (check-extension vs without)
+Finished game 1231 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 1232 of 6000 (without vs check-extension)
+Finished game 1230 (without vs check-extension): 1-0 {White mates}
+Started game 1233 of 6000 (check-extension vs without)
+Finished game 1233 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 1234 of 6000 (without vs check-extension)
+Finished game 1232 (without vs check-extension): 0-1 {Black mates}
+Started game 1235 of 6000 (check-extension vs without)
+Finished game 1234 (without vs check-extension): 0-1 {Black mates}
+Started game 1236 of 6000 (without vs check-extension)
+Finished game 1235 (check-extension vs without): 1-0 {White mates}
+Started game 1237 of 6000 (check-extension vs without)
+Finished game 1236 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 1238 of 6000 (without vs check-extension)
+Finished game 1237 (check-extension vs without): 1-0 {White mates}
+Started game 1239 of 6000 (check-extension vs without)
+Finished game 1238 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 1240 of 6000 (without vs check-extension)
+Finished game 1239 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 1241 of 6000 (check-extension vs without)
+Finished game 1240 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 1242 of 6000 (without vs check-extension)
+Finished game 1241 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 1243 of 6000 (check-extension vs without)
+Finished game 1243 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 1244 of 6000 (without vs check-extension)
+Finished game 1242 (without vs check-extension): 1/2-1/2 {Draw by fifty moves rule}
+Started game 1245 of 6000 (check-extension vs without)
+Finished game 1244 (without vs check-extension): 1-0 {White mates}
+Started game 1246 of 6000 (without vs check-extension)
+Finished game 1245 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 1247 of 6000 (check-extension vs without)
+Finished game 1247 (check-extension vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 1248 of 6000 (without vs check-extension)
+Finished game 1246 (without vs check-extension): 0-1 {Black mates}
+Started game 1249 of 6000 (check-extension vs without)
+Finished game 1249 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 1250 of 6000 (without vs check-extension)
+Finished game 1250 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 1251 of 6000 (check-extension vs without)
+Finished game 1248 (without vs check-extension): 1/2-1/2 {Draw by fifty moves rule}
+Started game 1252 of 6000 (without vs check-extension)
+Finished game 1251 (check-extension vs without): 1-0 {White mates}
+Started game 1253 of 6000 (check-extension vs without)
+Finished game 1253 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 1254 of 6000 (without vs check-extension)
+Finished game 1252 (without vs check-extension): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 1255 of 6000 (check-extension vs without)
+Finished game 1254 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 1256 of 6000 (without vs check-extension)
+Finished game 1255 (check-extension vs without): 1/2-1/2 {Draw by fifty moves rule}
+Started game 1257 of 6000 (check-extension vs without)
+Finished game 1256 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 1258 of 6000 (without vs check-extension)
+Finished game 1257 (check-extension vs without): 1-0 {White mates}
+Started game 1259 of 6000 (check-extension vs without)
+Finished game 1258 (without vs check-extension): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 1260 of 6000 (without vs check-extension)
+Finished game 1259 (check-extension vs without): 1-0 {White mates}
+Started game 1261 of 6000 (check-extension vs without)
+Finished game 1261 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 1262 of 6000 (without vs check-extension)
+Finished game 1260 (without vs check-extension): 1-0 {White mates}
+Started game 1263 of 6000 (check-extension vs without)
+Finished game 1263 (check-extension vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 1264 of 6000 (without vs check-extension)
+Finished game 1262 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 1265 of 6000 (check-extension vs without)
+Finished game 1264 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 1266 of 6000 (without vs check-extension)
+Finished game 1265 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 1267 of 6000 (check-extension vs without)
+Finished game 1266 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 1268 of 6000 (without vs check-extension)
+Finished game 1267 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 1269 of 6000 (check-extension vs without)
+Finished game 1268 (without vs check-extension): 1-0 {White mates}
+Started game 1270 of 6000 (without vs check-extension)
+Finished game 1269 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 1271 of 6000 (check-extension vs without)
+Finished game 1271 (check-extension vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 1272 of 6000 (without vs check-extension)
+Finished game 1270 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 1273 of 6000 (check-extension vs without)
+Finished game 1272 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 1274 of 6000 (without vs check-extension)
+Finished game 1273 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 1275 of 6000 (check-extension vs without)
+Finished game 1274 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 1276 of 6000 (without vs check-extension)
+Finished game 1275 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 1277 of 6000 (check-extension vs without)
+Finished game 1276 (without vs check-extension): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 1278 of 6000 (without vs check-extension)
+Finished game 1277 (check-extension vs without): 1-0 {White mates}
+Started game 1279 of 6000 (check-extension vs without)
+Finished game 1279 (check-extension vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 1280 of 6000 (without vs check-extension)
+Finished game 1278 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 1281 of 6000 (check-extension vs without)
+Finished game 1280 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 1282 of 6000 (without vs check-extension)
+Finished game 1281 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 1283 of 6000 (check-extension vs without)
+Finished game 1282 (without vs check-extension): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 1284 of 6000 (without vs check-extension)
+Finished game 1283 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 1285 of 6000 (check-extension vs without)
+Finished game 1284 (without vs check-extension): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 1286 of 6000 (without vs check-extension)
+Finished game 1285 (check-extension vs without): 0-1 {Black mates}
+Started game 1287 of 6000 (check-extension vs without)
+Finished game 1286 (without vs check-extension): 1-0 {White mates}
+Started game 1288 of 6000 (without vs check-extension)
+Finished game 1288 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 1289 of 6000 (check-extension vs without)
+Finished game 1287 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 1290 of 6000 (without vs check-extension)
+Finished game 1290 (without vs check-extension): 0-1 {Black mates}
+Started game 1291 of 6000 (check-extension vs without)
+Finished game 1289 (check-extension vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 1292 of 6000 (without vs check-extension)
+Finished game 1291 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 1293 of 6000 (check-extension vs without)
+Finished game 1292 (without vs check-extension): 1-0 {White mates}
+Started game 1294 of 6000 (without vs check-extension)
+Finished game 1293 (check-extension vs without): 1-0 {White mates}
+Started game 1295 of 6000 (check-extension vs without)
+Finished game 1294 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 1296 of 6000 (without vs check-extension)
+Finished game 1296 (without vs check-extension): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 1297 of 6000 (check-extension vs without)
+Finished game 1295 (check-extension vs without): 1/2-1/2 {Draw by fifty moves rule}
+Started game 1298 of 6000 (without vs check-extension)
+Finished game 1297 (check-extension vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 1299 of 6000 (check-extension vs without)
+Finished game 1299 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 1300 of 6000 (without vs check-extension)
+Finished game 1298 (without vs check-extension): 1/2-1/2 {Draw by fifty moves rule}
+Started game 1301 of 6000 (check-extension vs without)
+Finished game 1301 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 1302 of 6000 (without vs check-extension)
+Finished game 1300 (without vs check-extension): 1-0 {White wins by adjudication}
+--------------------------------------------------
+Results of check-extension vs without (20000 nodes, NULL, 16MB, openings.epd):
+Elo: 25.97 +/- 15.98, nElo: 30.84 +/- 18.89
+LOS: 99.93 %, DrawRatio: 34.00 %, PairsRatio: 1.29
+Games: 1300, Wins: 521, Losses: 424, Draws: 355, Points: 698.5 (53.73 %)
+Ptnml(0-2): [63, 124, 221, 137, 105], WL/DD Ratio: 3.70
+LLR: 2.77 (94.0%) (-2.94, 2.94) [0.00, 10.00]
+--------------------------------------------------
+Started game 1303 of 6000 (check-extension vs without)
+Finished game 1302 (without vs check-extension): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 1304 of 6000 (without vs check-extension)
+Finished game 1304 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 1305 of 6000 (check-extension vs without)
+Finished game 1305 (check-extension vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 1306 of 6000 (without vs check-extension)
+Finished game 1303 (check-extension vs without): 0-1 {Black mates}
+Started game 1307 of 6000 (check-extension vs without)
+Finished game 1306 (without vs check-extension): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 1308 of 6000 (without vs check-extension)
+Finished game 1307 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 1309 of 6000 (check-extension vs without)
+Finished game 1308 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 1310 of 6000 (without vs check-extension)
+Finished game 1309 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 1311 of 6000 (check-extension vs without)
+Finished game 1311 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 1312 of 6000 (without vs check-extension)
+Finished game 1310 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 1313 of 6000 (check-extension vs without)
+Finished game 1313 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 1314 of 6000 (without vs check-extension)
+Finished game 1312 (without vs check-extension): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 1315 of 6000 (check-extension vs without)
+Finished game 1314 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 1316 of 6000 (without vs check-extension)
+Finished game 1316 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 1317 of 6000 (check-extension vs without)
+Finished game 1315 (check-extension vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 1318 of 6000 (without vs check-extension)
+Finished game 1317 (check-extension vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 1319 of 6000 (check-extension vs without)
+Finished game 1318 (without vs check-extension): 1/2-1/2 {Draw by insufficient mating material}
+Started game 1320 of 6000 (without vs check-extension)
+Finished game 1319 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 1321 of 6000 (check-extension vs without)
+Finished game 1320 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 1322 of 6000 (without vs check-extension)
+Finished game 1322 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 1323 of 6000 (check-extension vs without)
+Finished game 1321 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 1324 of 6000 (without vs check-extension)
+Finished game 1323 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 1325 of 6000 (check-extension vs without)
+Finished game 1324 (without vs check-extension): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 1326 of 6000 (without vs check-extension)
+Finished game 1325 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 1327 of 6000 (check-extension vs without)
+Finished game 1326 (without vs check-extension): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 1328 of 6000 (without vs check-extension)
+Finished game 1328 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 1329 of 6000 (check-extension vs without)
+Finished game 1327 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 1330 of 6000 (without vs check-extension)
+Finished game 1329 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 1331 of 6000 (check-extension vs without)
+Finished game 1330 (without vs check-extension): 1-0 {White mates}
+Started game 1332 of 6000 (without vs check-extension)
+Finished game 1331 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 1333 of 6000 (check-extension vs without)
+Finished game 1332 (without vs check-extension): 1/2-1/2 {Draw by insufficient mating material}
+Started game 1334 of 6000 (without vs check-extension)
+Finished game 1333 (check-extension vs without): 0-1 {Black mates}
+Started game 1335 of 6000 (check-extension vs without)
+Finished game 1334 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 1336 of 6000 (without vs check-extension)
+Finished game 1335 (check-extension vs without): 0-1 {Black mates}
+Started game 1337 of 6000 (check-extension vs without)
+Finished game 1337 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 1338 of 6000 (without vs check-extension)
+Finished game 1336 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 1339 of 6000 (check-extension vs without)
+Finished game 1338 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 1340 of 6000 (without vs check-extension)
+Finished game 1339 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 1341 of 6000 (check-extension vs without)
+Finished game 1340 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 1342 of 6000 (without vs check-extension)
+Finished game 1341 (check-extension vs without): 1/2-1/2 {Draw by adjudication}
+Started game 1343 of 6000 (check-extension vs without)
+Finished game 1342 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 1344 of 6000 (without vs check-extension)
+Finished game 1343 (check-extension vs without): 1-0 {White mates}
+Started game 1345 of 6000 (check-extension vs without)
+Finished game 1344 (without vs check-extension): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 1346 of 6000 (without vs check-extension)
+Finished game 1346 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 1347 of 6000 (check-extension vs without)
+Finished game 1345 (check-extension vs without): 1/2-1/2 {Draw by fifty moves rule}
+Started game 1348 of 6000 (without vs check-extension)
+Finished game 1347 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 1349 of 6000 (check-extension vs without)
+Finished game 1348 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 1350 of 6000 (without vs check-extension)
+Finished game 1349 (check-extension vs without): 0-1 {Black mates}
+Started game 1351 of 6000 (check-extension vs without)
+Finished game 1350 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 1352 of 6000 (without vs check-extension)
+Finished game 1352 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 1353 of 6000 (check-extension vs without)
+Finished game 1351 (check-extension vs without): 1-0 {White mates}
+Started game 1354 of 6000 (without vs check-extension)
+Finished game 1353 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 1355 of 6000 (check-extension vs without)
+Finished game 1355 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 1356 of 6000 (without vs check-extension)
+Finished game 1354 (without vs check-extension): 1/2-1/2 {Draw by insufficient mating material}
+Started game 1357 of 6000 (check-extension vs without)
+Finished game 1356 (without vs check-extension): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 1358 of 6000 (without vs check-extension)
+Finished game 1357 (check-extension vs without): 0-1 {Black mates}
+Started game 1359 of 6000 (check-extension vs without)
+Finished game 1358 (without vs check-extension): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 1360 of 6000 (without vs check-extension)
+Finished game 1359 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 1361 of 6000 (check-extension vs without)
+Finished game 1360 (without vs check-extension): 0-1 {Black mates}
+Started game 1362 of 6000 (without vs check-extension)
+Finished game 1362 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 1363 of 6000 (check-extension vs without)
+Finished game 1361 (check-extension vs without): 1/2-1/2 {Draw by adjudication}
+Started game 1364 of 6000 (without vs check-extension)
+Finished game 1363 (check-extension vs without): 1/2-1/2 {Draw by stalemate}
+Started game 1365 of 6000 (check-extension vs without)
+Finished game 1364 (without vs check-extension): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 1366 of 6000 (without vs check-extension)
+Finished game 1365 (check-extension vs without): 1/2-1/2 {Draw by insufficient mating material}
+Started game 1367 of 6000 (check-extension vs without)
+Finished game 1366 (without vs check-extension): 1-0 {White mates}
+Started game 1368 of 6000 (without vs check-extension)
+Finished game 1367 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 1369 of 6000 (check-extension vs without)
+Finished game 1368 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 1370 of 6000 (without vs check-extension)
+Finished game 1369 (check-extension vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 1371 of 6000 (check-extension vs without)
+Finished game 1370 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 1372 of 6000 (without vs check-extension)
+Finished game 1371 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 1373 of 6000 (check-extension vs without)
+Finished game 1372 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 1374 of 6000 (without vs check-extension)
+Finished game 1373 (check-extension vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 1375 of 6000 (check-extension vs without)
+Finished game 1375 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 1376 of 6000 (without vs check-extension)
+Finished game 1374 (without vs check-extension): 1-0 {White wins by adjudication}
+Started game 1377 of 6000 (check-extension vs without)
+Finished game 1376 (without vs check-extension): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 1378 of 6000 (without vs check-extension)
+Finished game 1377 (check-extension vs without): 0-1 {Black wins by adjudication}
+Started game 1379 of 6000 (check-extension vs without)
+Finished game 1378 (without vs check-extension): 0-1 {Black mates}
+Started game 1380 of 6000 (without vs check-extension)
+Finished game 1379 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 1381 of 6000 (check-extension vs without)
+Finished game 1380 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 1382 of 6000 (without vs check-extension)
+Finished game 1381 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 1383 of 6000 (check-extension vs without)
+Finished game 1383 (check-extension vs without): 1-0 {White wins by adjudication}
+Started game 1384 of 6000 (without vs check-extension)
+Finished game 1382 (without vs check-extension): 0-1 {Black wins by adjudication}
+Started game 1385 of 6000 (check-extension vs without)
+Finished game 1384 (without vs check-extension): 1/2-1/2 {Draw by 3-fold repetition}
+--------------------------------------------------
+Results of check-extension vs without (20000 nodes, NULL, 16MB, openings.epd):
+Elo: 25.90 +/- 15.37, nElo: 30.99 +/- 18.30
+LOS: 99.95 %, DrawRatio: 34.39 %, PairsRatio: 1.29
+Games: 1384, Wins: 554, Losses: 451, Draws: 379, Points: 743.5 (53.72 %)
+Ptnml(0-2): [65, 133, 238, 146, 110], WL/DD Ratio: 3.76
+LLR: 2.96 (100.6%) (-2.94, 2.94) [0.00, 10.00]
+--------------------------------------------------
+SPRT ([0.00, 10.00]) completed - H1 was accepted
+Finished match
+Total Time: 00:09:24 (hours:minutes:seconds)
+

@@ -1,0 +1,478 @@
+Indexing opening suite...
+Started game 1 of 6000 (pruning vs without)
+Started game 2 of 6000 (without vs pruning)
+Finished game 2 (without vs pruning): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 3 of 6000 (pruning vs without)
+Finished game 1 (pruning vs without): 1-0 {White wins by adjudication}
+Started game 4 of 6000 (without vs pruning)
+Finished game 3 (pruning vs without): 1-0 {White wins by adjudication}
+Started game 5 of 6000 (pruning vs without)
+Finished game 4 (without vs pruning): 0-1 {Black wins by adjudication}
+Started game 6 of 6000 (without vs pruning)
+Finished game 6 (without vs pruning): 0-1 {Black wins by adjudication}
+Started game 7 of 6000 (pruning vs without)
+Finished game 5 (pruning vs without): 1-0 {White wins by adjudication}
+Started game 8 of 6000 (without vs pruning)
+Finished game 7 (pruning vs without): 1-0 {White wins by adjudication}
+Started game 9 of 6000 (pruning vs without)
+Finished game 8 (without vs pruning): 0-1 {Black mates}
+Started game 10 of 6000 (without vs pruning)
+Finished game 9 (pruning vs without): 0-1 {Black wins by adjudication}
+Started game 11 of 6000 (pruning vs without)
+Finished game 10 (without vs pruning): 0-1 {Black wins by adjudication}
+Started game 12 of 6000 (without vs pruning)
+Finished game 11 (pruning vs without): 1-0 {White wins by adjudication}
+Started game 13 of 6000 (pruning vs without)
+Finished game 12 (without vs pruning): 0-1 {Black mates}
+Started game 14 of 6000 (without vs pruning)
+Finished game 13 (pruning vs without): 1-0 {White wins by adjudication}
+Started game 15 of 6000 (pruning vs without)
+Finished game 14 (without vs pruning): 1/2-1/2 {Draw by insufficient mating material}
+Started game 16 of 6000 (without vs pruning)
+Finished game 16 (without vs pruning): 0-1 {Black wins by adjudication}
+Started game 17 of 6000 (pruning vs without)
+Finished game 15 (pruning vs without): 1/2-1/2 {Draw by adjudication}
+Started game 18 of 6000 (without vs pruning)
+Finished game 18 (without vs pruning): 1-0 {White wins by adjudication}
+Started game 19 of 6000 (pruning vs without)
+Finished game 17 (pruning vs without): 1/2-1/2 {Draw by adjudication}
+Started game 20 of 6000 (without vs pruning)
+Finished game 20 (without vs pruning): 1-0 {White wins by adjudication}
+Started game 21 of 6000 (pruning vs without)
+Finished game 19 (pruning vs without): 1-0 {White wins by adjudication}
+Started game 22 of 6000 (without vs pruning)
+Finished game 21 (pruning vs without): 0-1 {Black wins by adjudication}
+Started game 23 of 6000 (pruning vs without)
+Finished game 22 (without vs pruning): 0-1 {Black wins by adjudication}
+Started game 24 of 6000 (without vs pruning)
+Finished game 23 (pruning vs without): 1-0 {White wins by adjudication}
+Started game 25 of 6000 (pruning vs without)
+Finished game 24 (without vs pruning): 0-1 {Black mates}
+Started game 26 of 6000 (without vs pruning)
+Finished game 26 (without vs pruning): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 27 of 6000 (pruning vs without)
+Finished game 25 (pruning vs without): 0-1 {Black mates}
+Started game 28 of 6000 (without vs pruning)
+Finished game 27 (pruning vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 29 of 6000 (pruning vs without)
+Finished game 28 (without vs pruning): 0-1 {Black wins by adjudication}
+Started game 30 of 6000 (without vs pruning)
+Finished game 30 (without vs pruning): 0-1 {Black mates}
+Started game 31 of 6000 (pruning vs without)
+Finished game 29 (pruning vs without): 1/2-1/2 {Draw by adjudication}
+Started game 32 of 6000 (without vs pruning)
+Finished game 32 (without vs pruning): 0-1 {Black wins by adjudication}
+Started game 33 of 6000 (pruning vs without)
+Finished game 33 (pruning vs without): 1/2-1/2 {Draw by adjudication}
+Started game 34 of 6000 (without vs pruning)
+Finished game 31 (pruning vs without): 1/2-1/2 {Draw by fifty moves rule}
+Started game 35 of 6000 (pruning vs without)
+Finished game 34 (without vs pruning): 0-1 {Black wins by adjudication}
+Started game 36 of 6000 (without vs pruning)
+Finished game 36 (without vs pruning): 0-1 {Black wins by adjudication}
+Started game 37 of 6000 (pruning vs without)
+Finished game 35 (pruning vs without): 1-0 {White wins by adjudication}
+Started game 38 of 6000 (without vs pruning)
+Finished game 37 (pruning vs without): 1-0 {White wins by adjudication}
+Started game 39 of 6000 (pruning vs without)
+Finished game 38 (without vs pruning): 1/2-1/2 {Draw by insufficient mating material}
+Started game 40 of 6000 (without vs pruning)
+Finished game 40 (without vs pruning): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 41 of 6000 (pruning vs without)
+Finished game 39 (pruning vs without): 1-0 {White wins by adjudication}
+Started game 42 of 6000 (without vs pruning)
+Finished game 41 (pruning vs without): 1-0 {White wins by adjudication}
+Started game 43 of 6000 (pruning vs without)
+Finished game 43 (pruning vs without): 1-0 {White wins by adjudication}
+Started game 44 of 6000 (without vs pruning)
+Finished game 42 (without vs pruning): 1-0 {White wins by adjudication}
+Started game 45 of 6000 (pruning vs without)
+Finished game 44 (without vs pruning): 0-1 {Black wins by adjudication}
+Started game 46 of 6000 (without vs pruning)
+Finished game 45 (pruning vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 47 of 6000 (pruning vs without)
+Finished game 46 (without vs pruning): 1-0 {White mates}
+Started game 48 of 6000 (without vs pruning)
+Finished game 47 (pruning vs without): 1-0 {White wins by adjudication}
+Started game 49 of 6000 (pruning vs without)
+Finished game 48 (without vs pruning): 0-1 {Black wins by adjudication}
+Started game 50 of 6000 (without vs pruning)
+Finished game 49 (pruning vs without): 1-0 {White wins by adjudication}
+Started game 51 of 6000 (pruning vs without)
+Finished game 50 (without vs pruning): 0-1 {Black wins by adjudication}
+Started game 52 of 6000 (without vs pruning)
+Finished game 51 (pruning vs without): 1-0 {White wins by adjudication}
+Started game 53 of 6000 (pruning vs without)
+Finished game 52 (without vs pruning): 1/2-1/2 {Draw by insufficient mating material}
+Started game 54 of 6000 (without vs pruning)
+Finished game 54 (without vs pruning): 0-1 {Black wins by adjudication}
+Started game 55 of 6000 (pruning vs without)
+Finished game 53 (pruning vs without): 1-0 {White mates}
+Started game 56 of 6000 (without vs pruning)
+Finished game 55 (pruning vs without): 1-0 {White mates}
+Started game 57 of 6000 (pruning vs without)
+Finished game 56 (without vs pruning): 1-0 {White wins by adjudication}
+Started game 58 of 6000 (without vs pruning)
+Finished game 57 (pruning vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 59 of 6000 (pruning vs without)
+Finished game 58 (without vs pruning): 0-1 {Black wins by adjudication}
+Started game 60 of 6000 (without vs pruning)
+Finished game 60 (without vs pruning): 0-1 {Black wins by adjudication}
+Started game 61 of 6000 (pruning vs without)
+Finished game 59 (pruning vs without): 0-1 {Black mates}
+Started game 62 of 6000 (without vs pruning)
+Finished game 61 (pruning vs without): 1-0 {White wins by adjudication}
+Started game 63 of 6000 (pruning vs without)
+Finished game 62 (without vs pruning): 1/2-1/2 {Draw by insufficient mating material}
+Started game 64 of 6000 (without vs pruning)
+Finished game 63 (pruning vs without): 1-0 {White wins by adjudication}
+Started game 65 of 6000 (pruning vs without)
+Finished game 64 (without vs pruning): 1-0 {White wins by adjudication}
+Started game 66 of 6000 (without vs pruning)
+Finished game 66 (without vs pruning): 0-1 {Black wins by adjudication}
+Started game 67 of 6000 (pruning vs without)
+Finished game 65 (pruning vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 68 of 6000 (without vs pruning)
+Finished game 67 (pruning vs without): 1-0 {White mates}
+Started game 69 of 6000 (pruning vs without)
+Finished game 69 (pruning vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 70 of 6000 (without vs pruning)
+Finished game 68 (without vs pruning): 0-1 {Black wins by adjudication}
+Started game 71 of 6000 (pruning vs without)
+Finished game 70 (without vs pruning): 0-1 {Black wins by adjudication}
+Started game 72 of 6000 (without vs pruning)
+Finished game 72 (without vs pruning): 0-1 {Black wins by adjudication}
+Started game 73 of 6000 (pruning vs without)
+Finished game 71 (pruning vs without): 1/2-1/2 {Draw by fifty moves rule}
+Started game 74 of 6000 (without vs pruning)
+Finished game 74 (without vs pruning): 1-0 {White mates}
+Started game 75 of 6000 (pruning vs without)
+Finished game 75 (pruning vs without): 1-0 {White wins by adjudication}
+Started game 76 of 6000 (without vs pruning)
+Finished game 73 (pruning vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 77 of 6000 (pruning vs without)
+Finished game 76 (without vs pruning): 0-1 {Black wins by adjudication}
+Started game 78 of 6000 (without vs pruning)
+Finished game 77 (pruning vs without): 0-1 {Black wins by adjudication}
+Started game 79 of 6000 (pruning vs without)
+Finished game 78 (without vs pruning): 0-1 {Black wins by adjudication}
+Started game 80 of 6000 (without vs pruning)
+Finished game 79 (pruning vs without): 0-1 {Black wins by adjudication}
+Started game 81 of 6000 (pruning vs without)
+Finished game 80 (without vs pruning): 1-0 {White mates}
+Started game 82 of 6000 (without vs pruning)
+Finished game 81 (pruning vs without): 0-1 {Black wins by adjudication}
+Started game 83 of 6000 (pruning vs without)
+Finished game 83 (pruning vs without): 0-1 {Black wins by adjudication}
+Started game 84 of 6000 (without vs pruning)
+Finished game 82 (without vs pruning): 0-1 {Black mates}
+Started game 85 of 6000 (pruning vs without)
+Finished game 84 (without vs pruning): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 86 of 6000 (without vs pruning)
+Finished game 85 (pruning vs without): 1-0 {White wins by adjudication}
+Started game 87 of 6000 (pruning vs without)
+Finished game 87 (pruning vs without): 1/2-1/2 {Draw by insufficient mating material}
+Started game 88 of 6000 (without vs pruning)
+Finished game 86 (without vs pruning): 0-1 {Black wins by adjudication}
+Started game 89 of 6000 (pruning vs without)
+Finished game 89 (pruning vs without): 1-0 {White wins by adjudication}
+Started game 90 of 6000 (without vs pruning)
+Finished game 88 (without vs pruning): 0-1 {Black wins by adjudication}
+Started game 91 of 6000 (pruning vs without)
+Finished game 90 (without vs pruning): 0-1 {Black mates}
+Started game 92 of 6000 (without vs pruning)
+Finished game 91 (pruning vs without): 1/2-1/2 {Draw by insufficient mating material}
+Started game 93 of 6000 (pruning vs without)
+Finished game 92 (without vs pruning): 0-1 {Black wins by adjudication}
+Started game 94 of 6000 (without vs pruning)
+Finished game 93 (pruning vs without): 1-0 {White wins by adjudication}
+Started game 95 of 6000 (pruning vs without)
+Finished game 94 (without vs pruning): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 96 of 6000 (without vs pruning)
+Finished game 95 (pruning vs without): 1-0 {White wins by adjudication}
+Started game 97 of 6000 (pruning vs without)
+Finished game 96 (without vs pruning): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 98 of 6000 (without vs pruning)
+Finished game 98 (without vs pruning): 0-1 {Black wins by adjudication}
+Started game 99 of 6000 (pruning vs without)
+Finished game 97 (pruning vs without): 0-1 {Black wins by adjudication}
+Started game 100 of 6000 (without vs pruning)
+Finished game 99 (pruning vs without): 1-0 {White wins by adjudication}
+Started game 101 of 6000 (pruning vs without)
+Finished game 100 (without vs pruning): 1-0 {White mates}
+--------------------------------------------------
+Results of pruning vs without (20000 nodes, NULL, 16MB, openings.epd):
+Elo: 147.19 +/- 59.30, nElo: 192.72 +/- 68.10
+LOS: 100.00 %, DrawRatio: 22.00 %, PairsRatio: 5.50
+Games: 100, Wins: 58, Losses: 18, Draws: 24, Points: 70.0 (70.00 %)
+Ptnml(0-2): [1, 5, 11, 19, 14], WL/DD Ratio: inf
+LLR: 1.18 (40.1%) (-2.94, 2.94) [0.00, 10.00]
+--------------------------------------------------
+Started game 102 of 6000 (without vs pruning)
+Finished game 101 (pruning vs without): 1-0 {White mates}
+Started game 103 of 6000 (pruning vs without)
+Finished game 102 (without vs pruning): 0-1 {Black wins by adjudication}
+Started game 104 of 6000 (without vs pruning)
+Finished game 104 (without vs pruning): 0-1 {Black wins by adjudication}
+Started game 105 of 6000 (pruning vs without)
+Finished game 103 (pruning vs without): 1/2-1/2 {Draw by adjudication}
+Started game 106 of 6000 (without vs pruning)
+Finished game 106 (without vs pruning): 0-1 {Black wins by adjudication}
+Started game 107 of 6000 (pruning vs without)
+Finished game 105 (pruning vs without): 0-1 {Black wins by adjudication}
+Started game 108 of 6000 (without vs pruning)
+Finished game 107 (pruning vs without): 1-0 {White wins by adjudication}
+Started game 109 of 6000 (pruning vs without)
+Finished game 108 (without vs pruning): 0-1 {Black wins by adjudication}
+Started game 110 of 6000 (without vs pruning)
+Finished game 110 (without vs pruning): 1-0 {White mates}
+Started game 111 of 6000 (pruning vs without)
+Finished game 109 (pruning vs without): 1/2-1/2 {Draw by adjudication}
+Started game 112 of 6000 (without vs pruning)
+Finished game 111 (pruning vs without): 1-0 {White wins by adjudication}
+Started game 113 of 6000 (pruning vs without)
+Finished game 112 (without vs pruning): 0-1 {Black wins by adjudication}
+Started game 114 of 6000 (without vs pruning)
+Finished game 113 (pruning vs without): 1-0 {White mates}
+Started game 115 of 6000 (pruning vs without)
+Finished game 114 (without vs pruning): 0-1 {Black mates}
+Started game 116 of 6000 (without vs pruning)
+Finished game 115 (pruning vs without): 0-1 {Black wins by adjudication}
+Started game 117 of 6000 (pruning vs without)
+Finished game 117 (pruning vs without): 1-0 {White wins by adjudication}
+Started game 118 of 6000 (without vs pruning)
+Finished game 116 (without vs pruning): 0-1 {Black wins by adjudication}
+Started game 119 of 6000 (pruning vs without)
+Finished game 118 (without vs pruning): 0-1 {Black wins by adjudication}
+Started game 120 of 6000 (without vs pruning)
+Finished game 119 (pruning vs without): 1-0 {White wins by adjudication}
+Started game 121 of 6000 (pruning vs without)
+Finished game 121 (pruning vs without): 0-1 {Black wins by adjudication}
+Started game 122 of 6000 (without vs pruning)
+Finished game 120 (without vs pruning): 0-1 {Black wins by adjudication}
+Started game 123 of 6000 (pruning vs without)
+Finished game 122 (without vs pruning): 0-1 {Black wins by adjudication}
+Started game 124 of 6000 (without vs pruning)
+Finished game 123 (pruning vs without): 1-0 {White wins by adjudication}
+Started game 125 of 6000 (pruning vs without)
+Finished game 124 (without vs pruning): 1-0 {White mates}
+Started game 126 of 6000 (without vs pruning)
+Finished game 125 (pruning vs without): 1-0 {White wins by adjudication}
+Started game 127 of 6000 (pruning vs without)
+Finished game 126 (without vs pruning): 0-1 {Black wins by adjudication}
+Started game 128 of 6000 (without vs pruning)
+Finished game 128 (without vs pruning): 0-1 {Black mates}
+Started game 129 of 6000 (pruning vs without)
+Finished game 127 (pruning vs without): 1/2-1/2 {Draw by fifty moves rule}
+Started game 130 of 6000 (without vs pruning)
+Finished game 130 (without vs pruning): 0-1 {Black wins by adjudication}
+Started game 131 of 6000 (pruning vs without)
+Finished game 131 (pruning vs without): 1-0 {White wins by adjudication}
+Started game 132 of 6000 (without vs pruning)
+Finished game 129 (pruning vs without): 1-0 {White mates}
+Started game 133 of 6000 (pruning vs without)
+Finished game 133 (pruning vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 134 of 6000 (without vs pruning)
+Finished game 132 (without vs pruning): 0-1 {Black wins by adjudication}
+Started game 135 of 6000 (pruning vs without)
+Finished game 135 (pruning vs without): 1-0 {White mates}
+Started game 136 of 6000 (without vs pruning)
+Finished game 134 (without vs pruning): 1-0 {White wins by adjudication}
+Started game 137 of 6000 (pruning vs without)
+Finished game 136 (without vs pruning): 0-1 {Black wins by adjudication}
+Started game 138 of 6000 (without vs pruning)
+Finished game 137 (pruning vs without): 1-0 {White wins by adjudication}
+Started game 139 of 6000 (pruning vs without)
+Finished game 139 (pruning vs without): 1/2-1/2 {Draw by insufficient mating material}
+Started game 140 of 6000 (without vs pruning)
+Finished game 138 (without vs pruning): 0-1 {Black mates}
+Started game 141 of 6000 (pruning vs without)
+Finished game 140 (without vs pruning): 1/2-1/2 {Draw by insufficient mating material}
+Started game 142 of 6000 (without vs pruning)
+Finished game 141 (pruning vs without): 1-0 {White wins by adjudication}
+Started game 143 of 6000 (pruning vs without)
+Finished game 143 (pruning vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 144 of 6000 (without vs pruning)
+Finished game 142 (without vs pruning): 0-1 {Black wins by adjudication}
+Started game 145 of 6000 (pruning vs without)
+Finished game 144 (without vs pruning): 0-1 {Black wins by adjudication}
+Started game 146 of 6000 (without vs pruning)
+Finished game 145 (pruning vs without): 0-1 {Black mates}
+Started game 147 of 6000 (pruning vs without)
+Finished game 146 (without vs pruning): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 148 of 6000 (without vs pruning)
+Finished game 147 (pruning vs without): 1-0 {White mates}
+Started game 149 of 6000 (pruning vs without)
+Finished game 148 (without vs pruning): 0-1 {Black wins by adjudication}
+Started game 150 of 6000 (without vs pruning)
+Finished game 149 (pruning vs without): 1-0 {White wins by adjudication}
+Started game 151 of 6000 (pruning vs without)
+Finished game 150 (without vs pruning): 0-1 {Black wins by adjudication}
+Started game 152 of 6000 (without vs pruning)
+Finished game 151 (pruning vs without): 1/2-1/2 {Draw by insufficient mating material}
+Started game 153 of 6000 (pruning vs without)
+Finished game 152 (without vs pruning): 1-0 {White mates}
+Started game 154 of 6000 (without vs pruning)
+Finished game 153 (pruning vs without): 0-1 {Black wins by adjudication}
+Started game 155 of 6000 (pruning vs without)
+Finished game 154 (without vs pruning): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 156 of 6000 (without vs pruning)
+Finished game 155 (pruning vs without): 1-0 {White mates}
+Started game 157 of 6000 (pruning vs without)
+Finished game 157 (pruning vs without): 1-0 {White wins by adjudication}
+Started game 158 of 6000 (without vs pruning)
+Finished game 156 (without vs pruning): 0-1 {Black wins by adjudication}
+Started game 159 of 6000 (pruning vs without)
+Finished game 158 (without vs pruning): 1-0 {White mates}
+Started game 160 of 6000 (without vs pruning)
+Finished game 159 (pruning vs without): 0-1 {Black wins by adjudication}
+Started game 161 of 6000 (pruning vs without)
+Finished game 160 (without vs pruning): 0-1 {Black mates}
+Started game 162 of 6000 (without vs pruning)
+Finished game 162 (without vs pruning): 0-1 {Black wins by adjudication}
+Started game 163 of 6000 (pruning vs without)
+Finished game 161 (pruning vs without): 1-0 {White wins by adjudication}
+Started game 164 of 6000 (without vs pruning)
+Finished game 163 (pruning vs without): 1-0 {White wins by adjudication}
+Started game 165 of 6000 (pruning vs without)
+Finished game 164 (without vs pruning): 0-1 {Black wins by adjudication}
+Started game 166 of 6000 (without vs pruning)
+Finished game 165 (pruning vs without): 0-1 {Black wins by adjudication}
+Started game 167 of 6000 (pruning vs without)
+Finished game 166 (without vs pruning): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 168 of 6000 (without vs pruning)
+Finished game 167 (pruning vs without): 0-1 {Black wins by adjudication}
+Started game 169 of 6000 (pruning vs without)
+Finished game 168 (without vs pruning): 0-1 {Black wins by adjudication}
+Started game 170 of 6000 (without vs pruning)
+Finished game 169 (pruning vs without): 1-0 {White wins by adjudication}
+Started game 171 of 6000 (pruning vs without)
+Finished game 171 (pruning vs without): 1-0 {White wins by adjudication}
+Started game 172 of 6000 (without vs pruning)
+Finished game 170 (without vs pruning): 1/2-1/2 {Draw by fifty moves rule}
+Started game 173 of 6000 (pruning vs without)
+Finished game 172 (without vs pruning): 0-1 {Black wins by adjudication}
+Started game 174 of 6000 (without vs pruning)
+Finished game 173 (pruning vs without): 1-0 {White wins by adjudication}
+Started game 175 of 6000 (pruning vs without)
+Finished game 174 (without vs pruning): 0-1 {Black wins by adjudication}
+Started game 176 of 6000 (without vs pruning)
+Finished game 176 (without vs pruning): 0-1 {Black wins by adjudication}
+Started game 177 of 6000 (pruning vs without)
+Finished game 175 (pruning vs without): 1-0 {White wins by adjudication}
+Started game 178 of 6000 (without vs pruning)
+Finished game 177 (pruning vs without): 1/2-1/2 {Draw by insufficient mating material}
+Started game 179 of 6000 (pruning vs without)
+Finished game 178 (without vs pruning): 1-0 {White wins by adjudication}
+Started game 180 of 6000 (without vs pruning)
+Finished game 179 (pruning vs without): 0-1 {Black wins by adjudication}
+Started game 181 of 6000 (pruning vs without)
+Finished game 180 (without vs pruning): 0-1 {Black wins by adjudication}
+Started game 182 of 6000 (without vs pruning)
+Finished game 181 (pruning vs without): 1-0 {White wins by adjudication}
+Started game 183 of 6000 (pruning vs without)
+Finished game 182 (without vs pruning): 1-0 {White mates}
+Started game 184 of 6000 (without vs pruning)
+Finished game 184 (without vs pruning): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 185 of 6000 (pruning vs without)
+Finished game 183 (pruning vs without): 1-0 {White wins by adjudication}
+Started game 186 of 6000 (without vs pruning)
+Finished game 185 (pruning vs without): 0-1 {Black wins by adjudication}
+Started game 187 of 6000 (pruning vs without)
+Finished game 186 (without vs pruning): 0-1 {Black wins by adjudication}
+Started game 188 of 6000 (without vs pruning)
+Finished game 187 (pruning vs without): 0-1 {Black mates}
+Started game 189 of 6000 (pruning vs without)
+Finished game 188 (without vs pruning): 0-1 {Black wins by adjudication}
+Started game 190 of 6000 (without vs pruning)
+Finished game 190 (without vs pruning): 0-1 {Black wins by adjudication}
+Started game 191 of 6000 (pruning vs without)
+Finished game 189 (pruning vs without): 0-1 {Black wins by adjudication}
+Started game 192 of 6000 (without vs pruning)
+Finished game 192 (without vs pruning): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 193 of 6000 (pruning vs without)
+Finished game 191 (pruning vs without): 1-0 {White wins by adjudication}
+Started game 194 of 6000 (without vs pruning)
+Finished game 194 (without vs pruning): 0-1 {Black wins by adjudication}
+Started game 195 of 6000 (pruning vs without)
+Finished game 193 (pruning vs without): 1/2-1/2 {Draw by adjudication}
+Started game 196 of 6000 (without vs pruning)
+Finished game 196 (without vs pruning): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 197 of 6000 (pruning vs without)
+Finished game 195 (pruning vs without): 1-0 {White wins by adjudication}
+Started game 198 of 6000 (without vs pruning)
+Finished game 197 (pruning vs without): 1-0 {White wins by adjudication}
+Started game 199 of 6000 (pruning vs without)
+Finished game 198 (without vs pruning): 0-1 {Black wins by adjudication}
+Started game 200 of 6000 (without vs pruning)
+Finished game 199 (pruning vs without): 1-0 {White wins by adjudication}
+Started game 201 of 6000 (pruning vs without)
+Finished game 200 (without vs pruning): 0-1 {Black wins by adjudication}
+--------------------------------------------------
+Results of pruning vs without (20000 nodes, NULL, 16MB, openings.epd):
+Elo: 157.66 +/- 44.90, nElo: 194.94 +/- 48.15
+LOS: 100.00 %, DrawRatio: 24.00 %, PairsRatio: 4.85
+Games: 200, Wins: 122, Losses: 37, Draws: 41, Points: 142.5 (71.25 %)
+Ptnml(0-2): [1, 12, 24, 27, 36], WL/DD Ratio: 23.00
+LLR: 2.50 (84.9%) (-2.94, 2.94) [0.00, 10.00]
+--------------------------------------------------
+Started game 202 of 6000 (without vs pruning)
+Finished game 201 (pruning vs without): 1-0 {White mates}
+Started game 203 of 6000 (pruning vs without)
+Finished game 202 (without vs pruning): 0-1 {Black wins by adjudication}
+Started game 204 of 6000 (without vs pruning)
+Finished game 203 (pruning vs without): 1-0 {White mates}
+Started game 205 of 6000 (pruning vs without)
+Finished game 204 (without vs pruning): 0-1 {Black wins by adjudication}
+Started game 206 of 6000 (without vs pruning)
+Finished game 205 (pruning vs without): 1-0 {White wins by adjudication}
+Started game 207 of 6000 (pruning vs without)
+Finished game 206 (without vs pruning): 0-1 {Black wins by adjudication}
+Started game 208 of 6000 (without vs pruning)
+Finished game 207 (pruning vs without): 1-0 {White wins by adjudication}
+Started game 209 of 6000 (pruning vs without)
+Finished game 208 (without vs pruning): 0-1 {Black wins by adjudication}
+Started game 210 of 6000 (without vs pruning)
+Finished game 209 (pruning vs without): 1-0 {White mates}
+Started game 211 of 6000 (pruning vs without)
+Finished game 210 (without vs pruning): 1/2-1/2 {Draw by stalemate}
+Started game 212 of 6000 (without vs pruning)
+Finished game 212 (without vs pruning): 0-1 {Black wins by adjudication}
+Started game 213 of 6000 (pruning vs without)
+Finished game 211 (pruning vs without): 1-0 {White wins by adjudication}
+Started game 214 of 6000 (without vs pruning)
+Finished game 214 (without vs pruning): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 215 of 6000 (pruning vs without)
+Finished game 213 (pruning vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 216 of 6000 (without vs pruning)
+Finished game 215 (pruning vs without): 1-0 {White wins by adjudication}
+Started game 217 of 6000 (pruning vs without)
+Finished game 216 (without vs pruning): 0-1 {Black mates}
+Started game 218 of 6000 (without vs pruning)
+Finished game 217 (pruning vs without): 1/2-1/2 {Draw by fifty moves rule}
+Started game 219 of 6000 (pruning vs without)
+Finished game 218 (without vs pruning): 0-1 {Black wins by adjudication}
+Started game 220 of 6000 (without vs pruning)
+Finished game 219 (pruning vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 221 of 6000 (pruning vs without)
+Finished game 220 (without vs pruning): 0-1 {Black wins by adjudication}
+Started game 222 of 6000 (without vs pruning)
+Finished game 221 (pruning vs without): 1-0 {White wins by adjudication}
+Started game 223 of 6000 (pruning vs without)
+Finished game 222 (without vs pruning): 0-1 {Black mates}
+Started game 224 of 6000 (without vs pruning)
+Finished game 223 (pruning vs without): 1-0 {White wins by adjudication}
+Started game 225 of 6000 (pruning vs without)
+Finished game 224 (without vs pruning): 0-1 {Black wins by adjudication}
+--------------------------------------------------
+Results of pruning vs without (20000 nodes, NULL, 16MB, openings.epd):
+Elo: 174.68 +/- 43.78, nElo: 215.57 +/- 45.50
+LOS: 100.00 %, DrawRatio: 22.32 %, PairsRatio: 5.69
+Games: 224, Wins: 141, Losses: 37, Draws: 46, Points: 164.0 (73.21 %)
+Ptnml(0-2): [1, 12, 25, 30, 44], WL/DD Ratio: 11.50
+LLR: 2.95 (100.2%) (-2.94, 2.94) [0.00, 10.00]
+--------------------------------------------------
+SPRT ([0.00, 10.00]) completed - H1 was accepted
+Finished match
+Total Time: 00:01:33 (hours:minutes:seconds)
+

@@ -1,0 +1,722 @@
+Indexing opening suite...
+Started game 1 of 6000 (see vs without)
+Started game 2 of 6000 (without vs see)
+Finished game 2 (without vs see): 0-1 {Black wins by adjudication}
+Started game 3 of 6000 (see vs without)
+Finished game 1 (see vs without): 1-0 {White wins by adjudication}
+Started game 4 of 6000 (without vs see)
+Finished game 4 (without vs see): 1-0 {White wins by adjudication}
+Started game 5 of 6000 (see vs without)
+Finished game 3 (see vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 6 of 6000 (without vs see)
+Finished game 6 (without vs see): 0-1 {Black mates}
+Started game 7 of 6000 (see vs without)
+Finished game 5 (see vs without): 0-1 {Black wins by adjudication}
+Started game 8 of 6000 (without vs see)
+Finished game 8 (without vs see): 0-1 {Black wins by adjudication}
+Started game 9 of 6000 (see vs without)
+Finished game 7 (see vs without): 1/2-1/2 {Draw by fifty moves rule}
+Started game 10 of 6000 (without vs see)
+Finished game 10 (without vs see): 1-0 {White wins by adjudication}
+Started game 11 of 6000 (see vs without)
+Finished game 9 (see vs without): 1-0 {White wins by adjudication}
+Started game 12 of 6000 (without vs see)
+Finished game 11 (see vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 13 of 6000 (see vs without)
+Finished game 12 (without vs see): 0-1 {Black wins by adjudication}
+Started game 14 of 6000 (without vs see)
+Finished game 14 (without vs see): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 15 of 6000 (see vs without)
+Finished game 13 (see vs without): 1-0 {White mates}
+Started game 16 of 6000 (without vs see)
+Finished game 15 (see vs without): 0-1 {Black wins by adjudication}
+Started game 17 of 6000 (see vs without)
+Finished game 16 (without vs see): 0-1 {Black wins by adjudication}
+Started game 18 of 6000 (without vs see)
+Finished game 17 (see vs without): 1-0 {White wins by adjudication}
+Started game 19 of 6000 (see vs without)
+Finished game 18 (without vs see): 0-1 {Black wins by adjudication}
+Started game 20 of 6000 (without vs see)
+Finished game 19 (see vs without): 1-0 {White wins by adjudication}
+Started game 21 of 6000 (see vs without)
+Finished game 20 (without vs see): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 22 of 6000 (without vs see)
+Finished game 21 (see vs without): 1-0 {White wins by adjudication}
+Started game 23 of 6000 (see vs without)
+Finished game 22 (without vs see): 0-1 {Black wins by adjudication}
+Started game 24 of 6000 (without vs see)
+Finished game 23 (see vs without): 1-0 {White mates}
+Started game 25 of 6000 (see vs without)
+Finished game 24 (without vs see): 1-0 {White wins by adjudication}
+Started game 26 of 6000 (without vs see)
+Finished game 25 (see vs without): 1-0 {White wins by adjudication}
+Started game 27 of 6000 (see vs without)
+Finished game 26 (without vs see): 0-1 {Black wins by adjudication}
+Started game 28 of 6000 (without vs see)
+Finished game 28 (without vs see): 0-1 {Black wins by adjudication}
+Started game 29 of 6000 (see vs without)
+Finished game 27 (see vs without): 1-0 {White mates}
+Started game 30 of 6000 (without vs see)
+Finished game 30 (without vs see): 0-1 {Black wins by adjudication}
+Started game 31 of 6000 (see vs without)
+Finished game 29 (see vs without): 1-0 {White mates}
+Started game 32 of 6000 (without vs see)
+Finished game 32 (without vs see): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 33 of 6000 (see vs without)
+Finished game 31 (see vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 34 of 6000 (without vs see)
+Finished game 34 (without vs see): 0-1 {Black wins by adjudication}
+Started game 35 of 6000 (see vs without)
+Finished game 33 (see vs without): 0-1 {Black wins by adjudication}
+Started game 36 of 6000 (without vs see)
+Finished game 36 (without vs see): 0-1 {Black mates}
+Started game 37 of 6000 (see vs without)
+Finished game 35 (see vs without): 0-1 {Black wins by adjudication}
+Started game 38 of 6000 (without vs see)
+Finished game 37 (see vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 39 of 6000 (see vs without)
+Finished game 38 (without vs see): 0-1 {Black wins by adjudication}
+Started game 40 of 6000 (without vs see)
+Finished game 39 (see vs without): 1-0 {White wins by adjudication}
+Started game 41 of 6000 (see vs without)
+Finished game 40 (without vs see): 0-1 {Black wins by adjudication}
+Started game 42 of 6000 (without vs see)
+Finished game 42 (without vs see): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 43 of 6000 (see vs without)
+Finished game 41 (see vs without): 1/2-1/2 {Draw by fifty moves rule}
+Started game 44 of 6000 (without vs see)
+Finished game 43 (see vs without): 1-0 {White wins by adjudication}
+Started game 45 of 6000 (see vs without)
+Finished game 44 (without vs see): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 46 of 6000 (without vs see)
+Finished game 45 (see vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 47 of 6000 (see vs without)
+Finished game 47 (see vs without): 1/2-1/2 {Draw by insufficient mating material}
+Started game 48 of 6000 (without vs see)
+Finished game 46 (without vs see): 1/2-1/2 {Draw by adjudication}
+Started game 49 of 6000 (see vs without)
+Finished game 48 (without vs see): 0-1 {Black wins by adjudication}
+Started game 50 of 6000 (without vs see)
+Finished game 49 (see vs without): 1-0 {White wins by adjudication}
+Started game 51 of 6000 (see vs without)
+Finished game 50 (without vs see): 0-1 {Black wins by adjudication}
+Started game 52 of 6000 (without vs see)
+Finished game 51 (see vs without): 0-1 {Black wins by adjudication}
+Started game 53 of 6000 (see vs without)
+Finished game 52 (without vs see): 1-0 {White wins by adjudication}
+Started game 54 of 6000 (without vs see)
+Finished game 53 (see vs without): 0-1 {Black wins by adjudication}
+Started game 55 of 6000 (see vs without)
+Finished game 55 (see vs without): 1-0 {White wins by adjudication}
+Started game 56 of 6000 (without vs see)
+Finished game 54 (without vs see): 1/2-1/2 {Draw by fifty moves rule}
+Started game 57 of 6000 (see vs without)
+Finished game 56 (without vs see): 0-1 {Black wins by adjudication}
+Started game 58 of 6000 (without vs see)
+Finished game 57 (see vs without): 1-0 {White wins by adjudication}
+Started game 59 of 6000 (see vs without)
+Finished game 58 (without vs see): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 60 of 6000 (without vs see)
+Finished game 60 (without vs see): 0-1 {Black wins by adjudication}
+Started game 61 of 6000 (see vs without)
+Finished game 59 (see vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 62 of 6000 (without vs see)
+Finished game 62 (without vs see): 1-0 {White mates}
+Started game 63 of 6000 (see vs without)
+Finished game 61 (see vs without): 1-0 {White mates}
+Started game 64 of 6000 (without vs see)
+Finished game 63 (see vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 65 of 6000 (see vs without)
+Finished game 64 (without vs see): 1-0 {White wins by adjudication}
+Started game 66 of 6000 (without vs see)
+Finished game 65 (see vs without): 1-0 {White wins by adjudication}
+Started game 67 of 6000 (see vs without)
+Finished game 66 (without vs see): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 68 of 6000 (without vs see)
+Finished game 67 (see vs without): 0-1 {Black wins by adjudication}
+Started game 69 of 6000 (see vs without)
+Finished game 68 (without vs see): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 70 of 6000 (without vs see)
+Finished game 69 (see vs without): 1-0 {White mates}
+Started game 71 of 6000 (see vs without)
+Finished game 71 (see vs without): 0-1 {Black mates}
+Started game 72 of 6000 (without vs see)
+Finished game 70 (without vs see): 0-1 {Black wins by adjudication}
+Started game 73 of 6000 (see vs without)
+Finished game 73 (see vs without): 1-0 {White wins by adjudication}
+Started game 74 of 6000 (without vs see)
+Finished game 72 (without vs see): 1-0 {White mates}
+Started game 75 of 6000 (see vs without)
+Finished game 74 (without vs see): 1-0 {White wins by adjudication}
+Started game 76 of 6000 (without vs see)
+Finished game 75 (see vs without): 1-0 {White wins by adjudication}
+Started game 77 of 6000 (see vs without)
+Finished game 76 (without vs see): 0-1 {Black wins by adjudication}
+Started game 78 of 6000 (without vs see)
+Finished game 77 (see vs without): 1-0 {White wins by adjudication}
+Started game 79 of 6000 (see vs without)
+Finished game 78 (without vs see): 0-1 {Black wins by adjudication}
+Started game 80 of 6000 (without vs see)
+Finished game 79 (see vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 81 of 6000 (see vs without)
+Finished game 81 (see vs without): 0-1 {Black wins by adjudication}
+Started game 82 of 6000 (without vs see)
+Finished game 80 (without vs see): 1-0 {White wins by adjudication}
+Started game 83 of 6000 (see vs without)
+Finished game 82 (without vs see): 0-1 {Black wins by adjudication}
+Started game 84 of 6000 (without vs see)
+Finished game 83 (see vs without): 1/2-1/2 {Draw by insufficient mating material}
+Started game 85 of 6000 (see vs without)
+Finished game 84 (without vs see): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 86 of 6000 (without vs see)
+Finished game 86 (without vs see): 0-1 {Black mates}
+Started game 87 of 6000 (see vs without)
+Finished game 85 (see vs without): 1-0 {White wins by adjudication}
+Started game 88 of 6000 (without vs see)
+Finished game 88 (without vs see): 0-1 {Black wins by adjudication}
+Started game 89 of 6000 (see vs without)
+Finished game 87 (see vs without): 1-0 {White wins by adjudication}
+Started game 90 of 6000 (without vs see)
+Finished game 89 (see vs without): 1-0 {White mates}
+Started game 91 of 6000 (see vs without)
+Finished game 90 (without vs see): 0-1 {Black wins by adjudication}
+Started game 92 of 6000 (without vs see)
+Finished game 91 (see vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 93 of 6000 (see vs without)
+Finished game 92 (without vs see): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 94 of 6000 (without vs see)
+Finished game 93 (see vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 95 of 6000 (see vs without)
+Finished game 95 (see vs without): 1-0 {White wins by adjudication}
+Started game 96 of 6000 (without vs see)
+Finished game 94 (without vs see): 0-1 {Black mates}
+Started game 97 of 6000 (see vs without)
+Finished game 96 (without vs see): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 98 of 6000 (without vs see)
+Finished game 97 (see vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 99 of 6000 (see vs without)
+Finished game 98 (without vs see): 1-0 {White wins by adjudication}
+Started game 100 of 6000 (without vs see)
+Finished game 99 (see vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 101 of 6000 (see vs without)
+Finished game 100 (without vs see): 0-1 {Black wins by adjudication}
+--------------------------------------------------
+Results of see vs without (20000 nodes, NULL, 16MB, openings.epd):
+Elo: 119.11 +/- 62.60, nElo: 141.97 +/- 68.10
+LOS: 100.00 %, DrawRatio: 28.00 %, PairsRatio: 3.50
+Games: 100, Wins: 52, Losses: 19, Draws: 29, Points: 66.5 (66.50 %)
+Ptnml(0-2): [2, 6, 14, 13, 15], WL/DD Ratio: 1.80
+LLR: 0.98 (33.3%) (-2.94, 2.94) [0.00, 10.00]
+--------------------------------------------------
+Started game 102 of 6000 (without vs see)
+Finished game 102 (without vs see): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 103 of 6000 (see vs without)
+Finished game 101 (see vs without): 1-0 {White wins by adjudication}
+Started game 104 of 6000 (without vs see)
+Finished game 103 (see vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 105 of 6000 (see vs without)
+Finished game 104 (without vs see): 1-0 {White wins by adjudication}
+Started game 106 of 6000 (without vs see)
+Finished game 105 (see vs without): 1/2-1/2 {Draw by adjudication}
+Started game 107 of 6000 (see vs without)
+Finished game 106 (without vs see): 0-1 {Black wins by adjudication}
+Started game 108 of 6000 (without vs see)
+Finished game 107 (see vs without): 0-1 {Black wins by adjudication}
+Started game 109 of 6000 (see vs without)
+Finished game 108 (without vs see): 0-1 {Black wins by adjudication}
+Started game 110 of 6000 (without vs see)
+Finished game 109 (see vs without): 1/2-1/2 {Draw by insufficient mating material}
+Started game 111 of 6000 (see vs without)
+Finished game 110 (without vs see): 0-1 {Black wins by adjudication}
+Started game 112 of 6000 (without vs see)
+Finished game 112 (without vs see): 1-0 {White wins by adjudication}
+Started game 113 of 6000 (see vs without)
+Finished game 111 (see vs without): 1-0 {White wins by adjudication}
+Started game 114 of 6000 (without vs see)
+Finished game 113 (see vs without): 0-1 {Black wins by adjudication}
+Started game 115 of 6000 (see vs without)
+Finished game 114 (without vs see): 0-1 {Black wins by adjudication}
+Started game 116 of 6000 (without vs see)
+Finished game 115 (see vs without): 0-1 {Black mates}
+Started game 117 of 6000 (see vs without)
+Finished game 116 (without vs see): 1-0 {White wins by adjudication}
+Started game 118 of 6000 (without vs see)
+Finished game 117 (see vs without): 1-0 {White mates}
+Started game 119 of 6000 (see vs without)
+Finished game 119 (see vs without): 0-1 {Black wins by adjudication}
+Started game 120 of 6000 (without vs see)
+Finished game 120 (without vs see): 1-0 {White mates}
+Started game 121 of 6000 (see vs without)
+Finished game 121 (see vs without): 1-0 {White wins by adjudication}
+Started game 122 of 6000 (without vs see)
+Finished game 118 (without vs see): 1/2-1/2 {Draw by fifty moves rule}
+Started game 123 of 6000 (see vs without)
+Finished game 123 (see vs without): 1-0 {White wins by adjudication}
+Started game 124 of 6000 (without vs see)
+Finished game 122 (without vs see): 1-0 {White wins by adjudication}
+Started game 125 of 6000 (see vs without)
+Finished game 124 (without vs see): 1-0 {White wins by adjudication}
+Started game 126 of 6000 (without vs see)
+Finished game 125 (see vs without): 1-0 {White wins by adjudication}
+Started game 127 of 6000 (see vs without)
+Finished game 126 (without vs see): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 128 of 6000 (without vs see)
+Finished game 127 (see vs without): 1-0 {White wins by adjudication}
+Started game 129 of 6000 (see vs without)
+Finished game 128 (without vs see): 1-0 {White wins by adjudication}
+Started game 130 of 6000 (without vs see)
+Finished game 129 (see vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 131 of 6000 (see vs without)
+Finished game 130 (without vs see): 1-0 {White wins by adjudication}
+Started game 132 of 6000 (without vs see)
+Finished game 131 (see vs without): 0-1 {Black wins by adjudication}
+Started game 133 of 6000 (see vs without)
+Finished game 133 (see vs without): 1-0 {White mates}
+Started game 134 of 6000 (without vs see)
+Finished game 132 (without vs see): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 135 of 6000 (see vs without)
+Finished game 134 (without vs see): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 136 of 6000 (without vs see)
+Finished game 135 (see vs without): 1-0 {White mates}
+Started game 137 of 6000 (see vs without)
+Finished game 136 (without vs see): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 138 of 6000 (without vs see)
+Finished game 137 (see vs without): 1-0 {White wins by adjudication}
+Started game 139 of 6000 (see vs without)
+Finished game 138 (without vs see): 0-1 {Black mates}
+Started game 140 of 6000 (without vs see)
+Finished game 140 (without vs see): 0-1 {Black wins by adjudication}
+Started game 141 of 6000 (see vs without)
+Finished game 141 (see vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 142 of 6000 (without vs see)
+Finished game 139 (see vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 143 of 6000 (see vs without)
+Finished game 142 (without vs see): 1/2-1/2 {Draw by fifty moves rule}
+Started game 144 of 6000 (without vs see)
+Finished game 143 (see vs without): 0-1 {Black wins by adjudication}
+Started game 145 of 6000 (see vs without)
+Finished game 144 (without vs see): 0-1 {Black wins by adjudication}
+Started game 146 of 6000 (without vs see)
+Finished game 145 (see vs without): 0-1 {Black wins by adjudication}
+Started game 147 of 6000 (see vs without)
+Finished game 146 (without vs see): 1-0 {White wins by adjudication}
+Started game 148 of 6000 (without vs see)
+Finished game 147 (see vs without): 0-1 {Black wins by adjudication}
+Started game 149 of 6000 (see vs without)
+Finished game 148 (without vs see): 1-0 {White wins by adjudication}
+Started game 150 of 6000 (without vs see)
+Finished game 149 (see vs without): 1-0 {White mates}
+Started game 151 of 6000 (see vs without)
+Finished game 150 (without vs see): 0-1 {Black wins by adjudication}
+Started game 152 of 6000 (without vs see)
+Finished game 151 (see vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 153 of 6000 (see vs without)
+Finished game 152 (without vs see): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 154 of 6000 (without vs see)
+Finished game 154 (without vs see): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 155 of 6000 (see vs without)
+Finished game 153 (see vs without): 1-0 {White mates}
+Started game 156 of 6000 (without vs see)
+Finished game 155 (see vs without): 1-0 {White mates}
+Started game 157 of 6000 (see vs without)
+Finished game 156 (without vs see): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 158 of 6000 (without vs see)
+Finished game 157 (see vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 159 of 6000 (see vs without)
+Finished game 158 (without vs see): 0-1 {Black wins by adjudication}
+Started game 160 of 6000 (without vs see)
+Finished game 159 (see vs without): 1-0 {White wins by adjudication}
+Started game 161 of 6000 (see vs without)
+Finished game 160 (without vs see): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 162 of 6000 (without vs see)
+Finished game 161 (see vs without): 1-0 {White wins by adjudication}
+Started game 163 of 6000 (see vs without)
+Finished game 162 (without vs see): 1-0 {White mates}
+Started game 164 of 6000 (without vs see)
+Finished game 164 (without vs see): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 165 of 6000 (see vs without)
+Finished game 165 (see vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 166 of 6000 (without vs see)
+Finished game 163 (see vs without): 1-0 {White wins by adjudication}
+Started game 167 of 6000 (see vs without)
+Finished game 167 (see vs without): 1-0 {White wins by adjudication}
+Started game 168 of 6000 (without vs see)
+Finished game 166 (without vs see): 0-1 {Black mates}
+Started game 169 of 6000 (see vs without)
+Finished game 168 (without vs see): 0-1 {Black wins by adjudication}
+Started game 170 of 6000 (without vs see)
+Finished game 170 (without vs see): 1-0 {White mates}
+Started game 171 of 6000 (see vs without)
+Finished game 169 (see vs without): 0-1 {Black mates}
+Started game 172 of 6000 (without vs see)
+Finished game 171 (see vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 173 of 6000 (see vs without)
+Finished game 173 (see vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 174 of 6000 (without vs see)
+Finished game 172 (without vs see): 0-1 {Black mates}
+Started game 175 of 6000 (see vs without)
+Finished game 174 (without vs see): 0-1 {Black wins by adjudication}
+Started game 176 of 6000 (without vs see)
+Finished game 175 (see vs without): 1/2-1/2 {Draw by insufficient mating material}
+Started game 177 of 6000 (see vs without)
+Finished game 176 (without vs see): 0-1 {Black wins by adjudication}
+Started game 178 of 6000 (without vs see)
+Finished game 177 (see vs without): 0-1 {Black wins by adjudication}
+Started game 179 of 6000 (see vs without)
+Finished game 179 (see vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 180 of 6000 (without vs see)
+Finished game 178 (without vs see): 1-0 {White wins by adjudication}
+Started game 181 of 6000 (see vs without)
+Finished game 180 (without vs see): 0-1 {Black wins by adjudication}
+Started game 182 of 6000 (without vs see)
+Finished game 181 (see vs without): 1/2-1/2 {Draw by fifty moves rule}
+Started game 183 of 6000 (see vs without)
+Finished game 182 (without vs see): 1-0 {White wins by adjudication}
+Started game 184 of 6000 (without vs see)
+Finished game 183 (see vs without): 0-1 {Black mates}
+Started game 185 of 6000 (see vs without)
+Finished game 184 (without vs see): 1-0 {White wins by adjudication}
+Started game 186 of 6000 (without vs see)
+Finished game 185 (see vs without): 0-1 {Black wins by adjudication}
+Started game 187 of 6000 (see vs without)
+Finished game 186 (without vs see): 0-1 {Black wins by adjudication}
+Started game 188 of 6000 (without vs see)
+Finished game 188 (without vs see): 0-1 {Black wins by adjudication}
+Started game 189 of 6000 (see vs without)
+Finished game 187 (see vs without): 1/2-1/2 {Draw by insufficient mating material}
+Started game 190 of 6000 (without vs see)
+Finished game 190 (without vs see): 1-0 {White wins by adjudication}
+Started game 191 of 6000 (see vs without)
+Finished game 189 (see vs without): 1-0 {White mates}
+Started game 192 of 6000 (without vs see)
+Finished game 191 (see vs without): 1-0 {White wins by adjudication}
+Started game 193 of 6000 (see vs without)
+Finished game 192 (without vs see): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 194 of 6000 (without vs see)
+Finished game 193 (see vs without): 1-0 {White wins by adjudication}
+Started game 195 of 6000 (see vs without)
+Finished game 194 (without vs see): 0-1 {Black wins by adjudication}
+Started game 196 of 6000 (without vs see)
+Finished game 196 (without vs see): 0-1 {Black wins by adjudication}
+Started game 197 of 6000 (see vs without)
+Finished game 195 (see vs without): 0-1 {Black wins by adjudication}
+Started game 198 of 6000 (without vs see)
+Finished game 198 (without vs see): 1-0 {White mates}
+Started game 199 of 6000 (see vs without)
+Finished game 197 (see vs without): 0-1 {Black wins by adjudication}
+Started game 200 of 6000 (without vs see)
+Finished game 199 (see vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 201 of 6000 (see vs without)
+Finished game 201 (see vs without): 1-0 {White wins by adjudication}
+Started game 202 of 6000 (without vs see)
+Finished game 200 (without vs see): 0-1 {Black mates}
+--------------------------------------------------
+Results of see vs without (20000 nodes, NULL, 16MB, openings.epd):
+Elo: 74.06 +/- 42.74, nElo: 86.48 +/- 48.15
+LOS: 99.98 %, DrawRatio: 27.00 %, PairsRatio: 2.65
+Games: 200, Wins: 92, Losses: 50, Draws: 58, Points: 121.0 (60.50 %)
+Ptnml(0-2): [10, 10, 27, 34, 19], WL/DD Ratio: 2.86
+LLR: 1.23 (41.7%) (-2.94, 2.94) [0.00, 10.00]
+--------------------------------------------------
+Started game 203 of 6000 (see vs without)
+Finished game 202 (without vs see): 0-1 {Black mates}
+Started game 204 of 6000 (without vs see)
+Finished game 203 (see vs without): 1-0 {White wins by adjudication}
+Started game 205 of 6000 (see vs without)
+Finished game 204 (without vs see): 0-1 {Black wins by adjudication}
+Started game 206 of 6000 (without vs see)
+Finished game 205 (see vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 207 of 6000 (see vs without)
+Finished game 207 (see vs without): 0-1 {Black wins by adjudication}
+Started game 208 of 6000 (without vs see)
+Finished game 206 (without vs see): 1-0 {White mates}
+Started game 209 of 6000 (see vs without)
+Finished game 208 (without vs see): 0-1 {Black mates}
+Started game 210 of 6000 (without vs see)
+Finished game 209 (see vs without): 1/2-1/2 {Draw by adjudication}
+Started game 211 of 6000 (see vs without)
+Finished game 210 (without vs see): 0-1 {Black wins by adjudication}
+Started game 212 of 6000 (without vs see)
+Finished game 211 (see vs without): 1-0 {White wins by adjudication}
+Started game 213 of 6000 (see vs without)
+Finished game 213 (see vs without): 1-0 {White wins by adjudication}
+Started game 214 of 6000 (without vs see)
+Finished game 212 (without vs see): 1/2-1/2 {Draw by adjudication}
+Started game 215 of 6000 (see vs without)
+Finished game 214 (without vs see): 1-0 {White wins by adjudication}
+Started game 216 of 6000 (without vs see)
+Finished game 215 (see vs without): 1-0 {White mates}
+Started game 217 of 6000 (see vs without)
+Finished game 217 (see vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 218 of 6000 (without vs see)
+Finished game 216 (without vs see): 0-1 {Black wins by adjudication}
+Started game 219 of 6000 (see vs without)
+Finished game 219 (see vs without): 1-0 {White mates}
+Started game 220 of 6000 (without vs see)
+Finished game 218 (without vs see): 0-1 {Black wins by adjudication}
+Started game 221 of 6000 (see vs without)
+Finished game 220 (without vs see): 0-1 {Black wins by adjudication}
+Started game 222 of 6000 (without vs see)
+Finished game 221 (see vs without): 0-1 {Black wins by adjudication}
+Started game 223 of 6000 (see vs without)
+Finished game 222 (without vs see): 0-1 {Black wins by adjudication}
+Started game 224 of 6000 (without vs see)
+Finished game 223 (see vs without): 0-1 {Black wins by adjudication}
+Started game 225 of 6000 (see vs without)
+Finished game 224 (without vs see): 0-1 {Black mates}
+Started game 226 of 6000 (without vs see)
+Finished game 225 (see vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 227 of 6000 (see vs without)
+Finished game 226 (without vs see): 0-1 {Black wins by adjudication}
+Started game 228 of 6000 (without vs see)
+Finished game 227 (see vs without): 1-0 {White mates}
+Started game 229 of 6000 (see vs without)
+Finished game 228 (without vs see): 0-1 {Black wins by adjudication}
+Started game 230 of 6000 (without vs see)
+Finished game 230 (without vs see): 0-1 {Black wins by adjudication}
+Started game 231 of 6000 (see vs without)
+Finished game 229 (see vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 232 of 6000 (without vs see)
+Finished game 231 (see vs without): 1-0 {White mates}
+Started game 233 of 6000 (see vs without)
+Finished game 232 (without vs see): 1-0 {White wins by adjudication}
+Started game 234 of 6000 (without vs see)
+Finished game 233 (see vs without): 1-0 {White wins by adjudication}
+Started game 235 of 6000 (see vs without)
+Finished game 235 (see vs without): 1-0 {White mates}
+Started game 236 of 6000 (without vs see)
+Finished game 234 (without vs see): 1/2-1/2 {Draw by adjudication}
+Started game 237 of 6000 (see vs without)
+Finished game 237 (see vs without): 0-1 {Black wins by adjudication}
+Started game 238 of 6000 (without vs see)
+Finished game 236 (without vs see): 1/2-1/2 {Draw by insufficient mating material}
+Started game 239 of 6000 (see vs without)
+Finished game 238 (without vs see): 0-1 {Black mates}
+Started game 240 of 6000 (without vs see)
+Finished game 239 (see vs without): 1-0 {White wins by adjudication}
+Started game 241 of 6000 (see vs without)
+Finished game 240 (without vs see): 0-1 {Black wins by adjudication}
+Started game 242 of 6000 (without vs see)
+Finished game 241 (see vs without): 1-0 {White wins by adjudication}
+Started game 243 of 6000 (see vs without)
+Finished game 243 (see vs without): 1-0 {White mates}
+Started game 244 of 6000 (without vs see)
+Finished game 244 (without vs see): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 245 of 6000 (see vs without)
+Finished game 242 (without vs see): 1/2-1/2 {Draw by insufficient mating material}
+Started game 246 of 6000 (without vs see)
+Finished game 246 (without vs see): 1-0 {White mates}
+Started game 247 of 6000 (see vs without)
+Finished game 245 (see vs without): 1/2-1/2 {Draw by fifty moves rule}
+Started game 248 of 6000 (without vs see)
+Finished game 247 (see vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 249 of 6000 (see vs without)
+Finished game 248 (without vs see): 0-1 {Black wins by adjudication}
+Started game 250 of 6000 (without vs see)
+Finished game 249 (see vs without): 1-0 {White wins by adjudication}
+Started game 251 of 6000 (see vs without)
+Finished game 250 (without vs see): 1/2-1/2 {Draw by insufficient mating material}
+Started game 252 of 6000 (without vs see)
+Finished game 251 (see vs without): 1-0 {White wins by adjudication}
+Started game 253 of 6000 (see vs without)
+Finished game 252 (without vs see): 1/2-1/2 {Draw by insufficient mating material}
+Started game 254 of 6000 (without vs see)
+Finished game 253 (see vs without): 1-0 {White wins by adjudication}
+Started game 255 of 6000 (see vs without)
+Finished game 254 (without vs see): 0-1 {Black wins by adjudication}
+Started game 256 of 6000 (without vs see)
+Finished game 255 (see vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 257 of 6000 (see vs without)
+Finished game 257 (see vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 258 of 6000 (without vs see)
+Finished game 256 (without vs see): 1/2-1/2 {Draw by adjudication}
+Started game 259 of 6000 (see vs without)
+Finished game 258 (without vs see): 0-1 {Black wins by adjudication}
+Started game 260 of 6000 (without vs see)
+Finished game 259 (see vs without): 1-0 {White wins by adjudication}
+Started game 261 of 6000 (see vs without)
+Finished game 261 (see vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 262 of 6000 (without vs see)
+Finished game 260 (without vs see): 1-0 {White wins by adjudication}
+Started game 263 of 6000 (see vs without)
+Finished game 262 (without vs see): 0-1 {Black wins by adjudication}
+Started game 264 of 6000 (without vs see)
+Finished game 263 (see vs without): 1-0 {White wins by adjudication}
+Started game 265 of 6000 (see vs without)
+Finished game 264 (without vs see): 0-1 {Black wins by adjudication}
+Started game 266 of 6000 (without vs see)
+Finished game 265 (see vs without): 1-0 {White wins by adjudication}
+Started game 267 of 6000 (see vs without)
+Finished game 266 (without vs see): 1-0 {White wins by adjudication}
+Started game 268 of 6000 (without vs see)
+Finished game 267 (see vs without): 1-0 {White wins by adjudication}
+Started game 269 of 6000 (see vs without)
+Finished game 268 (without vs see): 0-1 {Black wins by adjudication}
+Started game 270 of 6000 (without vs see)
+Finished game 269 (see vs without): 1-0 {White mates}
+Started game 271 of 6000 (see vs without)
+Finished game 270 (without vs see): 0-1 {Black wins by adjudication}
+Started game 272 of 6000 (without vs see)
+Finished game 271 (see vs without): 0-1 {Black wins by adjudication}
+Started game 273 of 6000 (see vs without)
+Finished game 272 (without vs see): 1-0 {White wins by adjudication}
+Started game 274 of 6000 (without vs see)
+Finished game 273 (see vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 275 of 6000 (see vs without)
+Finished game 274 (without vs see): 0-1 {Black wins by adjudication}
+Started game 276 of 6000 (without vs see)
+Finished game 275 (see vs without): 1-0 {White wins by adjudication}
+Started game 277 of 6000 (see vs without)
+Finished game 276 (without vs see): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 278 of 6000 (without vs see)
+Finished game 277 (see vs without): 0-1 {Black wins by adjudication}
+Started game 279 of 6000 (see vs without)
+Finished game 278 (without vs see): 0-1 {Black wins by adjudication}
+Started game 280 of 6000 (without vs see)
+Finished game 280 (without vs see): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 281 of 6000 (see vs without)
+Finished game 279 (see vs without): 1-0 {White wins by adjudication}
+Started game 282 of 6000 (without vs see)
+Finished game 282 (without vs see): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 283 of 6000 (see vs without)
+Finished game 281 (see vs without): 0-1 {Black wins by adjudication}
+Started game 284 of 6000 (without vs see)
+Finished game 284 (without vs see): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 285 of 6000 (see vs without)
+Finished game 283 (see vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 286 of 6000 (without vs see)
+Finished game 286 (without vs see): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 287 of 6000 (see vs without)
+Finished game 285 (see vs without): 1-0 {White wins by adjudication}
+Started game 288 of 6000 (without vs see)
+Finished game 288 (without vs see): 1-0 {White mates}
+Started game 289 of 6000 (see vs without)
+Finished game 287 (see vs without): 1-0 {White wins by adjudication}
+Started game 290 of 6000 (without vs see)
+Finished game 290 (without vs see): 1-0 {White wins by adjudication}
+Started game 291 of 6000 (see vs without)
+Finished game 289 (see vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 292 of 6000 (without vs see)
+Finished game 291 (see vs without): 1-0 {White wins by adjudication}
+Started game 293 of 6000 (see vs without)
+Finished game 292 (without vs see): 0-1 {Black wins by adjudication}
+Started game 294 of 6000 (without vs see)
+Finished game 293 (see vs without): 0-1 {Black mates}
+Started game 295 of 6000 (see vs without)
+Finished game 294 (without vs see): 0-1 {Black wins by adjudication}
+Started game 296 of 6000 (without vs see)
+Finished game 295 (see vs without): 1-0 {White wins by adjudication}
+Started game 297 of 6000 (see vs without)
+Finished game 297 (see vs without): 1-0 {White mates}
+Started game 298 of 6000 (without vs see)
+Finished game 296 (without vs see): 0-1 {Black wins by adjudication}
+Started game 299 of 6000 (see vs without)
+Finished game 299 (see vs without): 0-1 {Black wins by adjudication}
+Started game 300 of 6000 (without vs see)
+Finished game 298 (without vs see): 0-1 {Black wins by adjudication}
+Started game 301 of 6000 (see vs without)
+Finished game 300 (without vs see): 0-1 {Black wins by adjudication}
+--------------------------------------------------
+Results of see vs without (20000 nodes, NULL, 16MB, openings.epd):
+Elo: 94.94 +/- 34.29, nElo: 114.82 +/- 39.32
+LOS: 100.00 %, DrawRatio: 27.33 %, PairsRatio: 3.36
+Games: 300, Wins: 148, Losses: 68, Draws: 84, Points: 190.0 (63.33 %)
+Ptnml(0-2): [11, 14, 41, 52, 32], WL/DD Ratio: 3.56
+LLR: 2.37 (80.6%) (-2.94, 2.94) [0.00, 10.00]
+--------------------------------------------------
+Started game 302 of 6000 (without vs see)
+Finished game 301 (see vs without): 0-1 {Black wins by adjudication}
+Started game 303 of 6000 (see vs without)
+Finished game 302 (without vs see): 0-1 {Black wins by adjudication}
+Started game 304 of 6000 (without vs see)
+Finished game 303 (see vs without): 0-1 {Black wins by adjudication}
+Started game 305 of 6000 (see vs without)
+Finished game 305 (see vs without): 1/2-1/2 {Draw by insufficient mating material}
+Started game 306 of 6000 (without vs see)
+Finished game 304 (without vs see): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 307 of 6000 (see vs without)
+Finished game 306 (without vs see): 1/2-1/2 {Draw by fifty moves rule}
+Started game 308 of 6000 (without vs see)
+Finished game 308 (without vs see): 0-1 {Black wins by adjudication}
+Started game 309 of 6000 (see vs without)
+Finished game 307 (see vs without): 1/2-1/2 {Draw by insufficient mating material}
+Started game 310 of 6000 (without vs see)
+Finished game 309 (see vs without): 1-0 {White wins by adjudication}
+Started game 311 of 6000 (see vs without)
+Finished game 310 (without vs see): 0-1 {Black wins by adjudication}
+Started game 312 of 6000 (without vs see)
+Finished game 311 (see vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 313 of 6000 (see vs without)
+Finished game 312 (without vs see): 0-1 {Black wins by adjudication}
+Started game 314 of 6000 (without vs see)
+Finished game 313 (see vs without): 1-0 {White wins by adjudication}
+Started game 315 of 6000 (see vs without)
+Finished game 314 (without vs see): 1-0 {White wins by adjudication}
+Started game 316 of 6000 (without vs see)
+Finished game 315 (see vs without): 1-0 {White wins by adjudication}
+Started game 317 of 6000 (see vs without)
+Finished game 316 (without vs see): 0-1 {Black wins by adjudication}
+Started game 318 of 6000 (without vs see)
+Finished game 317 (see vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 319 of 6000 (see vs without)
+Finished game 318 (without vs see): 0-1 {Black wins by adjudication}
+Started game 320 of 6000 (without vs see)
+Finished game 319 (see vs without): 1-0 {White wins by adjudication}
+Started game 321 of 6000 (see vs without)
+Finished game 320 (without vs see): 0-1 {Black wins by adjudication}
+Started game 322 of 6000 (without vs see)
+Finished game 321 (see vs without): 1/2-1/2 {Draw by fifty moves rule}
+Started game 323 of 6000 (see vs without)
+Finished game 322 (without vs see): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 324 of 6000 (without vs see)
+Finished game 323 (see vs without): 1-0 {White wins by adjudication}
+Started game 325 of 6000 (see vs without)
+Finished game 325 (see vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 326 of 6000 (without vs see)
+Finished game 324 (without vs see): 0-1 {Black wins by adjudication}
+Started game 327 of 6000 (see vs without)
+Finished game 326 (without vs see): 1-0 {White wins by adjudication}
+Started game 328 of 6000 (without vs see)
+Finished game 327 (see vs without): 1-0 {White wins by adjudication}
+Started game 329 of 6000 (see vs without)
+Finished game 328 (without vs see): 1/2-1/2 {Draw by insufficient mating material}
+Started game 330 of 6000 (without vs see)
+Finished game 329 (see vs without): 1-0 {White mates}
+Started game 331 of 6000 (see vs without)
+Finished game 330 (without vs see): 0-1 {Black wins by adjudication}
+Started game 332 of 6000 (without vs see)
+Finished game 331 (see vs without): 1-0 {White wins by adjudication}
+Started game 333 of 6000 (see vs without)
+Finished game 332 (without vs see): 0-1 {Black mates}
+Started game 334 of 6000 (without vs see)
+Finished game 333 (see vs without): 1-0 {White wins by adjudication}
+Started game 335 of 6000 (see vs without)
+Finished game 334 (without vs see): 1/2-1/2 {Draw by fifty moves rule}
+Started game 336 of 6000 (without vs see)
+Finished game 335 (see vs without): 1/2-1/2 {Draw by adjudication}
+Started game 337 of 6000 (see vs without)
+Finished game 337 (see vs without): 1-0 {White wins by adjudication}
+Started game 338 of 6000 (without vs see)
+Finished game 336 (without vs see): 0-1 {Black wins by adjudication}
+Started game 339 of 6000 (see vs without)
+Finished game 339 (see vs without): 1-0 {White mates}
+Started game 340 of 6000 (without vs see)
+Finished game 338 (without vs see): 0-1 {Black wins by adjudication}
+Started game 341 of 6000 (see vs without)
+Finished game 340 (without vs see): 0-1 {Black wins by adjudication}
+Started game 342 of 6000 (without vs see)
+Finished game 342 (without vs see): 0-1 {Black mates}
+Started game 343 of 6000 (see vs without)
+Finished game 341 (see vs without): 0-1 {Black mates}
+--------------------------------------------------
+Results of see vs without (20000 nodes, NULL, 16MB, openings.epd):
+Elo: 104.64 +/- 32.38, nElo: 126.80 +/- 36.82
+LOS: 100.00 %, DrawRatio: 26.90 %, PairsRatio: 3.63
+Games: 342, Wins: 173, Losses: 73, Draws: 96, Points: 221.0 (64.62 %)
+Ptnml(0-2): [11, 16, 46, 58, 40], WL/DD Ratio: 3.18
+LLR: 2.95 (100.2%) (-2.94, 2.94) [0.00, 10.00]
+--------------------------------------------------
+SPRT ([0.00, 10.00]) completed - H1 was accepted
+Finished match
+Total Time: 00:02:13 (hours:minutes:seconds)
+

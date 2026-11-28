@@ -1,0 +1,606 @@
+Indexing opening suite...
+Started game 1 of 6000 (lmr vs without)
+Started game 2 of 6000 (without vs lmr)
+Finished game 2 (without vs lmr): 1-0 {White wins by adjudication}
+Started game 3 of 6000 (lmr vs without)
+Finished game 1 (lmr vs without): 1-0 {White wins by adjudication}
+Started game 4 of 6000 (without vs lmr)
+Finished game 3 (lmr vs without): 1-0 {White wins by adjudication}
+Started game 5 of 6000 (lmr vs without)
+Finished game 4 (without vs lmr): 0-1 {Black wins by adjudication}
+Started game 6 of 6000 (without vs lmr)
+Finished game 6 (without vs lmr): 0-1 {Black mates}
+Started game 7 of 6000 (lmr vs without)
+Finished game 5 (lmr vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 8 of 6000 (without vs lmr)
+Finished game 7 (lmr vs without): 1-0 {White wins by adjudication}
+Started game 9 of 6000 (lmr vs without)
+Finished game 8 (without vs lmr): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 10 of 6000 (without vs lmr)
+Finished game 9 (lmr vs without): 1-0 {White mates}
+Started game 11 of 6000 (lmr vs without)
+Finished game 10 (without vs lmr): 1-0 {White wins by adjudication}
+Started game 12 of 6000 (without vs lmr)
+Finished game 11 (lmr vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 13 of 6000 (lmr vs without)
+Finished game 12 (without vs lmr): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 14 of 6000 (without vs lmr)
+Finished game 13 (lmr vs without): 1-0 {White mates}
+Started game 15 of 6000 (lmr vs without)
+Finished game 14 (without vs lmr): 1-0 {White mates}
+Started game 16 of 6000 (without vs lmr)
+Finished game 15 (lmr vs without): 1-0 {White wins by adjudication}
+Started game 17 of 6000 (lmr vs without)
+Finished game 16 (without vs lmr): 0-1 {Black wins by adjudication}
+Started game 18 of 6000 (without vs lmr)
+Finished game 17 (lmr vs without): 1/2-1/2 {Draw by insufficient mating material}
+Started game 19 of 6000 (lmr vs without)
+Finished game 18 (without vs lmr): 1/2-1/2 {Draw by insufficient mating material}
+Started game 20 of 6000 (without vs lmr)
+Finished game 19 (lmr vs without): 1-0 {White mates}
+Started game 21 of 6000 (lmr vs without)
+Finished game 20 (without vs lmr): 1-0 {White wins by adjudication}
+Started game 22 of 6000 (without vs lmr)
+Finished game 21 (lmr vs without): 1-0 {White wins by adjudication}
+Started game 23 of 6000 (lmr vs without)
+Finished game 22 (without vs lmr): 1-0 {White wins by adjudication}
+Started game 24 of 6000 (without vs lmr)
+Finished game 23 (lmr vs without): 1-0 {White mates}
+Started game 25 of 6000 (lmr vs without)
+Finished game 24 (without vs lmr): 1-0 {White wins by adjudication}
+Started game 26 of 6000 (without vs lmr)
+Finished game 25 (lmr vs without): 0-1 {Black wins by adjudication}
+Started game 27 of 6000 (lmr vs without)
+Finished game 26 (without vs lmr): 0-1 {Black wins by adjudication}
+Started game 28 of 6000 (without vs lmr)
+Finished game 27 (lmr vs without): 1-0 {White wins by adjudication}
+Started game 29 of 6000 (lmr vs without)
+Finished game 28 (without vs lmr): 0-1 {Black mates}
+Started game 30 of 6000 (without vs lmr)
+Finished game 29 (lmr vs without): 1-0 {White mates}
+Started game 31 of 6000 (lmr vs without)
+Finished game 30 (without vs lmr): 1-0 {White wins by adjudication}
+Started game 32 of 6000 (without vs lmr)
+Finished game 31 (lmr vs without): 1-0 {White wins by adjudication}
+Started game 33 of 6000 (lmr vs without)
+Finished game 32 (without vs lmr): 0-1 {Black wins by adjudication}
+Started game 34 of 6000 (without vs lmr)
+Finished game 33 (lmr vs without): 1-0 {White wins by adjudication}
+Started game 35 of 6000 (lmr vs without)
+Finished game 34 (without vs lmr): 0-1 {Black wins by adjudication}
+Started game 36 of 6000 (without vs lmr)
+Finished game 36 (without vs lmr): 0-1 {Black wins by adjudication}
+Started game 37 of 6000 (lmr vs without)
+Finished game 35 (lmr vs without): 0-1 {Black mates}
+Started game 38 of 6000 (without vs lmr)
+Finished game 38 (without vs lmr): 0-1 {Black wins by adjudication}
+Started game 39 of 6000 (lmr vs without)
+Finished game 37 (lmr vs without): 0-1 {Black wins by adjudication}
+Started game 40 of 6000 (without vs lmr)
+Finished game 39 (lmr vs without): 1-0 {White mates}
+Started game 41 of 6000 (lmr vs without)
+Finished game 40 (without vs lmr): 1-0 {White wins by adjudication}
+Started game 42 of 6000 (without vs lmr)
+Finished game 42 (without vs lmr): 0-1 {Black mates}
+Started game 43 of 6000 (lmr vs without)
+Finished game 41 (lmr vs without): 1-0 {White mates}
+Started game 44 of 6000 (without vs lmr)
+Finished game 43 (lmr vs without): 1-0 {White mates}
+Started game 45 of 6000 (lmr vs without)
+Finished game 44 (without vs lmr): 0-1 {Black wins by adjudication}
+Started game 46 of 6000 (without vs lmr)
+Finished game 45 (lmr vs without): 0-1 {Black mates}
+Started game 47 of 6000 (lmr vs without)
+Finished game 46 (without vs lmr): 0-1 {Black wins by adjudication}
+Started game 48 of 6000 (without vs lmr)
+Finished game 48 (without vs lmr): 1-0 {White wins by adjudication}
+Started game 49 of 6000 (lmr vs without)
+Finished game 47 (lmr vs without): 1-0 {White wins by adjudication}
+Started game 50 of 6000 (without vs lmr)
+Finished game 50 (without vs lmr): 0-1 {Black wins by adjudication}
+Started game 51 of 6000 (lmr vs without)
+Finished game 51 (lmr vs without): 1-0 {White wins by adjudication}
+Started game 52 of 6000 (without vs lmr)
+Finished game 49 (lmr vs without): 1-0 {White wins by adjudication}
+Started game 53 of 6000 (lmr vs without)
+Finished game 52 (without vs lmr): 1-0 {White wins by adjudication}
+Started game 54 of 6000 (without vs lmr)
+Finished game 53 (lmr vs without): 1/2-1/2 {Draw by fifty moves rule}
+Started game 55 of 6000 (lmr vs without)
+Finished game 54 (without vs lmr): 0-1 {Black wins by adjudication}
+Started game 56 of 6000 (without vs lmr)
+Finished game 55 (lmr vs without): 1-0 {White mates}
+Started game 57 of 6000 (lmr vs without)
+Finished game 56 (without vs lmr): 1-0 {White wins by adjudication}
+Started game 58 of 6000 (without vs lmr)
+Finished game 57 (lmr vs without): 1-0 {White wins by adjudication}
+Started game 59 of 6000 (lmr vs without)
+Finished game 58 (without vs lmr): 0-1 {Black wins by adjudication}
+Started game 60 of 6000 (without vs lmr)
+Finished game 59 (lmr vs without): 1-0 {White mates}
+Started game 61 of 6000 (lmr vs without)
+Finished game 60 (without vs lmr): 1-0 {White mates}
+Started game 62 of 6000 (without vs lmr)
+Finished game 61 (lmr vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 63 of 6000 (lmr vs without)
+Finished game 62 (without vs lmr): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 64 of 6000 (without vs lmr)
+Finished game 64 (without vs lmr): 0-1 {Black wins by adjudication}
+Started game 65 of 6000 (lmr vs without)
+Finished game 63 (lmr vs without): 1-0 {White wins by adjudication}
+Started game 66 of 6000 (without vs lmr)
+Finished game 65 (lmr vs without): 0-1 {Black wins by adjudication}
+Started game 67 of 6000 (lmr vs without)
+Finished game 66 (without vs lmr): 0-1 {Black wins by adjudication}
+Started game 68 of 6000 (without vs lmr)
+Finished game 67 (lmr vs without): 1-0 {White wins by adjudication}
+Started game 69 of 6000 (lmr vs without)
+Finished game 68 (without vs lmr): 0-1 {Black wins by adjudication}
+Started game 70 of 6000 (without vs lmr)
+Finished game 69 (lmr vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 71 of 6000 (lmr vs without)
+Finished game 70 (without vs lmr): 1-0 {White wins by adjudication}
+Started game 72 of 6000 (without vs lmr)
+Finished game 71 (lmr vs without): 1-0 {White wins by adjudication}
+Started game 73 of 6000 (lmr vs without)
+Finished game 72 (without vs lmr): 0-1 {Black mates}
+Started game 74 of 6000 (without vs lmr)
+Finished game 73 (lmr vs without): 1-0 {White mates}
+Started game 75 of 6000 (lmr vs without)
+Finished game 74 (without vs lmr): 0-1 {Black wins by adjudication}
+Started game 76 of 6000 (without vs lmr)
+Finished game 75 (lmr vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 77 of 6000 (lmr vs without)
+Finished game 77 (lmr vs without): 1-0 {White mates}
+Started game 78 of 6000 (without vs lmr)
+Finished game 78 (without vs lmr): 0-1 {Black wins by adjudication}
+Started game 79 of 6000 (lmr vs without)
+Finished game 76 (without vs lmr): 1-0 {White wins by adjudication}
+Started game 80 of 6000 (without vs lmr)
+Finished game 79 (lmr vs without): 1-0 {White wins by adjudication}
+Started game 81 of 6000 (lmr vs without)
+Finished game 80 (without vs lmr): 1-0 {White mates}
+Started game 82 of 6000 (without vs lmr)
+Finished game 82 (without vs lmr): 0-1 {Black wins by adjudication}
+Started game 83 of 6000 (lmr vs without)
+Finished game 81 (lmr vs without): 1-0 {White wins by adjudication}
+Started game 84 of 6000 (without vs lmr)
+Finished game 83 (lmr vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 85 of 6000 (lmr vs without)
+Finished game 84 (without vs lmr): 0-1 {Black wins by adjudication}
+Started game 86 of 6000 (without vs lmr)
+Finished game 86 (without vs lmr): 0-1 {Black mates}
+Started game 87 of 6000 (lmr vs without)
+Finished game 85 (lmr vs without): 0-1 {Black wins by adjudication}
+Started game 88 of 6000 (without vs lmr)
+Finished game 87 (lmr vs without): 1-0 {White wins by adjudication}
+Started game 89 of 6000 (lmr vs without)
+Finished game 88 (without vs lmr): 0-1 {Black wins by adjudication}
+Started game 90 of 6000 (without vs lmr)
+Finished game 89 (lmr vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 91 of 6000 (lmr vs without)
+Finished game 91 (lmr vs without): 0-1 {Black wins by adjudication}
+Started game 92 of 6000 (without vs lmr)
+Finished game 90 (without vs lmr): 1/2-1/2 {Draw by fifty moves rule}
+Started game 93 of 6000 (lmr vs without)
+Finished game 92 (without vs lmr): 0-1 {Black wins by adjudication}
+Started game 94 of 6000 (without vs lmr)
+Finished game 93 (lmr vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 95 of 6000 (lmr vs without)
+Finished game 94 (without vs lmr): 0-1 {Black wins by adjudication}
+Started game 96 of 6000 (without vs lmr)
+Finished game 96 (without vs lmr): 0-1 {Black wins by adjudication}
+Started game 97 of 6000 (lmr vs without)
+Finished game 95 (lmr vs without): 1-0 {White mates}
+Started game 98 of 6000 (without vs lmr)
+Finished game 98 (without vs lmr): 0-1 {Black wins by adjudication}
+Started game 99 of 6000 (lmr vs without)
+Finished game 97 (lmr vs without): 1/2-1/2 {Draw by insufficient mating material}
+Started game 100 of 6000 (without vs lmr)
+Finished game 99 (lmr vs without): 1/2-1/2 {Draw by insufficient mating material}
+Started game 101 of 6000 (lmr vs without)
+Finished game 100 (without vs lmr): 1-0 {White wins by adjudication}
+--------------------------------------------------
+Results of lmr vs without (20000 nodes, NULL, 16MB, openings.epd):
+Elo: 134.95 +/- 56.26, nElo: 182.49 +/- 68.10
+LOS: 100.00 %, DrawRatio: 48.00 %, PairsRatio: 7.67
+Games: 100, Wins: 60, Losses: 23, Draws: 17, Points: 68.5 (68.50 %)
+Ptnml(0-2): [0, 3, 24, 6, 17], WL/DD Ratio: 5.00
+LLR: 1.20 (40.9%) (-2.94, 2.94) [0.00, 10.00]
+--------------------------------------------------
+Started game 102 of 6000 (without vs lmr)
+Finished game 101 (lmr vs without): 1-0 {White mates}
+Started game 103 of 6000 (lmr vs without)
+Finished game 103 (lmr vs without): 0-1 {Black wins by adjudication}
+Started game 104 of 6000 (without vs lmr)
+Finished game 102 (without vs lmr): 0-1 {Black mates}
+Started game 105 of 6000 (lmr vs without)
+Finished game 104 (without vs lmr): 0-1 {Black mates}
+Started game 106 of 6000 (without vs lmr)
+Finished game 105 (lmr vs without): 1-0 {White wins by adjudication}
+Started game 107 of 6000 (lmr vs without)
+Finished game 107 (lmr vs without): 1-0 {White wins by adjudication}
+Started game 108 of 6000 (without vs lmr)
+Finished game 106 (without vs lmr): 0-1 {Black wins by adjudication}
+Started game 109 of 6000 (lmr vs without)
+Finished game 109 (lmr vs without): 0-1 {Black mates}
+Started game 110 of 6000 (without vs lmr)
+Finished game 110 (without vs lmr): 0-1 {Black wins by adjudication}
+Started game 111 of 6000 (lmr vs without)
+Finished game 108 (without vs lmr): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 112 of 6000 (without vs lmr)
+Finished game 112 (without vs lmr): 0-1 {Black wins by adjudication}
+Started game 113 of 6000 (lmr vs without)
+Finished game 111 (lmr vs without): 1-0 {White mates}
+Started game 114 of 6000 (without vs lmr)
+Finished game 113 (lmr vs without): 1-0 {White wins by adjudication}
+Started game 115 of 6000 (lmr vs without)
+Finished game 115 (lmr vs without): 1-0 {White wins by adjudication}
+Started game 116 of 6000 (without vs lmr)
+Finished game 114 (without vs lmr): 0-1 {Black wins by adjudication}
+Started game 117 of 6000 (lmr vs without)
+Finished game 116 (without vs lmr): 0-1 {Black wins by adjudication}
+Started game 118 of 6000 (without vs lmr)
+Finished game 117 (lmr vs without): 1-0 {White wins by adjudication}
+Started game 119 of 6000 (lmr vs without)
+Finished game 118 (without vs lmr): 0-1 {Black mates}
+Started game 120 of 6000 (without vs lmr)
+Finished game 119 (lmr vs without): 1-0 {White wins by adjudication}
+Started game 121 of 6000 (lmr vs without)
+Finished game 120 (without vs lmr): 0-1 {Black wins by adjudication}
+Started game 122 of 6000 (without vs lmr)
+Finished game 121 (lmr vs without): 1-0 {White wins by adjudication}
+Started game 123 of 6000 (lmr vs without)
+Finished game 122 (without vs lmr): 1-0 {White wins by adjudication}
+Started game 124 of 6000 (without vs lmr)
+Finished game 123 (lmr vs without): 1-0 {White wins by adjudication}
+Started game 125 of 6000 (lmr vs without)
+Finished game 124 (without vs lmr): 0-1 {Black wins by adjudication}
+Started game 126 of 6000 (without vs lmr)
+Finished game 126 (without vs lmr): 0-1 {Black wins by adjudication}
+Started game 127 of 6000 (lmr vs without)
+Finished game 127 (lmr vs without): 0-1 {Black mates}
+Started game 128 of 6000 (without vs lmr)
+Finished game 125 (lmr vs without): 1/2-1/2 {Draw by fifty moves rule}
+Started game 129 of 6000 (lmr vs without)
+Finished game 128 (without vs lmr): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 130 of 6000 (without vs lmr)
+Finished game 129 (lmr vs without): 1-0 {White wins by adjudication}
+Started game 131 of 6000 (lmr vs without)
+Finished game 130 (without vs lmr): 0-1 {Black wins by adjudication}
+Started game 132 of 6000 (without vs lmr)
+Finished game 132 (without vs lmr): 0-1 {Black wins by adjudication}
+Started game 133 of 6000 (lmr vs without)
+Finished game 131 (lmr vs without): 1-0 {White mates}
+Started game 134 of 6000 (without vs lmr)
+Finished game 134 (without vs lmr): 0-1 {Black wins by adjudication}
+Started game 135 of 6000 (lmr vs without)
+Finished game 133 (lmr vs without): 1/2-1/2 {Draw by insufficient mating material}
+Started game 136 of 6000 (without vs lmr)
+Finished game 135 (lmr vs without): 1-0 {White wins by adjudication}
+Started game 137 of 6000 (lmr vs without)
+Finished game 136 (without vs lmr): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 138 of 6000 (without vs lmr)
+Finished game 138 (without vs lmr): 1-0 {White mates}
+Started game 139 of 6000 (lmr vs without)
+Finished game 137 (lmr vs without): 0-1 {Black wins by adjudication}
+Started game 140 of 6000 (without vs lmr)
+Finished game 139 (lmr vs without): 1-0 {White wins by adjudication}
+Started game 141 of 6000 (lmr vs without)
+Finished game 141 (lmr vs without): 0-1 {Black mates}
+Started game 142 of 6000 (without vs lmr)
+Finished game 140 (without vs lmr): 0-1 {Black wins by adjudication}
+Started game 143 of 6000 (lmr vs without)
+Finished game 142 (without vs lmr): 0-1 {Black mates}
+Started game 144 of 6000 (without vs lmr)
+Finished game 143 (lmr vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 145 of 6000 (lmr vs without)
+Finished game 144 (without vs lmr): 1-0 {White wins by adjudication}
+Started game 146 of 6000 (without vs lmr)
+Finished game 145 (lmr vs without): 1/2-1/2 {Draw by insufficient mating material}
+Started game 147 of 6000 (lmr vs without)
+Finished game 146 (without vs lmr): 0-1 {Black wins by adjudication}
+Started game 148 of 6000 (without vs lmr)
+Finished game 147 (lmr vs without): 0-1 {Black wins by adjudication}
+Started game 149 of 6000 (lmr vs without)
+Finished game 148 (without vs lmr): 0-1 {Black mates}
+Started game 150 of 6000 (without vs lmr)
+Finished game 149 (lmr vs without): 1-0 {White mates}
+Started game 151 of 6000 (lmr vs without)
+Finished game 150 (without vs lmr): 0-1 {Black mates}
+Started game 152 of 6000 (without vs lmr)
+Finished game 151 (lmr vs without): 1/2-1/2 {Draw by insufficient mating material}
+Started game 153 of 6000 (lmr vs without)
+Finished game 153 (lmr vs without): 1-0 {White wins by adjudication}
+Started game 154 of 6000 (without vs lmr)
+Finished game 152 (without vs lmr): 1-0 {White wins by adjudication}
+Started game 155 of 6000 (lmr vs without)
+Finished game 154 (without vs lmr): 0-1 {Black wins by adjudication}
+Started game 156 of 6000 (without vs lmr)
+Finished game 155 (lmr vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 157 of 6000 (lmr vs without)
+Finished game 156 (without vs lmr): 1-0 {White mates}
+Started game 158 of 6000 (without vs lmr)
+Finished game 157 (lmr vs without): 1-0 {White wins by adjudication}
+Started game 159 of 6000 (lmr vs without)
+Finished game 159 (lmr vs without): 0-1 {Black wins by adjudication}
+Started game 160 of 6000 (without vs lmr)
+Finished game 158 (without vs lmr): 0-1 {Black mates}
+Started game 161 of 6000 (lmr vs without)
+Finished game 161 (lmr vs without): 0-1 {Black wins by adjudication}
+Started game 162 of 6000 (without vs lmr)
+Finished game 160 (without vs lmr): 1-0 {White wins by adjudication}
+Started game 163 of 6000 (lmr vs without)
+Finished game 162 (without vs lmr): 0-1 {Black wins by adjudication}
+Started game 164 of 6000 (without vs lmr)
+Finished game 164 (without vs lmr): 1-0 {White wins by adjudication}
+Started game 165 of 6000 (lmr vs without)
+Finished game 163 (lmr vs without): 1-0 {White wins by adjudication}
+Started game 166 of 6000 (without vs lmr)
+Finished game 165 (lmr vs without): 0-1 {Black wins by adjudication}
+Started game 167 of 6000 (lmr vs without)
+Finished game 166 (without vs lmr): 1-0 {White mates}
+Started game 168 of 6000 (without vs lmr)
+Finished game 167 (lmr vs without): 0-1 {Black wins by adjudication}
+Started game 169 of 6000 (lmr vs without)
+Finished game 168 (without vs lmr): 0-1 {Black mates}
+Started game 170 of 6000 (without vs lmr)
+Finished game 169 (lmr vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 171 of 6000 (lmr vs without)
+Finished game 171 (lmr vs without): 1-0 {White wins by adjudication}
+Started game 172 of 6000 (without vs lmr)
+Finished game 170 (without vs lmr): 0-1 {Black wins by adjudication}
+Started game 173 of 6000 (lmr vs without)
+Finished game 172 (without vs lmr): 0-1 {Black wins by adjudication}
+Started game 174 of 6000 (without vs lmr)
+Finished game 173 (lmr vs without): 1-0 {White wins by adjudication}
+Started game 175 of 6000 (lmr vs without)
+Finished game 174 (without vs lmr): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 176 of 6000 (without vs lmr)
+Finished game 175 (lmr vs without): 0-1 {Black mates}
+Started game 177 of 6000 (lmr vs without)
+Finished game 176 (without vs lmr): 1/2-1/2 {Draw by insufficient mating material}
+Started game 178 of 6000 (without vs lmr)
+Finished game 178 (without vs lmr): 1-0 {White wins by adjudication}
+Started game 179 of 6000 (lmr vs without)
+Finished game 177 (lmr vs without): 1-0 {White wins by adjudication}
+Started game 180 of 6000 (without vs lmr)
+Finished game 179 (lmr vs without): 1-0 {White wins by adjudication}
+Started game 181 of 6000 (lmr vs without)
+Finished game 180 (without vs lmr): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 182 of 6000 (without vs lmr)
+Finished game 181 (lmr vs without): 1-0 {White mates}
+Started game 183 of 6000 (lmr vs without)
+Finished game 182 (without vs lmr): 1-0 {White mates}
+Started game 184 of 6000 (without vs lmr)
+Finished game 183 (lmr vs without): 1-0 {White wins by adjudication}
+Started game 185 of 6000 (lmr vs without)
+Finished game 185 (lmr vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 186 of 6000 (without vs lmr)
+Finished game 184 (without vs lmr): 0-1 {Black mates}
+Started game 187 of 6000 (lmr vs without)
+Finished game 186 (without vs lmr): 1-0 {White wins by adjudication}
+Started game 188 of 6000 (without vs lmr)
+Finished game 187 (lmr vs without): 0-1 {Black wins by adjudication}
+Started game 189 of 6000 (lmr vs without)
+Finished game 189 (lmr vs without): 1-0 {White wins by adjudication}
+Started game 190 of 6000 (without vs lmr)
+Finished game 188 (without vs lmr): 1-0 {White mates}
+Started game 191 of 6000 (lmr vs without)
+Finished game 190 (without vs lmr): 0-1 {Black wins by adjudication}
+Started game 192 of 6000 (without vs lmr)
+Finished game 191 (lmr vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 193 of 6000 (lmr vs without)
+Finished game 192 (without vs lmr): 1-0 {White wins by adjudication}
+Started game 194 of 6000 (without vs lmr)
+Finished game 193 (lmr vs without): 0-1 {Black wins by adjudication}
+Started game 195 of 6000 (lmr vs without)
+Finished game 194 (without vs lmr): 1-0 {White wins by adjudication}
+Started game 196 of 6000 (without vs lmr)
+Finished game 196 (without vs lmr): 0-1 {Black wins by adjudication}
+Started game 197 of 6000 (lmr vs without)
+Finished game 197 (lmr vs without): 0-1 {Black wins by adjudication}
+Started game 198 of 6000 (without vs lmr)
+Finished game 195 (lmr vs without): 0-1 {Black wins by adjudication}
+Started game 199 of 6000 (lmr vs without)
+Finished game 198 (without vs lmr): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 200 of 6000 (without vs lmr)
+Finished game 199 (lmr vs without): 1-0 {White wins by adjudication}
+Started game 201 of 6000 (lmr vs without)
+Finished game 200 (without vs lmr): 1/2-1/2 {Draw by insufficient mating material}
+--------------------------------------------------
+Results of lmr vs without (20000 nodes, NULL, 16MB, openings.epd):
+Elo: 111.37 +/- 45.46, nElo: 127.13 +/- 48.15
+LOS: 100.00 %, DrawRatio: 35.00 %, PairsRatio: 3.06
+Games: 200, Wins: 114, Losses: 52, Draws: 34, Points: 131.0 (65.50 %)
+Ptnml(0-2): [5, 11, 35, 15, 34], WL/DD Ratio: 7.75
+LLR: 1.83 (62.0%) (-2.94, 2.94) [0.00, 10.00]
+--------------------------------------------------
+Started game 202 of 6000 (without vs lmr)
+Finished game 201 (lmr vs without): 1-0 {White wins by adjudication}
+Started game 203 of 6000 (lmr vs without)
+Finished game 203 (lmr vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 204 of 6000 (without vs lmr)
+Finished game 202 (without vs lmr): 0-1 {Black mates}
+Started game 205 of 6000 (lmr vs without)
+Finished game 204 (without vs lmr): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 206 of 6000 (without vs lmr)
+Finished game 205 (lmr vs without): 1-0 {White mates}
+Started game 207 of 6000 (lmr vs without)
+Finished game 206 (without vs lmr): 1-0 {White wins by adjudication}
+Started game 208 of 6000 (without vs lmr)
+Finished game 207 (lmr vs without): 1-0 {White wins by adjudication}
+Started game 209 of 6000 (lmr vs without)
+Finished game 208 (without vs lmr): 1-0 {White wins by adjudication}
+Started game 210 of 6000 (without vs lmr)
+Finished game 209 (lmr vs without): 1-0 {White mates}
+Started game 211 of 6000 (lmr vs without)
+Finished game 210 (without vs lmr): 1-0 {White wins by adjudication}
+Started game 212 of 6000 (without vs lmr)
+Finished game 211 (lmr vs without): 1-0 {White mates}
+Started game 213 of 6000 (lmr vs without)
+Finished game 212 (without vs lmr): 0-1 {Black mates}
+Started game 214 of 6000 (without vs lmr)
+Finished game 213 (lmr vs without): 0-1 {Black mates}
+Started game 215 of 6000 (lmr vs without)
+Finished game 214 (without vs lmr): 0-1 {Black wins by adjudication}
+Started game 216 of 6000 (without vs lmr)
+Finished game 216 (without vs lmr): 1-0 {White wins by adjudication}
+Started game 217 of 6000 (lmr vs without)
+Finished game 215 (lmr vs without): 1-0 {White wins by adjudication}
+Started game 218 of 6000 (without vs lmr)
+Finished game 218 (without vs lmr): 0-1 {Black wins by adjudication}
+Started game 219 of 6000 (lmr vs without)
+Finished game 219 (lmr vs without): 1-0 {White wins by adjudication}
+Started game 220 of 6000 (without vs lmr)
+Finished game 217 (lmr vs without): 1/2-1/2 {Draw by insufficient mating material}
+Started game 221 of 6000 (lmr vs without)
+Finished game 220 (without vs lmr): 0-1 {Black wins by adjudication}
+Started game 222 of 6000 (without vs lmr)
+Finished game 222 (without vs lmr): 0-1 {Black wins by adjudication}
+Started game 223 of 6000 (lmr vs without)
+Finished game 221 (lmr vs without): 1/2-1/2 {Draw by insufficient mating material}
+Started game 224 of 6000 (without vs lmr)
+Finished game 223 (lmr vs without): 1-0 {White wins by adjudication}
+Started game 225 of 6000 (lmr vs without)
+Finished game 224 (without vs lmr): 1-0 {White wins by adjudication}
+Started game 226 of 6000 (without vs lmr)
+Finished game 225 (lmr vs without): 1-0 {White wins by adjudication}
+Started game 227 of 6000 (lmr vs without)
+Finished game 226 (without vs lmr): 1-0 {White mates}
+Started game 228 of 6000 (without vs lmr)
+Finished game 227 (lmr vs without): 1-0 {White wins by adjudication}
+Started game 229 of 6000 (lmr vs without)
+Finished game 229 (lmr vs without): 1-0 {White wins by adjudication}
+Started game 230 of 6000 (without vs lmr)
+Finished game 230 (without vs lmr): 1-0 {White wins by adjudication}
+Started game 231 of 6000 (lmr vs without)
+Finished game 228 (without vs lmr): 0-1 {Black mates}
+Started game 232 of 6000 (without vs lmr)
+Finished game 231 (lmr vs without): 1-0 {White mates}
+Started game 233 of 6000 (lmr vs without)
+Finished game 232 (without vs lmr): 1-0 {White wins by adjudication}
+Started game 234 of 6000 (without vs lmr)
+Finished game 233 (lmr vs without): 1-0 {White wins by adjudication}
+Started game 235 of 6000 (lmr vs without)
+Finished game 234 (without vs lmr): 0-1 {Black wins by adjudication}
+Started game 236 of 6000 (without vs lmr)
+Finished game 236 (without vs lmr): 0-1 {Black wins by adjudication}
+Started game 237 of 6000 (lmr vs without)
+Finished game 237 (lmr vs without): 1-0 {White wins by adjudication}
+Started game 238 of 6000 (without vs lmr)
+Finished game 235 (lmr vs without): 1/2-1/2 {Draw by insufficient mating material}
+Started game 239 of 6000 (lmr vs without)
+Finished game 239 (lmr vs without): 0-1 {Black wins by adjudication}
+Started game 240 of 6000 (without vs lmr)
+Finished game 240 (without vs lmr): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 241 of 6000 (lmr vs without)
+Finished game 238 (without vs lmr): 1-0 {White wins by adjudication}
+Started game 242 of 6000 (without vs lmr)
+Finished game 241 (lmr vs without): 1-0 {White mates}
+Started game 243 of 6000 (lmr vs without)
+Finished game 243 (lmr vs without): 1/2-1/2 {Draw by fifty moves rule}
+Started game 244 of 6000 (without vs lmr)
+Finished game 242 (without vs lmr): 1-0 {White mates}
+Started game 245 of 6000 (lmr vs without)
+Finished game 244 (without vs lmr): 1-0 {White wins by adjudication}
+Started game 246 of 6000 (without vs lmr)
+Finished game 245 (lmr vs without): 1-0 {White mates}
+Started game 247 of 6000 (lmr vs without)
+Finished game 246 (without vs lmr): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 248 of 6000 (without vs lmr)
+Finished game 248 (without vs lmr): 1-0 {White wins by adjudication}
+Started game 249 of 6000 (lmr vs without)
+Finished game 247 (lmr vs without): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 250 of 6000 (without vs lmr)
+Finished game 249 (lmr vs without): 1-0 {White mates}
+Started game 251 of 6000 (lmr vs without)
+Finished game 250 (without vs lmr): 0-1 {Black wins by adjudication}
+Started game 252 of 6000 (without vs lmr)
+Finished game 251 (lmr vs without): 0-1 {Black wins by adjudication}
+Started game 253 of 6000 (lmr vs without)
+Finished game 253 (lmr vs without): 1-0 {White mates}
+Started game 254 of 6000 (without vs lmr)
+Finished game 252 (without vs lmr): 0-1 {Black wins by adjudication}
+Started game 255 of 6000 (lmr vs without)
+Finished game 254 (without vs lmr): 0-1 {Black wins by adjudication}
+Started game 256 of 6000 (without vs lmr)
+Finished game 255 (lmr vs without): 1-0 {White wins by adjudication}
+Started game 257 of 6000 (lmr vs without)
+Finished game 256 (without vs lmr): 0-1 {Black wins by adjudication}
+Started game 258 of 6000 (without vs lmr)
+Finished game 257 (lmr vs without): 1-0 {White mates}
+Started game 259 of 6000 (lmr vs without)
+Finished game 258 (without vs lmr): 0-1 {Black wins by adjudication}
+Started game 260 of 6000 (without vs lmr)
+Finished game 259 (lmr vs without): 1-0 {White wins by adjudication}
+Started game 261 of 6000 (lmr vs without)
+Finished game 260 (without vs lmr): 0-1 {Black mates}
+Started game 262 of 6000 (without vs lmr)
+Finished game 261 (lmr vs without): 1-0 {White wins by adjudication}
+Started game 263 of 6000 (lmr vs without)
+Finished game 263 (lmr vs without): 1-0 {White wins by adjudication}
+Started game 264 of 6000 (without vs lmr)
+Finished game 262 (without vs lmr): 0-1 {Black mates}
+Started game 265 of 6000 (lmr vs without)
+Finished game 265 (lmr vs without): 1-0 {White wins by adjudication}
+Started game 266 of 6000 (without vs lmr)
+Finished game 266 (without vs lmr): 0-1 {Black mates}
+Started game 267 of 6000 (lmr vs without)
+Finished game 264 (without vs lmr): 1-0 {White wins by adjudication}
+Started game 268 of 6000 (without vs lmr)
+Finished game 268 (without vs lmr): 0-1 {Black wins by adjudication}
+Started game 269 of 6000 (lmr vs without)
+Finished game 267 (lmr vs without): 0-1 {Black wins by adjudication}
+Started game 270 of 6000 (without vs lmr)
+Finished game 269 (lmr vs without): 1-0 {White mates}
+Started game 271 of 6000 (lmr vs without)
+Finished game 270 (without vs lmr): 0-1 {Black mates}
+Started game 272 of 6000 (without vs lmr)
+Finished game 271 (lmr vs without): 1-0 {White wins by adjudication}
+Started game 273 of 6000 (lmr vs without)
+Finished game 272 (without vs lmr): 1-0 {White wins by adjudication}
+Started game 274 of 6000 (without vs lmr)
+Finished game 273 (lmr vs without): 0-1 {Black wins by adjudication}
+Started game 275 of 6000 (lmr vs without)
+Finished game 274 (without vs lmr): 0-1 {Black mates}
+Started game 276 of 6000 (without vs lmr)
+Finished game 275 (lmr vs without): 1-0 {White wins by adjudication}
+Started game 277 of 6000 (lmr vs without)
+Finished game 276 (without vs lmr): 0-1 {Black wins by adjudication}
+Started game 278 of 6000 (without vs lmr)
+Finished game 277 (lmr vs without): 1-0 {White wins by adjudication}
+Started game 279 of 6000 (lmr vs without)
+Finished game 278 (without vs lmr): 0-1 {Black wins by adjudication}
+Started game 280 of 6000 (without vs lmr)
+Finished game 279 (lmr vs without): 1-0 {White mates}
+Started game 281 of 6000 (lmr vs without)
+Finished game 280 (without vs lmr): 0-1 {Black wins by adjudication}
+Started game 282 of 6000 (without vs lmr)
+Finished game 282 (without vs lmr): 0-1 {Black wins by adjudication}
+Started game 283 of 6000 (lmr vs without)
+Finished game 281 (lmr vs without): 1-0 {White wins by adjudication}
+Started game 284 of 6000 (without vs lmr)
+Finished game 283 (lmr vs without): 0-1 {Black mates}
+Started game 285 of 6000 (lmr vs without)
+Finished game 284 (without vs lmr): 1/2-1/2 {Draw by insufficient mating material}
+Started game 286 of 6000 (without vs lmr)
+Finished game 285 (lmr vs without): 1-0 {White wins by adjudication}
+Started game 287 of 6000 (lmr vs without)
+Finished game 286 (without vs lmr): 1/2-1/2 {Draw by insufficient mating material}
+Started game 288 of 6000 (without vs lmr)
+Finished game 287 (lmr vs without): 1-0 {White wins by adjudication}
+Started game 289 of 6000 (lmr vs without)
+Finished game 288 (without vs lmr): 0-1 {Black mates}
+--------------------------------------------------
+Results of lmr vs without (20000 nodes, NULL, 16MB, openings.epd):
+Elo: 124.50 +/- 37.63, nElo: 145.17 +/- 40.13
+LOS: 100.00 %, DrawRatio: 36.11 %, PairsRatio: 3.60
+Games: 288, Wins: 171, Losses: 72, Draws: 45, Points: 193.5 (67.19 %)
+Ptnml(0-2): [5, 15, 52, 20, 52], WL/DD Ratio: 9.40
+LLR: 2.95 (100.0%) (-2.94, 2.94) [0.00, 10.00]
+--------------------------------------------------
+SPRT ([0.00, 10.00]) completed - H1 was accepted
+Finished match
+Total Time: 00:01:38 (hours:minutes:seconds)
+
