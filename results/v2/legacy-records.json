@@ -1,0 +1,22 @@
+{
+  "bootstrap": {
+    "games": 320,
+    "positions": 12101
+  },
+  "learned1": {
+    "games": 512,
+    "positions": 16316
+  },
+  "learned2": {
+    "games": 2048,
+    "positions": 61062
+  },
+  "tactical1": {
+    "games": 2048,
+    "positions": 67253
+  },
+  "scale4": {
+    "games": 65536,
+    "positions": 1999011
+  }
+}

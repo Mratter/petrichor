@@ -1,3 +1,3 @@
-// Selected by scripts/promote.py from the recorded SPRT decisions.
-pub const WEIGHTS: &[u8] = include_bytes!("../results/models/g3.nn");
-pub const QUIESCENCE: bool = true;
+// The network built into the release, selected by the recorded promotion tests.
+// None means the hand-written material evaluation.
+pub const WEIGHTS: Option<&[u8]> = None;

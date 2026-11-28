@@ -1,0 +1,19 @@
+{
+  "nodes": 20000,
+  "accepted_mask": 1,
+  "tests": [
+    {
+      "feature": "tt",
+      "bit": 1,
+      "candidate": 1,
+      "baseline": 0,
+      "games": 148,
+      "wins": 148,
+      "losses": 0,
+      "draws": 0,
+      "elo": "inf",
+      "elo_error": "-",
+      "decision": "accept"
+    }
+  ]
+}

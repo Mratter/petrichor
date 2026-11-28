@@ -1,0 +1,38 @@
+{
+  "name": "n0-random",
+  "sha256": "94951558bb8a6c3e6aeb6d45ddf60324d8f9bdf9438b578156e10e99abe70e98",
+  "hidden": 128,
+  "buckets": 8,
+  "epochs": 0,
+  "batch": 16384,
+  "lr": 0.001,
+  "wdl": 0.4,
+  "seed": 1,
+  "training_positions": 2112629,
+  "heldout_positions": 43114,
+  "files": [
+    {
+      "file": "data/legacy/chunk-bootstrap.bin",
+      "records": 12101
+    },
+    {
+      "file": "data/legacy/chunk-learned1.bin",
+      "records": 16316
+    },
+    {
+      "file": "data/legacy/chunk-learned2.bin",
+      "records": 61062
+    },
+    {
+      "file": "data/legacy/chunk-scale4.bin",
+      "records": 1999011
+    },
+    {
+      "file": "data/legacy/chunk-tactical1.bin",
+      "records": 67253
+    }
+  ],
+  "history": [],
+  "quantization_mean_abs_cp": 1.4,
+  "seconds": 4.2
+}
