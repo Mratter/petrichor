@@ -1,0 +1,40 @@
+{
+  "label": "probe-n3-top",
+  "tc": "10+0.1",
+  "engine": "2fac5dcffdda74de6f560c0f3708184a4947342d9fa2c420491519d2f1bbd7b1.exe",
+  "net": "47e3c26c4c5a40f5447bc82e8fe885f1cd3afe65ef286e57067c1d25cc73c5aa.nn",
+  "games": 40,
+  "openings": 20,
+  "rating": 2871,
+  "interval95": [
+    2764,
+    2971
+  ],
+  "bootstrap_replicas": 2000,
+  "opponents": {
+    "weiss010": {
+      "name": "Weiss 0.10 64-bit",
+      "ccrl_blitz": 2847,
+      "games": 20,
+      "wins": 8,
+      "draws": 4,
+      "losses": 8,
+      "score": 0.5,
+      "performance": 2847
+    },
+    "weiss11": {
+      "name": "Weiss 1.1 64-bit",
+      "ccrl_blitz": 2986,
+      "games": 20,
+      "wins": 6,
+      "draws": 3,
+      "losses": 11,
+      "score": 0.375,
+      "performance": 2897
+    }
+  },
+  "cpu_load_mean": 57.9,
+  "cpu_load_max": 73.5,
+  "timeouts": 0,
+  "scale": "CCRL Blitz, edition fetched 2026-11-27 (fixtures/ccrl-blitz-ladder.tsv)"
+}

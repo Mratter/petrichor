@@ -39,7 +39,7 @@ def report():
         final = load(name)
     if final:
         ops = ", ".join(f"{o['name']} ({o['ccrl_blitz']})" for o in final["opponents"].values())
-        lines += [f"**{final['title']} scored an estimated {final['rating']} Elo on the CCRL Blitz scale, "
+        lines += [f"**The release (generation four) scored an estimated {final['rating']} Elo on the CCRL Blitz scale, "
                   f"95% interval {final['interval95'][0]}–{final['interval95'][1]}**, from {final['games']} games "
                   f"at {final['tc']} seconds on {final['openings']} openings, each played with both colors, "
                   f"against {ops}.", "",
@@ -113,6 +113,17 @@ def report():
     return lines
 
 
+def readme_block():
+    lines = report()
+    keep, section = [], None
+    for line in lines:
+        if line.startswith("### "):
+            section = line
+        if section in (None, "### Learned evaluation against material at equal nodes", "### Speed"):
+            keep.append(line)
+    return ["## Measured strength"] + keep[1:]
+
+
 def web_data():
     curve = []
     for g in GENERATIONS:
@@ -123,7 +134,36 @@ def web_data():
                               games=d["games"], wdl=[d["wins"], d["draws"], d["losses"]],
                               elo=None if d["elo"] in ("inf", "-inf") else float(d["elo"]),
                               error=None if d["elo"] in ("inf", "-inf") else float(d["elo_error"])))
-    return dict(curve=curve, rating=load("rating-final.json"))
+    return dict(curve=curve, rating=load("rating-final.json"), games=rated_games())
+
+
+def rated_games():
+    """The shortest win against each rated opponent, or its shortest game."""
+    import re
+    import subprocess
+    from jobs import ENGINE
+    from matches import read_games
+    final = load("rating-final.json")
+    if not final:
+        return []
+    out = []
+    for key, opp in final["opponents"].items():
+        games = []
+        for path in sorted((V2 / "rating" / "final").glob(f"{key}-*.json")):
+            for tags, body in read_games(json.loads(path.read_text())["pgn"]):
+                won = tags["Result"] == ("1-0" if tags["White"] == "engine" else "0-1")
+                games.append((not won, len(body), tags, body, path))
+        if not games:
+            continue
+        _, _, tags, body, path = min(games, key=lambda g: g[:2])
+        moves = [m for m in body if re.fullmatch("[a-h][1-8][a-h][1-8][nbrq]?", m)]
+        frames = subprocess.check_output([ENGINE, "replay", tags["FEN"], *moves], text=True).splitlines()
+        white = "This engine" if tags["White"] == "engine" else opp["name"]
+        black = "This engine" if tags["Black"] == "engine" else opp["name"]
+        out.append(dict(title=f"{white} vs {black} (10+0.1)", result=tags["Result"],
+                        termination=tags.get("Termination", "game end"),
+                        source="../" + path.relative_to(ROOT).as_posix(), moves=moves, frames=frames))
+    return out
 
 
 if __name__ == "__main__":

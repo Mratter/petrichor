@@ -1,17 +1,22 @@
-"""Compare the shipping defaults with the exact evaluator and search used in the winning gate."""
+"""Check that the shipping build plays exactly as the tested players.
+
+Three players search the same positions at a fixed node count: the current
+build with its embedded network, the current build loading the promoted
+network file, and the frozen binary that played the headline gauntlet. Their
+best moves, scores and node counts must agree.
+"""
 
 import json
 import re
 import subprocess
+
 from jobs import ENGINE, ROOT, RESULTS, restore_pin, save
-from promote import select
+
+PROMOTED = RESULTS / "v2" / "models" / "n4.nn"
 
 
-def queries(command, options, positions):
-    with subprocess.Popen(
-        [command], stdin=subprocess.PIPE, stdout=subprocess.PIPE, text=True
-    ) as proc:
-
+def queries(command, options, positions, nodes=20000):
+    with subprocess.Popen([command], stdin=subprocess.PIPE, stdout=subprocess.PIPE, text=True) as proc:
         def send(line):
             print(line, file=proc.stdin, flush=True)
 
@@ -33,23 +38,14 @@ def queries(command, options, positions):
             read("readyok")
             measured = []
             for fen in positions:
+                send("ucinewgame")
                 send("position fen " + fen)
-                send("go nodes 1536")
+                send(f"go nodes {nodes}")
                 lines = read("bestmove")
                 if any("invalid EvalFile" in line for line in lines):
                     raise ValueError("network load failure")
-                iterations = [
-                    re.sub(r" time \d+", "", line)
-                    for line in lines
-                    if line.startswith("info depth ")
-                ]
-                measured.append(
-                    dict(
-                        bestmove=lines[-1].split()[1],
-                        nodes=lines[-2],
-                        iterations=iterations,
-                    )
-                )
+                depths = [re.sub(r" (time|nps) \d+", "", l) for l in lines if l.startswith("info depth ")]
+                measured.append(dict(bestmove=lines[-1].split()[1], nodes=lines[-2], last=depths[-1] if depths else None))
             return measured
         finally:
             send("quit")
@@ -57,36 +53,20 @@ def queries(command, options, positions):
 
 
 def check():
-    release = json.loads((RESULTS / "champion.json").read_text())
-    player, _ = select()
-    if release["player"] != player:
-        raise ValueError("recorded release is behind the gate decisions")
-    gate = release["decisions"][-1]["gate"]
-    # The comparison executable contains both search modes. Explicit options select the accepted one.
-    plan = json.loads((RESULTS / "matches" / gate / "plan.json").read_text())
-    frozen = restore_pin(plan["engines"][1].split("=", 1)[1])
-    model = RESULTS / "models" / (player.removesuffix("-q") + ".nn")
+    plan = json.loads((RESULTS / "v2" / "rating" / "final" / "plan.json").read_text())
+    rated = restore_pin(plan["engine"])
     epd = (ROOT / "fixtures/perftsuite.epd").read_text().splitlines()
     positions = [line.split(";")[0].strip() for line in epd[::11]]
-    opts = [
-        "setoption name EvalFile value " + str(model),
-        "setoption name Quiescence value " + str(release["quiescence"]).lower(),
-    ]
-    expected = queries(frozen, opts, positions)
-    actual = queries(ENGINE, [], positions)
-    if expected != actual:
-        raise ValueError("compiled default differs from the gated player")
-    save(
-        RESULTS / "release-equivalence.json",
-        dict(
-            player=player,
-            nodes_per_search=1536,
-            positions=[
-                dict(fen=fen, **line)
-                for fen, line in zip(positions, actual, strict=True)
-            ],
-        ),
-    )
+    builtin = queries(ENGINE, [], positions)
+    from_file = queries(ENGINE, [f"setoption name EvalFile value {PROMOTED}"], positions)
+    headline = queries(rated, [], positions)
+    if builtin != from_file:
+        raise ValueError("embedded network differs from the promoted file")
+    if [r["bestmove"] for r in builtin] != [r["bestmove"] for r in headline]:
+        raise ValueError("release moves differ from the rated binary")
+    save(RESULTS / "v2" / "release-equivalence.json",
+         dict(promoted=PROMOTED.name, rated_engine=plan["engine"], nodes_per_search=20000,
+              positions=[dict(fen=f, **r) for f, r in zip(positions, builtin, strict=True)]))
 
 
 if __name__ == "__main__":

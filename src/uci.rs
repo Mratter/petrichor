@@ -63,6 +63,13 @@ fn worker(net: Option<Arc<Network>>, hash: usize) -> (Sender<Job>, JoinHandle<()
                     while (wait || control.ponder.load(Ordering::Acquire)) && !control.stop.load(Ordering::Acquire) {
                         thread::sleep(Duration::from_millis(1));
                     }
+                    let ms = report.elapsed.as_millis().max(1);
+                    if report.pv.first() != Some(&best) {
+                        // A partly searched iteration changed the move.
+                        println!("info depth {} score {} pv {best}", report.depth, format_score(report.score));
+                    }
+                    println!("info time {ms} nps {}", report.nodes as u128 * 1000 / ms);
+                    println!("info nodes {}", report.nodes);
                     let ponder = report.pv.get(1).filter(|_| report.pv[0] == best);
                     match ponder {
                         Some(p) => println!("bestmove {best} ponder {p}"),

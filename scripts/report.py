@@ -318,36 +318,14 @@ def report():
     (site / "data.js").write_text(
         "const study = "
         + json.dumps(
-            dict(curve=curve, games=replays, ratings=ratings), ensure_ascii=True
+            dict(curve=curve, games=replays, ratings=ratings, v2=__import__("report_v2").web_data()),
+            ensure_ascii=True
         )
         + ";\n"
     )
-    readme = [
-        "## Measured strength",
-        "",
-        *timed[2:],
-        "",
-        "Both players use the same search within each row. Each generation faces a material counter with quiescence switched on or off for both sides.",
-        "",
-        *change_table(curve),
-    ]
-    if "matched3" in fixed_rows and "curve3q" in fixed_rows:
-        equal = fixed_rows["matched3"]
-        simple = fixed_rows["curve3q"]
-        readme += [
-            "",
-            f"At {equal['nodes']} nodes per move, generation three scored {display(equal)} Elo "
-            f"against material when both searched tactical continuations. Against material with "
-            f"those continuations disabled, the same release scored {display(simple)} Elo "
-            f"({simple['games']} games per comparison).",
-        ]
-        if equal["interval"][0] < 0 < equal["interval"][1]:
-            readme[-1] += " The matched-search interval spans zero."
-    update_block(ROOT / "README.md", readme)
-    update_block(
-        ROOT / "docs/TOUR.md",
-        change_table(r for k, r in fixed_rows.items() if k.startswith("delta")),
-    )
+    from report_v2 import readme_block
+
+    update_block(ROOT / "README.md", readme_block())
     return timed + ["", *lines]
 
 

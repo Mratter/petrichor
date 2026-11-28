@@ -1,0 +1,322 @@
+{
+  "movetime_ms": 1000,
+  "old_engine": "13cbfefaf045968da07cd3bbfbcf740f8e1b56aec03095f996d3162a4cc07573.exe",
+  "new_engine": "4fe048aad442df7c5911a33fdca2f4a45622353089b5f1a2bb679dc00fc8ff44.exe",
+  "new_net": "builtin",
+  "cpu_load_percent": [
+    23.1,
+    21.3,
+    25.6,
+    23.4,
+    24.3,
+    28.7,
+    32.2,
+    29.6,
+    26.5,
+    31.2,
+    29.3,
+    27.3,
+    23.3,
+    24.0,
+    24.4,
+    19.2,
+    11.8,
+    10.4,
+    9.7,
+    15.7,
+    23.5,
+    17.7,
+    12.9,
+    14.1,
+    10.8,
+    11.2,
+    10.4,
+    10.3,
+    10.5,
+    12.6,
+    12.3,
+    12.0,
+    11.8,
+    12.4,
+    12.9,
+    17.3,
+    27.6,
+    25.2,
+    16.7,
+    25.3
+  ],
+  "summary": {
+    "old": {
+      "nps": 1135743,
+      "mean_depth": 6.2,
+      "median_depth": 6.0
+    },
+    "new": {
+      "nps": 2175089,
+      "mean_depth": 18.9,
+      "median_depth": 18.0
+    }
+  },
+  "positions": [
+    {
+      "fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+      "old": {
+        "depth": 7,
+        "nodes": 1458635,
+        "ms": 1000
+      },
+      "new": {
+        "depth": 20,
+        "nodes": 2202627,
+        "ms": 981
+      }
+    },
+    {
+      "fen": "r3k2r/p1ppqpb1/bn2pnp1/3PN3/1p2P3/2N2Q1p/PPPBBPPP/R3K2R w KQkq - 0 1",
+      "old": {
+        "depth": 5,
+        "nodes": 713601,
+        "ms": 1000
+      },
+      "new": {
+        "depth": 17,
+        "nodes": 1827842,
+        "ms": 981
+      }
+    },
+    {
+      "fen": "8/2p5/3p4/KP5r/1R3p1k/8/4P1P1/8 w - - 0 1",
+      "old": {
+        "depth": 8,
+        "nodes": 1353482,
+        "ms": 1000
+      },
+      "new": {
+        "depth": 26,
+        "nodes": 2861060,
+        "ms": 981
+      }
+    },
+    {
+      "fen": "r3k2r/Pppp1ppp/1b3nbN/nP6/BBP1P3/q4N2/Pp1P2PP/R2Q1RK1 w kq - 0 1",
+      "old": {
+        "depth": 7,
+        "nodes": 834427,
+        "ms": 1000
+      },
+      "new": {
+        "depth": 18,
+        "nodes": 1901572,
+        "ms": 981
+      }
+    },
+    {
+      "fen": "r2q1rk1/pP1p2pp/Q4n2/bbp1p3/Np6/1B3NBn/pPPP1PPP/R3K2R b KQ - 0 1",
+      "old": {
+        "depth": 7,
+        "nodes": 825751,
+        "ms": 1000
+      },
+      "new": {
+        "depth": 18,
+        "nodes": 1922051,
+        "ms": 981
+      }
+    },
+    {
+      "fen": "rnbq1k1r/pp1Pbppp/2p5/8/2B5/8/PPP1NnPP/RNBQK2R w KQ - 1 8",
+      "old": {
+        "depth": 6,
+        "nodes": 889707,
+        "ms": 1000
+      },
+      "new": {
+        "depth": 22,
+        "nodes": 2022402,
+        "ms": 981
+      }
+    },
+    {
+      "fen": "r4rk1/1pp1qppp/p1np1n2/2b1p1B1/2B1P1b1/P1NP1N2/1PP1QPPP/R4RK1 w - - 0 10",
+      "old": {
+        "depth": 5,
+        "nodes": 846518,
+        "ms": 1000
+      },
+      "new": {
+        "depth": 18,
+        "nodes": 1988609,
+        "ms": 981
+      }
+    },
+    {
+      "fen": "rn1qkbnr/ppp1pppp/8/3p1b2/2P5/1P6/P2PPPPP/RNBQKBNR w KQkq - 0 1",
+      "old": {
+        "depth": 6,
+        "nodes": 1061398,
+        "ms": 1000
+      },
+      "new": {
+        "depth": 18,
+        "nodes": 2055168,
+        "ms": 981
+      }
+    },
+    {
+      "fen": "rnbqkbnr/1p1ppppp/p1p5/8/8/4PQ2/PPPP1PPP/RNB1KBNR w KQkq - 0 1",
+      "old": {
+        "depth": 6,
+        "nodes": 1172402,
+        "ms": 1000
+      },
+      "new": {
+        "depth": 16,
+        "nodes": 2128900,
+        "ms": 981
+      }
+    },
+    {
+      "fen": "rnbqkbnr/p2ppppp/8/1pp5/8/4P3/PPPPNPPP/RNBQKB1R w KQkq - 0 1",
+      "old": {
+        "depth": 7,
+        "nodes": 1307677,
+        "ms": 1000
+      },
+      "new": {
+        "depth": 18,
+        "nodes": 2108418,
+        "ms": 981
+      }
+    },
+    {
+      "fen": "rnbqkbnr/pp1pppp1/2p5/7p/4P1Q1/8/PPPP1PPP/RNB1KBNR w KQkq - 0 1",
+      "old": {
+        "depth": 6,
+        "nodes": 1206203,
+        "ms": 1000
+      },
+      "new": {
+        "depth": 18,
+        "nodes": 2042880,
+        "ms": 981
+      }
+    },
+    {
+      "fen": "rnbqkbnr/1p1ppppp/2p5/p7/8/2P5/PPQPPPPP/RNB1KBNR w KQkq - 0 1",
+      "old": {
+        "depth": 6,
+        "nodes": 1277073,
+        "ms": 1000
+      },
+      "new": {
+        "depth": 20,
+        "nodes": 2217986,
+        "ms": 981
+      }
+    },
+    {
+      "fen": "rnbqkbnr/pp1pp1pp/5p2/2p5/7P/5P2/PPPPP1P1/RNBQKBNR w KQkq - 0 1",
+      "old": {
+        "depth": 7,
+        "nodes": 1355187,
+        "ms": 1000
+      },
+      "new": {
+        "depth": 18,
+        "nodes": 2174980,
+        "ms": 981
+      }
+    },
+    {
+      "fen": "rnbqkbnr/1pppppp1/7p/p7/5P2/4P3/PPPP2PP/RNBQKBNR w KQkq - 0 1",
+      "old": {
+        "depth": 6,
+        "nodes": 1252231,
+        "ms": 1000
+      },
+      "new": {
+        "depth": 18,
+        "nodes": 2237443,
+        "ms": 981
+      }
+    },
+    {
+      "fen": "rnbqkb1r/ppppppp1/7n/7p/P7/R7/1PPPPPPP/1NBQKBNR w Kkq - 0 1",
+      "old": {
+        "depth": 6,
+        "nodes": 1310131,
+        "ms": 1000
+      },
+      "new": {
+        "depth": 17,
+        "nodes": 2099200,
+        "ms": 981
+      }
+    },
+    {
+      "fen": "rn1qkbnr/p1pppppp/b7/1p6/8/3P3N/PPP1PPPP/RNBQKB1R w KQkq - 0 1",
+      "old": {
+        "depth": 6,
+        "nodes": 1273910,
+        "ms": 1000
+      },
+      "new": {
+        "depth": 20,
+        "nodes": 2249728,
+        "ms": 981
+      }
+    },
+    {
+      "fen": "rnbqkbnr/pppp2pp/4p3/5p2/2B5/4P3/PPPP1PPP/RNBQK1NR w KQkq - 0 1",
+      "old": {
+        "depth": 5,
+        "nodes": 1001852,
+        "ms": 1000
+      },
+      "new": {
+        "depth": 16,
+        "nodes": 2164737,
+        "ms": 981
+      }
+    },
+    {
+      "fen": "rn1qkbnr/p1pppppp/bp6/8/8/2P2N2/PP1PPPPP/RNBQKB1R w KQkq - 0 1",
+      "old": {
+        "depth": 6,
+        "nodes": 1243779,
+        "ms": 1000
+      },
+      "new": {
+        "depth": 21,
+        "nodes": 2279424,
+        "ms": 981
+      }
+    },
+    {
+      "fen": "rnbqkbnr/1p1ppppp/p1p5/4P3/8/8/PPPP1PPP/RNBQKBNR w KQkq - 0 1",
+      "old": {
+        "depth": 6,
+        "nodes": 1295557,
+        "ms": 1000
+      },
+      "new": {
+        "depth": 20,
+        "nodes": 2065409,
+        "ms": 981
+      }
+    },
+    {
+      "fen": "r1bqkbnr/pppp1ppp/n7/4p3/8/3P4/PPPBPPPP/RN1QKBNR w KQkq - 0 1",
+      "old": {
+        "depth": 6,
+        "nodes": 1035344,
+        "ms": 1000
+      },
+      "new": {
+        "depth": 19,
+        "nodes": 2124802,
+        "ms": 981
+      }
+    }
+  ]
+}

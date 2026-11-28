@@ -32,12 +32,31 @@ if (study.ratings?.length) {
     el("opponents").textContent = `${r.games} local games at ${r.tc} seconds against ${r.opponents.join(", ")}. The estimate assumes their published ratings. Different clocks and hardware can shift it.`;
     el("timed").hidden = false;
 }
+if (study.v2) {
+    const v = study.v2;
+    if (v.rating) {
+        const r = v.rating;
+        el("v2-rating").textContent = `${r.rating} Elo on the CCRL Blitz scale (95% interval ${r.interval95[0]} to ${r.interval95[1]}), from ${r.games} games at ${r.tc} seconds on ${r.openings} openings.`;
+        el("v2-opponents").textContent = "Opponents: " + Object.values(r.opponents).map(o => `${o.name} (${o.ccrl_blitz}): ${Math.round(100*o.score)}%`).join(", ") + `. Mean CPU load ${r.cpu_load_mean}%. The local clock and hardware differ from CCRL's.`;
+    }
+    el("v2-method").textContent = "Each generation against the material counter, both with the full search at 20,000 nodes per move. Elo with Fastchess's 95% error.";
+    for (const row of v.curve) {
+        const entry = node("div","chart-row","");
+        entry.append(node("strong","",`${row.title} (${row.hidden} hidden, ${row.positions.toLocaleString()} positions)`));
+        const [wins,draws,losses] = row.wdl;
+        entry.append(node("span","score",wins+" wins · "+draws+" draws · "+losses+" losses"),
+                     node("span","metric",row.elo === null ? "no points against material" : `${row.elo > 0 ? "+" : ""}${Math.round(row.elo)} ± ${Math.round(row.error)} Elo`));
+        el("v2-curve").append(entry);
+    }
+    el("v2").hidden = false;
+    study.games = [...(v.games || []), ...study.games];
+}
 for (const [i,g] of study.games.entries()) {
     const option = node("option","",g.title);
     option.value = i;
     el("game").append(option);
 }
-el("game").selectedIndex = study.games.length-1;
+el("game").selectedIndex = study.v2?.games?.length ? 0 : study.games.length-1;
 function show() {
     const game = study.games[Number(el("game").value)];
     if (!game) return;

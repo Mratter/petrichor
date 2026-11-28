@@ -6,7 +6,9 @@
 <header><p class="kicker">Computer chess / local experiments</p>
 <h1>What did the engine learn<br>from its own games?</h1>
 <p>A Rust search engine plays both sides. Each generation learns from those positions, then faces the same material evaluator across paired openings.</p></header>
-<section aria-labelledby="curve-heading"><h2 id="curve-heading">The learning curve</h2>
+<section id="v2" aria-labelledby="v2-heading" hidden><h2 id="v2-heading">The bitboard engine (session three)</h2>
+<p id="v2-rating"></p><p id="v2-opponents"></p><p id="v2-method"></p><div id="v2-curve"></div></section>
+<section aria-labelledby="curve-heading"><h2 id="curve-heading">The first engine's learning curve</h2>
 <p id="method"></p><canvas id="rating-plot" role="img" aria-label="Elo by self-play generation, with confidence intervals. Exact values follow the plot."></canvas><p class="legend"><span>Without quiescence</span><span>With quiescence</span></p><div id="curve"></div></section>
 <section id="timed" aria-labelledby="timed-heading" hidden><h2 id="timed-heading">Timed rating</h2><p id="estimate"></p><p id="opponents"></p></section>
 <section aria-labelledby="replay-heading" class="replay"><div><h2 id="replay-heading">Game replay</h2>

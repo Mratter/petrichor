@@ -132,7 +132,10 @@ def main(depth):
     uci_check()
     bridge_check()
     data_check()
-    report += ["", *strength_report()]
+    from report_v2 import report as v2_report
+    report += ["", *v2_report(), "", "## First engine (sessions one and two)", "",
+               "The tables below are the earlier 0x88 engine's results, kept as history. Its frozen binaries replay them.",
+               "", *strength_report()]
     from check_web import check as web_check
     web_check()
     (ROOT / "RESULTS.md").write_text("\n".join(report) + "\n", encoding="utf-8")

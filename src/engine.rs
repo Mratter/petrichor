@@ -306,6 +306,13 @@ impl Searcher {
             report.score = if pos.in_check() { -MATE } else { 0 };
             return (best, report);
         }
+        // The game is already drawn by rule: the third occurrence of this
+        // position, the fifty-move rule, or no mating material.
+        let earlier = game.iter().filter(|&&h| h == pos.hash).count();
+        if earlier >= 2 || pos.halfmove >= 100 || pos.insufficient_material() {
+            report.score = 0;
+            return (best, report);
+        }
         let mut score = 0;
         for depth in 1..=self.limits.depth {
             self.seldepth = 0;
@@ -366,6 +373,9 @@ impl Searcher {
 
     fn negamax(&mut self, pos: &Position, mut depth: i32, mut alpha: i32, mut beta: i32, ply: usize, cut_null: bool) -> i32 {
         self.pv_len[ply] = 0;
+        if self.stopped {
+            return 0;
+        }
         let in_check = pos.in_check();
         if self.on(CHECK_EXT) && in_check && ply < MAX_PLY / 2 {
             depth += 1;
@@ -604,6 +614,9 @@ impl Searcher {
     }
 
     fn quiescence(&mut self, pos: &Position, mut alpha: i32, beta: i32, ply: usize) -> i32 {
+        if self.stopped {
+            return 0;
+        }
         self.nodes += 1;
         self.check_limits();
         if self.stopped {

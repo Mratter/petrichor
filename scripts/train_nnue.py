@@ -38,9 +38,10 @@ def load_records(dirs, holdout):
             raw = np.fromfile(path, dtype=np.uint8).reshape(-1, 32)
             files.append(dict(file=path.relative_to(ROOT).as_posix(), records=len(raw)))
             cut = len(raw) - int(len(raw) * holdout)
-            train.append(raw[:cut])
-            valid.append(raw[cut:])
-    return np.concatenate(train), np.concatenate(valid), files
+            train.append(decode(raw[:cut]))
+            valid.append(decode(raw[cut:]))
+    join = lambda parts: {k: np.concatenate([d[k] for d in parts]) for k in parts[0]}
+    return join(train), join(valid), files
 
 
 def decode(raw):
@@ -152,12 +153,13 @@ def main():
             raise SystemExit(f"GPU busy: {free} MiB free")
         dev = torch.device("cuda")
         t0 = time.time()
-        raw, raw_valid, files = load_records(a.data, a.holdout)
-        data = {k: torch.from_numpy(v) for k, v in decode(raw).items()}
-        valid = {k: torch.from_numpy(v).to(dev) for k, v in decode(raw_valid).items()} if len(raw_valid) else None
-        print(f"loaded {len(raw)} training and {len(raw_valid)} held-out records in {time.time() - t0:.0f}s", flush=True)
+        train_np, valid_np, files = load_records(a.data, a.holdout)
+        data = {k: torch.from_numpy(v) for k, v in train_np.items()}
+        valid = {k: torch.from_numpy(v).to(dev) for k, v in valid_np.items()}
+        n_valid = len(valid_np["bucket"])
+        print(f"loaded {len(train_np['bucket'])} training and {n_valid} held-out records in {time.time() - t0:.0f}s", flush=True)
         net = build(torch, a.hidden).to(dev)
-        n = len(raw)
+        n = len(train_np["bucket"])
         steps_per_epoch = n // a.batch
         total = steps_per_epoch * (0 if a.random else a.epochs)
         opt = torch.optim.AdamW(net.parameters(), lr=a.lr, weight_decay=0.0)
@@ -206,7 +208,7 @@ def main():
         gap = float(np.abs(np.array(ints) - floats).mean())
         receipt = dict(name=a.name, sha256=hashlib.sha256(path.read_bytes()).hexdigest(), hidden=a.hidden,
                        buckets=BUCKETS, epochs=0 if a.random else a.epochs, batch=a.batch, lr=a.lr, wdl=a.wdl,
-                       seed=a.seed, training_positions=n, heldout_positions=len(raw_valid),
+                       seed=a.seed, training_positions=n, heldout_positions=n_valid,
                        files=files, history=history, quantization_mean_abs_cp=round(gap, 2),
                        seconds=round(time.time() - t0, 1))
         save(MODELS / f"{a.name}.json", receipt)

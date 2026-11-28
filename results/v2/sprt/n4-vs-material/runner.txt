@@ -1,0 +1,832 @@
+Indexing opening suite...
+Started game 1 of 400 (n4 vs material)
+Started game 2 of 400 (material vs n4)
+Finished game 2 (material vs n4): 0-1 {Black wins by adjudication}
+Started game 3 of 400 (n4 vs material)
+Finished game 1 (n4 vs material): 1-0 {White wins by adjudication}
+Started game 4 of 400 (material vs n4)
+Finished game 3 (n4 vs material): 1-0 {White wins by adjudication}
+Started game 5 of 400 (n4 vs material)
+Finished game 4 (material vs n4): 0-1 {Black mates}
+Started game 6 of 400 (material vs n4)
+Finished game 6 (material vs n4): 0-1 {Black wins by adjudication}
+Started game 7 of 400 (n4 vs material)
+Finished game 5 (n4 vs material): 1/2-1/2 {Draw by adjudication}
+Started game 8 of 400 (material vs n4)
+Finished game 7 (n4 vs material): 1-0 {White mates}
+Started game 9 of 400 (n4 vs material)
+Finished game 8 (material vs n4): 0-1 {Black wins by adjudication}
+Started game 10 of 400 (material vs n4)
+Finished game 10 (material vs n4): 0-1 {Black wins by adjudication}
+Started game 11 of 400 (n4 vs material)
+Finished game 9 (n4 vs material): 1-0 {White wins by adjudication}
+Started game 12 of 400 (material vs n4)
+Finished game 11 (n4 vs material): 1-0 {White wins by adjudication}
+Started game 13 of 400 (n4 vs material)
+Finished game 12 (material vs n4): 0-1 {Black wins by adjudication}
+Started game 14 of 400 (material vs n4)
+Finished game 13 (n4 vs material): 1-0 {White mates}
+Started game 15 of 400 (n4 vs material)
+Finished game 14 (material vs n4): 0-1 {Black wins by adjudication}
+Started game 16 of 400 (material vs n4)
+Finished game 15 (n4 vs material): 1-0 {White wins by adjudication}
+Started game 17 of 400 (n4 vs material)
+Finished game 16 (material vs n4): 0-1 {Black wins by adjudication}
+Started game 18 of 400 (material vs n4)
+Finished game 17 (n4 vs material): 1-0 {White wins by adjudication}
+Started game 19 of 400 (n4 vs material)
+Finished game 18 (material vs n4): 0-1 {Black wins by adjudication}
+Started game 20 of 400 (material vs n4)
+Finished game 20 (material vs n4): 0-1 {Black wins by adjudication}
+Started game 21 of 400 (n4 vs material)
+Finished game 19 (n4 vs material): 1-0 {White wins by adjudication}
+Started game 22 of 400 (material vs n4)
+Finished game 21 (n4 vs material): 1-0 {White wins by adjudication}
+Started game 23 of 400 (n4 vs material)
+Finished game 23 (n4 vs material): 1-0 {White wins by adjudication}
+Started game 24 of 400 (material vs n4)
+Finished game 22 (material vs n4): 1/2-1/2 {Draw by adjudication}
+Started game 25 of 400 (n4 vs material)
+Finished game 25 (n4 vs material): 1-0 {White wins by adjudication}
+Started game 26 of 400 (material vs n4)
+Finished game 24 (material vs n4): 0-1 {Black wins by adjudication}
+Started game 27 of 400 (n4 vs material)
+Finished game 26 (material vs n4): 0-1 {Black wins by adjudication}
+Started game 28 of 400 (material vs n4)
+Finished game 27 (n4 vs material): 1-0 {White wins by adjudication}
+Started game 29 of 400 (n4 vs material)
+Finished game 28 (material vs n4): 0-1 {Black wins by adjudication}
+Started game 30 of 400 (material vs n4)
+Finished game 29 (n4 vs material): 1-0 {White wins by adjudication}
+Started game 31 of 400 (n4 vs material)
+Finished game 30 (material vs n4): 0-1 {Black wins by adjudication}
+Started game 32 of 400 (material vs n4)
+Finished game 31 (n4 vs material): 1-0 {White wins by adjudication}
+Started game 33 of 400 (n4 vs material)
+Finished game 32 (material vs n4): 0-1 {Black wins by adjudication}
+Started game 34 of 400 (material vs n4)
+Finished game 33 (n4 vs material): 1-0 {White wins by adjudication}
+Started game 35 of 400 (n4 vs material)
+Finished game 34 (material vs n4): 0-1 {Black mates}
+Started game 36 of 400 (material vs n4)
+Finished game 35 (n4 vs material): 1-0 {White wins by adjudication}
+Started game 37 of 400 (n4 vs material)
+Finished game 37 (n4 vs material): 1-0 {White wins by adjudication}
+Started game 38 of 400 (material vs n4)
+Finished game 36 (material vs n4): 0-1 {Black wins by adjudication}
+Started game 39 of 400 (n4 vs material)
+Finished game 39 (n4 vs material): 1-0 {White wins by adjudication}
+Started game 40 of 400 (material vs n4)
+Finished game 40 (material vs n4): 0-1 {Black wins by adjudication}
+Started game 41 of 400 (n4 vs material)
+Finished game 38 (material vs n4): 0-1 {Black wins by adjudication}
+Started game 42 of 400 (material vs n4)
+Finished game 41 (n4 vs material): 1-0 {White wins by adjudication}
+Started game 43 of 400 (n4 vs material)
+Finished game 42 (material vs n4): 0-1 {Black wins by adjudication}
+Started game 44 of 400 (material vs n4)
+Finished game 44 (material vs n4): 0-1 {Black mates}
+Started game 45 of 400 (n4 vs material)
+Finished game 43 (n4 vs material): 1-0 {White wins by adjudication}
+Started game 46 of 400 (material vs n4)
+Finished game 45 (n4 vs material): 1-0 {White mates}
+Started game 47 of 400 (n4 vs material)
+Finished game 46 (material vs n4): 0-1 {Black wins by adjudication}
+Started game 48 of 400 (material vs n4)
+Finished game 47 (n4 vs material): 1-0 {White wins by adjudication}
+Started game 49 of 400 (n4 vs material)
+Finished game 48 (material vs n4): 0-1 {Black wins by adjudication}
+Started game 50 of 400 (material vs n4)
+Finished game 49 (n4 vs material): 1-0 {White mates}
+Started game 51 of 400 (n4 vs material)
+Finished game 50 (material vs n4): 0-1 {Black mates}
+Started game 52 of 400 (material vs n4)
+Finished game 51 (n4 vs material): 1-0 {White wins by adjudication}
+Started game 53 of 400 (n4 vs material)
+Finished game 52 (material vs n4): 0-1 {Black wins by adjudication}
+Started game 54 of 400 (material vs n4)
+Finished game 53 (n4 vs material): 1-0 {White wins by adjudication}
+Started game 55 of 400 (n4 vs material)
+Finished game 54 (material vs n4): 0-1 {Black wins by adjudication}
+Started game 56 of 400 (material vs n4)
+Finished game 55 (n4 vs material): 1-0 {White mates}
+Started game 57 of 400 (n4 vs material)
+Finished game 57 (n4 vs material): 1-0 {White mates}
+Started game 58 of 400 (material vs n4)
+Finished game 56 (material vs n4): 0-1 {Black wins by adjudication}
+Started game 59 of 400 (n4 vs material)
+Finished game 58 (material vs n4): 0-1 {Black mates}
+Started game 60 of 400 (material vs n4)
+Finished game 59 (n4 vs material): 1-0 {White wins by adjudication}
+Started game 61 of 400 (n4 vs material)
+Finished game 60 (material vs n4): 0-1 {Black mates}
+Started game 62 of 400 (material vs n4)
+Finished game 62 (material vs n4): 0-1 {Black wins by adjudication}
+Started game 63 of 400 (n4 vs material)
+Finished game 61 (n4 vs material): 1-0 {White wins by adjudication}
+Started game 64 of 400 (material vs n4)
+Finished game 63 (n4 vs material): 1-0 {White wins by adjudication}
+Started game 65 of 400 (n4 vs material)
+Finished game 64 (material vs n4): 0-1 {Black wins by adjudication}
+Started game 66 of 400 (material vs n4)
+Finished game 65 (n4 vs material): 1-0 {White mates}
+Started game 67 of 400 (n4 vs material)
+Finished game 67 (n4 vs material): 1-0 {White wins by adjudication}
+Started game 68 of 400 (material vs n4)
+Finished game 66 (material vs n4): 0-1 {Black wins by adjudication}
+Started game 69 of 400 (n4 vs material)
+Finished game 69 (n4 vs material): 1-0 {White wins by adjudication}
+Started game 70 of 400 (material vs n4)
+Finished game 68 (material vs n4): 0-1 {Black mates}
+Started game 71 of 400 (n4 vs material)
+Finished game 70 (material vs n4): 0-1 {Black wins by adjudication}
+Started game 72 of 400 (material vs n4)
+Finished game 71 (n4 vs material): 1-0 {White mates}
+Started game 73 of 400 (n4 vs material)
+Finished game 72 (material vs n4): 0-1 {Black wins by adjudication}
+Started game 74 of 400 (material vs n4)
+Finished game 73 (n4 vs material): 1-0 {White mates}
+Started game 75 of 400 (n4 vs material)
+Finished game 74 (material vs n4): 0-1 {Black mates}
+Started game 76 of 400 (material vs n4)
+Finished game 76 (material vs n4): 0-1 {Black wins by adjudication}
+Started game 77 of 400 (n4 vs material)
+Finished game 75 (n4 vs material): 1-0 {White mates}
+Started game 78 of 400 (material vs n4)
+Finished game 78 (material vs n4): 0-1 {Black wins by adjudication}
+Started game 79 of 400 (n4 vs material)
+Finished game 77 (n4 vs material): 1-0 {White wins by adjudication}
+Started game 80 of 400 (material vs n4)
+Finished game 79 (n4 vs material): 1-0 {White wins by adjudication}
+Started game 81 of 400 (n4 vs material)
+Finished game 81 (n4 vs material): 1-0 {White mates}
+Started game 82 of 400 (material vs n4)
+Finished game 80 (material vs n4): 0-1 {Black wins by adjudication}
+Started game 83 of 400 (n4 vs material)
+Finished game 83 (n4 vs material): 1-0 {White wins by adjudication}
+Started game 84 of 400 (material vs n4)
+Finished game 82 (material vs n4): 0-1 {Black wins by adjudication}
+Started game 85 of 400 (n4 vs material)
+Finished game 84 (material vs n4): 0-1 {Black mates}
+Started game 86 of 400 (material vs n4)
+Finished game 86 (material vs n4): 0-1 {Black wins by adjudication}
+Started game 87 of 400 (n4 vs material)
+Finished game 85 (n4 vs material): 1-0 {White wins by adjudication}
+Started game 88 of 400 (material vs n4)
+Finished game 87 (n4 vs material): 1-0 {White wins by adjudication}
+Started game 89 of 400 (n4 vs material)
+Finished game 88 (material vs n4): 0-1 {Black wins by adjudication}
+Started game 90 of 400 (material vs n4)
+Finished game 89 (n4 vs material): 1-0 {White mates}
+Started game 91 of 400 (n4 vs material)
+Finished game 90 (material vs n4): 0-1 {Black wins by adjudication}
+Started game 92 of 400 (material vs n4)
+Finished game 91 (n4 vs material): 1-0 {White wins by adjudication}
+Started game 93 of 400 (n4 vs material)
+Finished game 92 (material vs n4): 0-1 {Black mates}
+Started game 94 of 400 (material vs n4)
+Finished game 94 (material vs n4): 1-0 {White wins by adjudication}
+Started game 95 of 400 (n4 vs material)
+Finished game 93 (n4 vs material): 1-0 {White wins by adjudication}
+Started game 96 of 400 (material vs n4)
+Finished game 95 (n4 vs material): 1-0 {White wins by adjudication}
+Started game 97 of 400 (n4 vs material)
+Finished game 96 (material vs n4): 0-1 {Black wins by adjudication}
+Started game 98 of 400 (material vs n4)
+Finished game 98 (material vs n4): 0-1 {Black mates}
+Started game 99 of 400 (n4 vs material)
+Finished game 97 (n4 vs material): 1-0 {White wins by adjudication}
+Started game 100 of 400 (material vs n4)
+Finished game 99 (n4 vs material): 1-0 {White wins by adjudication}
+Started game 101 of 400 (n4 vs material)
+Finished game 100 (material vs n4): 0-1 {Black wins by adjudication}
+--------------------------------------------------
+Results of n4 vs material (20000 nodes, NULL, 16MB, openings.epd):
+Elo: 676.08 +/- -nan, nElo: 1399.50 +/- 68.10
+LOS: 100.00 %, DrawRatio: 2.00 %, PairsRatio: inf
+Games: 100, Wins: 97, Losses: 1, Draws: 2, Points: 98.0 (98.00 %)
+Ptnml(0-2): [0, 0, 1, 2, 47], WL/DD Ratio: inf
+--------------------------------------------------
+Started game 102 of 400 (material vs n4)
+Finished game 102 (material vs n4): 0-1 {Black mates}
+Started game 103 of 400 (n4 vs material)
+Finished game 101 (n4 vs material): 1-0 {White wins by adjudication}
+Started game 104 of 400 (material vs n4)
+Finished game 104 (material vs n4): 0-1 {Black wins by adjudication}
+Started game 105 of 400 (n4 vs material)
+Finished game 103 (n4 vs material): 1-0 {White mates}
+Started game 106 of 400 (material vs n4)
+Finished game 106 (material vs n4): 0-1 {Black wins by adjudication}
+Started game 107 of 400 (n4 vs material)
+Finished game 105 (n4 vs material): 1-0 {White mates}
+Started game 108 of 400 (material vs n4)
+Finished game 107 (n4 vs material): 1-0 {White mates}
+Started game 109 of 400 (n4 vs material)
+Finished game 109 (n4 vs material): 1-0 {White wins by adjudication}
+Started game 110 of 400 (material vs n4)
+Finished game 110 (material vs n4): 0-1 {Black mates}
+Started game 111 of 400 (n4 vs material)
+Finished game 108 (material vs n4): 1/2-1/2 {Draw by fifty moves rule}
+Started game 112 of 400 (material vs n4)
+Finished game 111 (n4 vs material): 1-0 {White mates}
+Started game 113 of 400 (n4 vs material)
+Finished game 112 (material vs n4): 0-1 {Black wins by adjudication}
+Started game 114 of 400 (material vs n4)
+Finished game 113 (n4 vs material): 1-0 {White mates}
+Started game 115 of 400 (n4 vs material)
+Finished game 115 (n4 vs material): 1-0 {White mates}
+Started game 116 of 400 (material vs n4)
+Finished game 114 (material vs n4): 0-1 {Black wins by adjudication}
+Started game 117 of 400 (n4 vs material)
+Finished game 116 (material vs n4): 0-1 {Black wins by adjudication}
+Started game 118 of 400 (material vs n4)
+Finished game 117 (n4 vs material): 1-0 {White mates}
+Started game 119 of 400 (n4 vs material)
+Finished game 119 (n4 vs material): 1-0 {White wins by adjudication}
+Started game 120 of 400 (material vs n4)
+Finished game 118 (material vs n4): 0-1 {Black wins by adjudication}
+Started game 121 of 400 (n4 vs material)
+Finished game 121 (n4 vs material): 1-0 {White wins by adjudication}
+Started game 122 of 400 (material vs n4)
+Finished game 120 (material vs n4): 0-1 {Black wins by adjudication}
+Started game 123 of 400 (n4 vs material)
+Finished game 122 (material vs n4): 0-1 {Black mates}
+Started game 124 of 400 (material vs n4)
+Finished game 123 (n4 vs material): 1-0 {White wins by adjudication}
+Started game 125 of 400 (n4 vs material)
+Finished game 124 (material vs n4): 0-1 {Black wins by adjudication}
+Started game 126 of 400 (material vs n4)
+Finished game 126 (material vs n4): 0-1 {Black mates}
+Started game 127 of 400 (n4 vs material)
+Finished game 125 (n4 vs material): 1-0 {White wins by adjudication}
+Started game 128 of 400 (material vs n4)
+Finished game 128 (material vs n4): 0-1 {Black wins by adjudication}
+Started game 129 of 400 (n4 vs material)
+Finished game 127 (n4 vs material): 1-0 {White wins by adjudication}
+Started game 130 of 400 (material vs n4)
+Finished game 129 (n4 vs material): 1-0 {White wins by adjudication}
+Started game 131 of 400 (n4 vs material)
+Finished game 130 (material vs n4): 0-1 {Black mates}
+Started game 132 of 400 (material vs n4)
+Finished game 131 (n4 vs material): 1-0 {White wins by adjudication}
+Started game 133 of 400 (n4 vs material)
+Finished game 132 (material vs n4): 0-1 {Black wins by adjudication}
+Started game 134 of 400 (material vs n4)
+Finished game 134 (material vs n4): 0-1 {Black wins by adjudication}
+Started game 135 of 400 (n4 vs material)
+Finished game 133 (n4 vs material): 1/2-1/2 {Draw by adjudication}
+Started game 136 of 400 (material vs n4)
+Finished game 135 (n4 vs material): 1-0 {White wins by adjudication}
+Started game 137 of 400 (n4 vs material)
+Finished game 136 (material vs n4): 0-1 {Black wins by adjudication}
+Started game 138 of 400 (material vs n4)
+Finished game 137 (n4 vs material): 1-0 {White mates}
+Started game 139 of 400 (n4 vs material)
+Finished game 138 (material vs n4): 0-1 {Black mates}
+Started game 140 of 400 (material vs n4)
+Finished game 139 (n4 vs material): 1-0 {White wins by adjudication}
+Started game 141 of 400 (n4 vs material)
+Finished game 140 (material vs n4): 0-1 {Black mates}
+Started game 142 of 400 (material vs n4)
+Finished game 141 (n4 vs material): 1-0 {White wins by adjudication}
+Started game 143 of 400 (n4 vs material)
+Finished game 143 (n4 vs material): 1-0 {White wins by adjudication}
+Started game 144 of 400 (material vs n4)
+Finished game 142 (material vs n4): 0-1 {Black wins by adjudication}
+Started game 145 of 400 (n4 vs material)
+Finished game 144 (material vs n4): 0-1 {Black mates}
+Started game 146 of 400 (material vs n4)
+Finished game 145 (n4 vs material): 1-0 {White wins by adjudication}
+Started game 147 of 400 (n4 vs material)
+Finished game 146 (material vs n4): 0-1 {Black mates}
+Started game 148 of 400 (material vs n4)
+Finished game 147 (n4 vs material): 1-0 {White wins by adjudication}
+Started game 149 of 400 (n4 vs material)
+Finished game 149 (n4 vs material): 1-0 {White mates}
+Started game 150 of 400 (material vs n4)
+Finished game 150 (material vs n4): 0-1 {Black mates}
+Started game 151 of 400 (n4 vs material)
+Finished game 148 (material vs n4): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 152 of 400 (material vs n4)
+Finished game 151 (n4 vs material): 1-0 {White mates}
+Started game 153 of 400 (n4 vs material)
+Finished game 152 (material vs n4): 0-1 {Black wins by adjudication}
+Started game 154 of 400 (material vs n4)
+Finished game 153 (n4 vs material): 1-0 {White wins by adjudication}
+Started game 155 of 400 (n4 vs material)
+Finished game 155 (n4 vs material): 1-0 {White wins by adjudication}
+Started game 156 of 400 (material vs n4)
+Finished game 154 (material vs n4): 0-1 {Black wins by adjudication}
+Started game 157 of 400 (n4 vs material)
+Finished game 157 (n4 vs material): 1-0 {White wins by adjudication}
+Started game 158 of 400 (material vs n4)
+Finished game 156 (material vs n4): 0-1 {Black wins by adjudication}
+Started game 159 of 400 (n4 vs material)
+Finished game 158 (material vs n4): 0-1 {Black mates}
+Started game 160 of 400 (material vs n4)
+Finished game 159 (n4 vs material): 1-0 {White mates}
+Started game 161 of 400 (n4 vs material)
+Finished game 160 (material vs n4): 0-1 {Black wins by adjudication}
+Started game 162 of 400 (material vs n4)
+Finished game 161 (n4 vs material): 1-0 {White wins by adjudication}
+Started game 163 of 400 (n4 vs material)
+Finished game 162 (material vs n4): 0-1 {Black wins by adjudication}
+Started game 164 of 400 (material vs n4)
+Finished game 163 (n4 vs material): 1-0 {White wins by adjudication}
+Started game 165 of 400 (n4 vs material)
+Finished game 165 (n4 vs material): 1-0 {White wins by adjudication}
+Started game 166 of 400 (material vs n4)
+Finished game 164 (material vs n4): 0-1 {Black wins by adjudication}
+Started game 167 of 400 (n4 vs material)
+Finished game 167 (n4 vs material): 1-0 {White mates}
+Started game 168 of 400 (material vs n4)
+Finished game 166 (material vs n4): 0-1 {Black wins by adjudication}
+Started game 169 of 400 (n4 vs material)
+Finished game 168 (material vs n4): 0-1 {Black mates}
+Started game 170 of 400 (material vs n4)
+Finished game 169 (n4 vs material): 1-0 {White wins by adjudication}
+Started game 171 of 400 (n4 vs material)
+Finished game 170 (material vs n4): 0-1 {Black wins by adjudication}
+Started game 172 of 400 (material vs n4)
+Finished game 171 (n4 vs material): 1-0 {White wins by adjudication}
+Started game 173 of 400 (n4 vs material)
+Finished game 173 (n4 vs material): 1-0 {White wins by adjudication}
+Started game 174 of 400 (material vs n4)
+Finished game 172 (material vs n4): 1-0 {White mates}
+Started game 175 of 400 (n4 vs material)
+Finished game 175 (n4 vs material): 1-0 {White wins by adjudication}
+Started game 176 of 400 (material vs n4)
+Finished game 174 (material vs n4): 0-1 {Black mates}
+Started game 177 of 400 (n4 vs material)
+Finished game 177 (n4 vs material): 1-0 {White mates}
+Started game 178 of 400 (material vs n4)
+Finished game 176 (material vs n4): 0-1 {Black wins by adjudication}
+Started game 179 of 400 (n4 vs material)
+Finished game 178 (material vs n4): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 180 of 400 (material vs n4)
+Finished game 179 (n4 vs material): 0-1 {Black wins by adjudication}
+Started game 181 of 400 (n4 vs material)
+Finished game 180 (material vs n4): 0-1 {Black mates}
+Started game 182 of 400 (material vs n4)
+Finished game 181 (n4 vs material): 1-0 {White wins by adjudication}
+Started game 183 of 400 (n4 vs material)
+Finished game 182 (material vs n4): 0-1 {Black mates}
+Started game 184 of 400 (material vs n4)
+Finished game 183 (n4 vs material): 1-0 {White wins by adjudication}
+Started game 185 of 400 (n4 vs material)
+Finished game 184 (material vs n4): 0-1 {Black wins by adjudication}
+Started game 186 of 400 (material vs n4)
+Finished game 185 (n4 vs material): 1-0 {White wins by adjudication}
+Started game 187 of 400 (n4 vs material)
+Finished game 186 (material vs n4): 0-1 {Black wins by adjudication}
+Started game 188 of 400 (material vs n4)
+Finished game 187 (n4 vs material): 1-0 {White mates}
+Started game 189 of 400 (n4 vs material)
+Finished game 189 (n4 vs material): 1-0 {White wins by adjudication}
+Started game 190 of 400 (material vs n4)
+Finished game 190 (material vs n4): 0-1 {Black wins by adjudication}
+Started game 191 of 400 (n4 vs material)
+Finished game 188 (material vs n4): 0-1 {Black wins by adjudication}
+Started game 192 of 400 (material vs n4)
+Finished game 191 (n4 vs material): 1-0 {White wins by adjudication}
+Started game 193 of 400 (n4 vs material)
+Finished game 192 (material vs n4): 0-1 {Black wins by adjudication}
+Started game 194 of 400 (material vs n4)
+Finished game 193 (n4 vs material): 1-0 {White wins by adjudication}
+Started game 195 of 400 (n4 vs material)
+Finished game 194 (material vs n4): 0-1 {Black mates}
+Started game 196 of 400 (material vs n4)
+Finished game 195 (n4 vs material): 1-0 {White mates}
+Started game 197 of 400 (n4 vs material)
+Finished game 196 (material vs n4): 0-1 {Black wins by adjudication}
+Started game 198 of 400 (material vs n4)
+Finished game 197 (n4 vs material): 1-0 {White wins by adjudication}
+Started game 199 of 400 (n4 vs material)
+Finished game 198 (material vs n4): 0-1 {Black wins by adjudication}
+Started game 200 of 400 (material vs n4)
+Finished game 199 (n4 vs material): 1-0 {White mates}
+Started game 201 of 400 (n4 vs material)
+Finished game 201 (n4 vs material): 1-0 {White wins by adjudication}
+Started game 202 of 400 (material vs n4)
+Finished game 200 (material vs n4): 0-1 {Black wins by adjudication}
+--------------------------------------------------
+Results of n4 vs material (20000 nodes, NULL, 16MB, openings.epd):
+Elo: 603.86 +/- 142.74, nElo: 1134.98 +/- 48.15
+LOS: 100.00 %, DrawRatio: 3.00 %, PairsRatio: inf
+Games: 200, Wins: 191, Losses: 3, Draws: 6, Points: 194.0 (97.00 %)
+Ptnml(0-2): [0, 0, 3, 6, 91], WL/DD Ratio: inf
+--------------------------------------------------
+Started game 203 of 400 (n4 vs material)
+Finished game 202 (material vs n4): 0-1 {Black wins by adjudication}
+Started game 204 of 400 (material vs n4)
+Finished game 203 (n4 vs material): 1-0 {White wins by adjudication}
+Started game 205 of 400 (n4 vs material)
+Finished game 205 (n4 vs material): 1-0 {White wins by adjudication}
+Started game 206 of 400 (material vs n4)
+Finished game 204 (material vs n4): 0-1 {Black wins by adjudication}
+Started game 207 of 400 (n4 vs material)
+Finished game 206 (material vs n4): 0-1 {Black wins by adjudication}
+Started game 208 of 400 (material vs n4)
+Finished game 207 (n4 vs material): 1-0 {White wins by adjudication}
+Started game 209 of 400 (n4 vs material)
+Finished game 209 (n4 vs material): 1-0 {White mates}
+Started game 210 of 400 (material vs n4)
+Finished game 210 (material vs n4): 0-1 {Black wins by adjudication}
+Started game 211 of 400 (n4 vs material)
+Finished game 208 (material vs n4): 0-1 {Black wins by adjudication}
+Started game 212 of 400 (material vs n4)
+Finished game 212 (material vs n4): 0-1 {Black mates}
+Started game 213 of 400 (n4 vs material)
+Finished game 213 (n4 vs material): 1-0 {White mates}
+Started game 214 of 400 (material vs n4)
+Finished game 214 (material vs n4): 0-1 {Black wins by adjudication}
+Started game 215 of 400 (n4 vs material)
+Finished game 211 (n4 vs material): 1/2-1/2 {Draw by fifty moves rule}
+Started game 216 of 400 (material vs n4)
+Finished game 215 (n4 vs material): 1-0 {White wins by adjudication}
+Started game 217 of 400 (n4 vs material)
+Finished game 216 (material vs n4): 0-1 {Black wins by adjudication}
+Started game 218 of 400 (material vs n4)
+Finished game 217 (n4 vs material): 1-0 {White wins by adjudication}
+Started game 219 of 400 (n4 vs material)
+Finished game 218 (material vs n4): 0-1 {Black wins by adjudication}
+Started game 220 of 400 (material vs n4)
+Finished game 219 (n4 vs material): 1-0 {White mates}
+Started game 221 of 400 (n4 vs material)
+Finished game 220 (material vs n4): 0-1 {Black mates}
+Started game 222 of 400 (material vs n4)
+Finished game 221 (n4 vs material): 1-0 {White wins by adjudication}
+Started game 223 of 400 (n4 vs material)
+Finished game 222 (material vs n4): 0-1 {Black wins by adjudication}
+Started game 224 of 400 (material vs n4)
+Finished game 223 (n4 vs material): 1-0 {White mates}
+Started game 225 of 400 (n4 vs material)
+Finished game 225 (n4 vs material): 1-0 {White mates}
+Started game 226 of 400 (material vs n4)
+Finished game 224 (material vs n4): 0-1 {Black wins by adjudication}
+Started game 227 of 400 (n4 vs material)
+Finished game 226 (material vs n4): 0-1 {Black wins by adjudication}
+Started game 228 of 400 (material vs n4)
+Finished game 227 (n4 vs material): 1-0 {White mates}
+Started game 229 of 400 (n4 vs material)
+Finished game 228 (material vs n4): 0-1 {Black wins by adjudication}
+Started game 230 of 400 (material vs n4)
+Finished game 229 (n4 vs material): 1-0 {White wins by adjudication}
+Started game 231 of 400 (n4 vs material)
+Finished game 230 (material vs n4): 0-1 {Black mates}
+Started game 232 of 400 (material vs n4)
+Finished game 232 (material vs n4): 0-1 {Black wins by adjudication}
+Started game 233 of 400 (n4 vs material)
+Finished game 231 (n4 vs material): 1-0 {White wins by adjudication}
+Started game 234 of 400 (material vs n4)
+Finished game 233 (n4 vs material): 1-0 {White wins by adjudication}
+Started game 235 of 400 (n4 vs material)
+Finished game 234 (material vs n4): 0-1 {Black wins by adjudication}
+Started game 236 of 400 (material vs n4)
+Finished game 235 (n4 vs material): 1-0 {White wins by adjudication}
+Started game 237 of 400 (n4 vs material)
+Finished game 236 (material vs n4): 0-1 {Black wins by adjudication}
+Started game 238 of 400 (material vs n4)
+Finished game 238 (material vs n4): 0-1 {Black mates}
+Started game 239 of 400 (n4 vs material)
+Finished game 237 (n4 vs material): 0-1 {Black wins by adjudication}
+Started game 240 of 400 (material vs n4)
+Finished game 239 (n4 vs material): 1-0 {White wins by adjudication}
+Started game 241 of 400 (n4 vs material)
+Finished game 240 (material vs n4): 0-1 {Black wins by adjudication}
+Started game 242 of 400 (material vs n4)
+Finished game 242 (material vs n4): 0-1 {Black mates}
+Started game 243 of 400 (n4 vs material)
+Finished game 241 (n4 vs material): 1-0 {White wins by adjudication}
+Started game 244 of 400 (material vs n4)
+Finished game 243 (n4 vs material): 1-0 {White wins by adjudication}
+Started game 245 of 400 (n4 vs material)
+Finished game 245 (n4 vs material): 1-0 {White wins by adjudication}
+Started game 246 of 400 (material vs n4)
+Finished game 244 (material vs n4): 1/2-1/2 {Draw by fifty moves rule}
+Started game 247 of 400 (n4 vs material)
+Finished game 246 (material vs n4): 0-1 {Black wins by adjudication}
+Started game 248 of 400 (material vs n4)
+Finished game 247 (n4 vs material): 1-0 {White mates}
+Started game 249 of 400 (n4 vs material)
+Finished game 248 (material vs n4): 0-1 {Black wins by adjudication}
+Started game 250 of 400 (material vs n4)
+Finished game 249 (n4 vs material): 1-0 {White mates}
+Started game 251 of 400 (n4 vs material)
+Finished game 250 (material vs n4): 0-1 {Black mates}
+Started game 252 of 400 (material vs n4)
+Finished game 251 (n4 vs material): 1-0 {White wins by adjudication}
+Started game 253 of 400 (n4 vs material)
+Finished game 252 (material vs n4): 0-1 {Black wins by adjudication}
+Started game 254 of 400 (material vs n4)
+Finished game 253 (n4 vs material): 1-0 {White wins by adjudication}
+Started game 255 of 400 (n4 vs material)
+Finished game 255 (n4 vs material): 1-0 {White mates}
+Started game 256 of 400 (material vs n4)
+Finished game 254 (material vs n4): 0-1 {Black mates}
+Started game 257 of 400 (n4 vs material)
+Finished game 257 (n4 vs material): 1-0 {White wins by adjudication}
+Started game 258 of 400 (material vs n4)
+Finished game 258 (material vs n4): 0-1 {Black wins by adjudication}
+Started game 259 of 400 (n4 vs material)
+Finished game 256 (material vs n4): 1-0 {White wins by adjudication}
+Started game 260 of 400 (material vs n4)
+Finished game 260 (material vs n4): 0-1 {Black wins by adjudication}
+Started game 261 of 400 (n4 vs material)
+Finished game 259 (n4 vs material): 1-0 {White wins by adjudication}
+Started game 262 of 400 (material vs n4)
+Finished game 261 (n4 vs material): 1-0 {White wins by adjudication}
+Started game 263 of 400 (n4 vs material)
+Finished game 262 (material vs n4): 0-1 {Black wins by adjudication}
+Started game 264 of 400 (material vs n4)
+Finished game 264 (material vs n4): 0-1 {Black mates}
+Started game 265 of 400 (n4 vs material)
+Finished game 263 (n4 vs material): 1-0 {White wins by adjudication}
+Started game 266 of 400 (material vs n4)
+Finished game 265 (n4 vs material): 1-0 {White wins by adjudication}
+Started game 267 of 400 (n4 vs material)
+Finished game 266 (material vs n4): 0-1 {Black wins by adjudication}
+Started game 268 of 400 (material vs n4)
+Finished game 267 (n4 vs material): 1-0 {White wins by adjudication}
+Started game 269 of 400 (n4 vs material)
+Finished game 269 (n4 vs material): 1-0 {White mates}
+Started game 270 of 400 (material vs n4)
+Finished game 268 (material vs n4): 0-1 {Black wins by adjudication}
+Started game 271 of 400 (n4 vs material)
+Finished game 270 (material vs n4): 0-1 {Black wins by adjudication}
+Started game 272 of 400 (material vs n4)
+Finished game 271 (n4 vs material): 1-0 {White wins by adjudication}
+Started game 273 of 400 (n4 vs material)
+Finished game 273 (n4 vs material): 1-0 {White wins by adjudication}
+Started game 274 of 400 (material vs n4)
+Finished game 272 (material vs n4): 0-1 {Black mates}
+Started game 275 of 400 (n4 vs material)
+Finished game 274 (material vs n4): 0-1 {Black wins by adjudication}
+Started game 276 of 400 (material vs n4)
+Finished game 276 (material vs n4): 0-1 {Black mates}
+Started game 277 of 400 (n4 vs material)
+Finished game 277 (n4 vs material): 1-0 {White wins by adjudication}
+Started game 278 of 400 (material vs n4)
+Finished game 275 (n4 vs material): 1-0 {White wins by adjudication}
+Started game 279 of 400 (n4 vs material)
+Finished game 278 (material vs n4): 0-1 {Black wins by adjudication}
+Started game 280 of 400 (material vs n4)
+Finished game 279 (n4 vs material): 1-0 {White mates}
+Started game 281 of 400 (n4 vs material)
+Finished game 281 (n4 vs material): 1-0 {White mates}
+Started game 282 of 400 (material vs n4)
+Finished game 280 (material vs n4): 0-1 {Black wins by adjudication}
+Started game 283 of 400 (n4 vs material)
+Finished game 283 (n4 vs material): 1-0 {White wins by adjudication}
+Started game 284 of 400 (material vs n4)
+Finished game 282 (material vs n4): 0-1 {Black wins by adjudication}
+Started game 285 of 400 (n4 vs material)
+Finished game 284 (material vs n4): 0-1 {Black wins by adjudication}
+Started game 286 of 400 (material vs n4)
+Finished game 286 (material vs n4): 0-1 {Black wins by adjudication}
+Started game 287 of 400 (n4 vs material)
+Finished game 285 (n4 vs material): 1-0 {White wins by adjudication}
+Started game 288 of 400 (material vs n4)
+Finished game 287 (n4 vs material): 1-0 {White wins by adjudication}
+Started game 289 of 400 (n4 vs material)
+Finished game 288 (material vs n4): 0-1 {Black mates}
+Started game 290 of 400 (material vs n4)
+Finished game 289 (n4 vs material): 1-0 {White wins by adjudication}
+Started game 291 of 400 (n4 vs material)
+Finished game 290 (material vs n4): 0-1 {Black mates}
+Started game 292 of 400 (material vs n4)
+Finished game 291 (n4 vs material): 1-0 {White wins by adjudication}
+Started game 293 of 400 (n4 vs material)
+Finished game 292 (material vs n4): 0-1 {Black wins by adjudication}
+Started game 294 of 400 (material vs n4)
+Finished game 293 (n4 vs material): 1-0 {White wins by adjudication}
+Started game 295 of 400 (n4 vs material)
+Finished game 295 (n4 vs material): 1-0 {White wins by adjudication}
+Started game 296 of 400 (material vs n4)
+Finished game 294 (material vs n4): 0-1 {Black wins by adjudication}
+Started game 297 of 400 (n4 vs material)
+Finished game 297 (n4 vs material): 1-0 {White wins by adjudication}
+Started game 298 of 400 (material vs n4)
+Finished game 296 (material vs n4): 0-1 {Black wins by adjudication}
+Started game 299 of 400 (n4 vs material)
+Finished game 298 (material vs n4): 0-1 {Black mates}
+Started game 300 of 400 (material vs n4)
+Finished game 299 (n4 vs material): 1-0 {White mates}
+Started game 301 of 400 (n4 vs material)
+Finished game 300 (material vs n4): 0-1 {Black wins by adjudication}
+--------------------------------------------------
+Results of n4 vs material (20000 nodes, NULL, 16MB, openings.epd):
+Elo: 603.86 +/- 111.27, nElo: 1112.80 +/- 39.32
+LOS: 100.00 %, DrawRatio: 3.33 %, PairsRatio: inf
+Games: 300, Wins: 287, Losses: 5, Draws: 8, Points: 291.0 (97.00 %)
+Ptnml(0-2): [0, 0, 5, 8, 137], WL/DD Ratio: inf
+--------------------------------------------------
+Started game 302 of 400 (material vs n4)
+Finished game 301 (n4 vs material): 1-0 {White wins by adjudication}
+Started game 303 of 400 (n4 vs material)
+Finished game 302 (material vs n4): 0-1 {Black wins by adjudication}
+Started game 304 of 400 (material vs n4)
+Finished game 303 (n4 vs material): 1-0 {White wins by adjudication}
+Started game 305 of 400 (n4 vs material)
+Finished game 304 (material vs n4): 0-1 {Black wins by adjudication}
+Started game 306 of 400 (material vs n4)
+Finished game 306 (material vs n4): 0-1 {Black mates}
+Started game 307 of 400 (n4 vs material)
+Finished game 305 (n4 vs material): 1-0 {White wins by adjudication}
+Started game 308 of 400 (material vs n4)
+Finished game 307 (n4 vs material): 1-0 {White wins by adjudication}
+Started game 309 of 400 (n4 vs material)
+Finished game 308 (material vs n4): 1-0 {White wins by adjudication}
+Started game 310 of 400 (material vs n4)
+Finished game 309 (n4 vs material): 1-0 {White mates}
+Started game 311 of 400 (n4 vs material)
+Finished game 311 (n4 vs material): 1-0 {White wins by adjudication}
+Started game 312 of 400 (material vs n4)
+Finished game 310 (material vs n4): 0-1 {Black wins by adjudication}
+Started game 313 of 400 (n4 vs material)
+Finished game 312 (material vs n4): 0-1 {Black wins by adjudication}
+Started game 314 of 400 (material vs n4)
+Finished game 313 (n4 vs material): 1-0 {White wins by adjudication}
+Started game 315 of 400 (n4 vs material)
+Finished game 314 (material vs n4): 0-1 {Black wins by adjudication}
+Started game 316 of 400 (material vs n4)
+Finished game 315 (n4 vs material): 0-1 {Black wins by adjudication}
+Started game 317 of 400 (n4 vs material)
+Finished game 316 (material vs n4): 0-1 {Black wins by adjudication}
+Started game 318 of 400 (material vs n4)
+Finished game 317 (n4 vs material): 1-0 {White mates}
+Started game 319 of 400 (n4 vs material)
+Finished game 319 (n4 vs material): 1-0 {White wins by adjudication}
+Started game 320 of 400 (material vs n4)
+Finished game 318 (material vs n4): 0-1 {Black wins by adjudication}
+Started game 321 of 400 (n4 vs material)
+Finished game 320 (material vs n4): 0-1 {Black wins by adjudication}
+Started game 322 of 400 (material vs n4)
+Finished game 321 (n4 vs material): 1-0 {White mates}
+Started game 323 of 400 (n4 vs material)
+Finished game 322 (material vs n4): 0-1 {Black mates}
+Started game 324 of 400 (material vs n4)
+Finished game 323 (n4 vs material): 1-0 {White wins by adjudication}
+Started game 325 of 400 (n4 vs material)
+Finished game 324 (material vs n4): 0-1 {Black mates}
+Started game 326 of 400 (material vs n4)
+Finished game 325 (n4 vs material): 1-0 {White wins by adjudication}
+Started game 327 of 400 (n4 vs material)
+Finished game 326 (material vs n4): 0-1 {Black mates}
+Started game 328 of 400 (material vs n4)
+Finished game 327 (n4 vs material): 1-0 {White wins by adjudication}
+Started game 329 of 400 (n4 vs material)
+Finished game 328 (material vs n4): 0-1 {Black mates}
+Started game 330 of 400 (material vs n4)
+Finished game 329 (n4 vs material): 1-0 {White wins by adjudication}
+Started game 331 of 400 (n4 vs material)
+Finished game 330 (material vs n4): 0-1 {Black wins by adjudication}
+Started game 332 of 400 (material vs n4)
+Finished game 331 (n4 vs material): 1-0 {White wins by adjudication}
+Started game 333 of 400 (n4 vs material)
+Finished game 332 (material vs n4): 0-1 {Black wins by adjudication}
+Started game 334 of 400 (material vs n4)
+Finished game 333 (n4 vs material): 1-0 {White wins by adjudication}
+Started game 335 of 400 (n4 vs material)
+Finished game 334 (material vs n4): 0-1 {Black wins by adjudication}
+Started game 336 of 400 (material vs n4)
+Finished game 335 (n4 vs material): 1-0 {White wins by adjudication}
+Started game 337 of 400 (n4 vs material)
+Finished game 336 (material vs n4): 0-1 {Black wins by adjudication}
+Started game 338 of 400 (material vs n4)
+Finished game 337 (n4 vs material): 1-0 {White mates}
+Started game 339 of 400 (n4 vs material)
+Finished game 339 (n4 vs material): 1-0 {White wins by adjudication}
+Started game 340 of 400 (material vs n4)
+Finished game 338 (material vs n4): 0-1 {Black mates}
+Started game 341 of 400 (n4 vs material)
+Finished game 340 (material vs n4): 0-1 {Black wins by adjudication}
+Started game 342 of 400 (material vs n4)
+Finished game 341 (n4 vs material): 1-0 {White mates}
+Started game 343 of 400 (n4 vs material)
+Finished game 342 (material vs n4): 0-1 {Black wins by adjudication}
+Started game 344 of 400 (material vs n4)
+Finished game 343 (n4 vs material): 1-0 {White wins by adjudication}
+Started game 345 of 400 (n4 vs material)
+Finished game 345 (n4 vs material): 1-0 {White mates}
+Started game 346 of 400 (material vs n4)
+Finished game 344 (material vs n4): 0-1 {Black wins by adjudication}
+Started game 347 of 400 (n4 vs material)
+Finished game 347 (n4 vs material): 1-0 {White mates}
+Started game 348 of 400 (material vs n4)
+Finished game 348 (material vs n4): 0-1 {Black wins by adjudication}
+Started game 349 of 400 (n4 vs material)
+Finished game 346 (material vs n4): 0-1 {Black wins by adjudication}
+Started game 350 of 400 (material vs n4)
+Finished game 349 (n4 vs material): 1-0 {White wins by adjudication}
+Started game 351 of 400 (n4 vs material)
+Finished game 350 (material vs n4): 0-1 {Black mates}
+Started game 352 of 400 (material vs n4)
+Finished game 351 (n4 vs material): 1-0 {White mates}
+Started game 353 of 400 (n4 vs material)
+Finished game 352 (material vs n4): 0-1 {Black mates}
+Started game 354 of 400 (material vs n4)
+Finished game 353 (n4 vs material): 1-0 {White wins by adjudication}
+Started game 355 of 400 (n4 vs material)
+Finished game 354 (material vs n4): 0-1 {Black mates}
+Started game 356 of 400 (material vs n4)
+Finished game 355 (n4 vs material): 1-0 {White wins by adjudication}
+Started game 357 of 400 (n4 vs material)
+Finished game 356 (material vs n4): 0-1 {Black mates}
+Started game 358 of 400 (material vs n4)
+Finished game 357 (n4 vs material): 1-0 {White wins by adjudication}
+Started game 359 of 400 (n4 vs material)
+Finished game 359 (n4 vs material): 1-0 {White wins by adjudication}
+Started game 360 of 400 (material vs n4)
+Finished game 360 (material vs n4): 0-1 {Black mates}
+Started game 361 of 400 (n4 vs material)
+Finished game 358 (material vs n4): 1/2-1/2 {Draw by fifty moves rule}
+Started game 362 of 400 (material vs n4)
+Finished game 361 (n4 vs material): 1-0 {White mates}
+Started game 363 of 400 (n4 vs material)
+Finished game 363 (n4 vs material): 1-0 {White wins by adjudication}
+Started game 364 of 400 (material vs n4)
+Finished game 364 (material vs n4): 0-1 {Black wins by adjudication}
+Started game 365 of 400 (n4 vs material)
+Finished game 362 (material vs n4): 1/2-1/2 {Draw by fifty moves rule}
+Started game 366 of 400 (material vs n4)
+Finished game 365 (n4 vs material): 1-0 {White wins by adjudication}
+Started game 367 of 400 (n4 vs material)
+Finished game 366 (material vs n4): 0-1 {Black wins by adjudication}
+Started game 368 of 400 (material vs n4)
+Finished game 367 (n4 vs material): 1-0 {White wins by adjudication}
+Started game 369 of 400 (n4 vs material)
+Finished game 369 (n4 vs material): 1-0 {White mates}
+Started game 370 of 400 (material vs n4)
+Finished game 368 (material vs n4): 0-1 {Black mates}
+Started game 371 of 400 (n4 vs material)
+Finished game 370 (material vs n4): 0-1 {Black wins by adjudication}
+Started game 372 of 400 (material vs n4)
+Finished game 371 (n4 vs material): 1-0 {White wins by adjudication}
+Started game 373 of 400 (n4 vs material)
+Finished game 373 (n4 vs material): 1-0 {White mates}
+Started game 374 of 400 (material vs n4)
+Finished game 372 (material vs n4): 0-1 {Black wins by adjudication}
+Started game 375 of 400 (n4 vs material)
+Finished game 375 (n4 vs material): 1-0 {White mates}
+Started game 376 of 400 (material vs n4)
+Finished game 374 (material vs n4): 0-1 {Black mates}
+Started game 377 of 400 (n4 vs material)
+Finished game 376 (material vs n4): 0-1 {Black wins by adjudication}
+Started game 378 of 400 (material vs n4)
+Finished game 378 (material vs n4): 0-1 {Black wins by adjudication}
+Started game 379 of 400 (n4 vs material)
+Finished game 377 (n4 vs material): 1-0 {White wins by adjudication}
+Started game 380 of 400 (material vs n4)
+Finished game 380 (material vs n4): 0-1 {Black mates}
+Started game 381 of 400 (n4 vs material)
+Finished game 379 (n4 vs material): 1-0 {White wins by adjudication}
+Started game 382 of 400 (material vs n4)
+Finished game 381 (n4 vs material): 1-0 {White wins by adjudication}
+Started game 383 of 400 (n4 vs material)
+Finished game 383 (n4 vs material): 1-0 {White wins by adjudication}
+Started game 384 of 400 (material vs n4)
+Finished game 382 (material vs n4): 0-1 {Black wins by adjudication}
+Started game 385 of 400 (n4 vs material)
+Finished game 384 (material vs n4): 0-1 {Black wins by adjudication}
+Started game 386 of 400 (material vs n4)
+Finished game 385 (n4 vs material): 1-0 {White wins by adjudication}
+Started game 387 of 400 (n4 vs material)
+Finished game 387 (n4 vs material): 1-0 {White wins by adjudication}
+Started game 388 of 400 (material vs n4)
+Finished game 386 (material vs n4): 0-1 {Black wins by adjudication}
+Started game 389 of 400 (n4 vs material)
+Finished game 388 (material vs n4): 0-1 {Black mates}
+Started game 390 of 400 (material vs n4)
+Finished game 390 (material vs n4): 0-1 {Black wins by adjudication}
+Started game 391 of 400 (n4 vs material)
+Finished game 389 (n4 vs material): 1-0 {White wins by adjudication}
+Started game 392 of 400 (material vs n4)
+Finished game 391 (n4 vs material): 1-0 {White wins by adjudication}
+Started game 393 of 400 (n4 vs material)
+Finished game 392 (material vs n4): 0-1 {Black wins by adjudication}
+Started game 394 of 400 (material vs n4)
+Finished game 393 (n4 vs material): 1-0 {White mates}
+Started game 395 of 400 (n4 vs material)
+Finished game 394 (material vs n4): 0-1 {Black wins by adjudication}
+Started game 396 of 400 (material vs n4)
+Finished game 395 (n4 vs material): 1-0 {White wins by adjudication}
+Started game 397 of 400 (n4 vs material)
+Finished game 396 (material vs n4): 0-1 {Black mates}
+Started game 398 of 400 (material vs n4)
+Finished game 397 (n4 vs material): 1-0 {White wins by adjudication}
+Started game 399 of 400 (n4 vs material)
+Finished game 398 (material vs n4): 0-1 {Black mates}
+Started game 400 of 400 (material vs n4)
+Finished game 400 (material vs n4): 0-1 {Black wins by adjudication}
+Finished game 399 (n4 vs material): 1-0 {White wins by adjudication}
+--------------------------------------------------
+Results of n4 vs material (20000 nodes, NULL, 16MB, openings.epd):
+Elo: 603.86 +/- 94.35, nElo: 1102.19 +/- 34.05
+LOS: 100.00 %, DrawRatio: 3.50 %, PairsRatio: inf
+Games: 400, Wins: 383, Losses: 7, Draws: 10, Points: 388.0 (97.00 %)
+Ptnml(0-2): [0, 0, 7, 10, 183], WL/DD Ratio: inf
+--------------------------------------------------
+Finished match
+Total Time: 00:02:11 (hours:minutes:seconds)
+

@@ -39,6 +39,9 @@ def check():
                     not in page.locator("#opponents").inner_text()
                 ):
                     raise ValueError("timed rating has a different sample size")
+                final = RESULTS / "v2" / "rating-final.json"
+                if final.exists() and str(json.loads(final.read_text())["games"]) not in page.locator("#v2-rating").inner_text():
+                    raise ValueError("session-three rating missing or with a different sample size")
                 if page.locator("#board .square").count() != 64:
                     raise ValueError("board did not render")
                 canvas = page.locator("#rating-plot")
