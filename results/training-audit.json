@@ -35,6 +35,11 @@
     "samples_replayed": 4169,
     "sha256": "a4bc566fa0161b0386350741fb7972db0ce237bbcae8f6f01e01c9bd9d4f5156"
   },
+  "scale4": {
+    "games_replayed": 65536,
+    "samples_replayed": 1999011,
+    "sha256": "e42b51e72183fdc344b2e6d967f37039c28a139d33c6dfc204c3ba1d0a0a3fa4"
+  },
   "tactical1": {
     "games_replayed": 2048,
     "samples_replayed": 67253,

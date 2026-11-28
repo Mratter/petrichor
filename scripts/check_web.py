@@ -30,7 +30,7 @@ def check():
                 page.on("pageerror", lambda exc: errors.append(str(exc)))
                 page.route("http**/*", lambda route: route.abort())
                 page.goto((ROOT / "web/index.html").as_uri())
-                page.get_by_role("heading", name="The learning curve").wait_for()
+                page.get_by_role("heading", name="learning curve").wait_for()
                 if page.locator("#timed").is_visible() != bool(ratings):
                     raise ValueError("timed rating visibility disagrees with results")
                 if (

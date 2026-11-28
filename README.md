@@ -8,7 +8,41 @@ The [results](RESULTS.md) give every score, opponent, budget and interval. The [
 
 ## Measured strength
 
-(Filled in by `scripts/check.ps1`.)
+The bitboard move generator matched all 762 published counts of the EPD suite (the suite table above is produced by it). [Raw counts](results/suite.csv)
+
+**The release (generation four) scored an estimated 2795 Elo on the CCRL Blitz scale, 95% interval 2771–2819**, from 800 games at 10+0.1 seconds on 400 openings, each played with both colors, against Blunder 8.5.5 64-bit (2662), Weiss 0.10 64-bit (2847), Weiss 0.8 64-bit (2608), Weiss 1.0 64-bit (2896), Weiss 1.1 64-bit (2986).
+
+Whole-machine CPU load during the games, including the six games themselves, averaged 39.3% with a peak of 60.5%; 0 games were lost on time. The interval resamples opening pairs and treats the published ratings as exact. The local clock is shorter than CCRL's and the hardware differs. [Raw games and load samples](results/v2/rating/) · [Fit](results/v2/rating-final.json)
+
+| Opponent | CCRL Blitz | Games | W / D / L | Score | Performance |
+|---|---:|---:|---|---:|---:|
+| Blunder 8.5.5 64-bit | 2662 | 160 | 90 / 27 / 43 | 64.7% | 2767 |
+| Weiss 0.10 64-bit | 2847 | 160 | 66 / 18 / 76 | 46.9% | 2825 |
+| Weiss 0.8 64-bit | 2608 | 160 | 89 / 28 / 43 | 64.4% | 2711 |
+| Weiss 1.0 64-bit | 2896 | 160 | 53 / 26 / 81 | 41.2% | 2835 |
+| Weiss 1.1 64-bit | 2986 | 160 | 27 / 40 / 93 | 29.4% | 2834 |
+
+### Learned evaluation against material at equal nodes
+
+Both sides use the full search at 20,000 nodes per move on random openings from the suite, both colors per opening. Elo is Fastchess's estimate with its 95% error.
+
+| Network | Hidden units | Training positions | Games | W / D / L | Elo against material |
+|---|---:|---:|---:|---|---|
+| Random weights | 128 | 0 | 400 | 0 / 0 / 400 | −∞ (no points for the loser) |
+| Generation one | 128 | 2,112,629 | 400 | 318 / 43 / 39 | +300 ± 43 |
+| Generation two | 256 | 5,548,216 | 400 | 352 / 19 / 29 | +389 ± 54 |
+| Generation three | 384 | 8,187,007 | 400 | 371 / 11 / 18 | +482 ± 72 |
+| Generation four | 512 | 11,690,713 | 400 | 383 / 10 / 7 | +604 ± 94 |
+
+### Speed
+
+Both engines searched the same 20 positions for 1000 ms each, alternating. Mean CPU load 19.2%. [Raw](results/v2/speed.json)
+
+| Engine | Nodes per second | Mean depth | Median depth |
+|---|---:|---:|---:|
+| First engine, generation three | 1,135,743 | 6.2 | 6.0 |
+| Bitboard engine, release network | 2,175,089 | 18.9 | 18.0 |
+
 
 <!-- measured:end -->
 

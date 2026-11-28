@@ -1,34 +1,48 @@
 # Progress
 
-## Where it stands (28 November 2026, session three)
+## Where it stands (28 November 2026, end of session three)
 
-The first engine (0x88 board, 16-wide network, 863 Elo [457, 1,771]) is kept as history; its results remain in `results/` and its frozen binaries in `.cache`. Session three replaced the playing engine with a bitboard engine:
+The playing engine is now a bitboard engine with a modern alpha-beta search and a 768→512×2→8-bucket network (generation four, n4), embedded in the release. Numbers are in [RESULTS.md](RESULTS.md); the headline is in `results/v2/rating-final.json` (800 games at 10+0.1 against Weiss 0.8, Blunder 8.5.5, Weiss 0.10, 1.0 and 1.1, 400 openings). `./scripts/check.ps1` passes.
 
-- `src/attacks.rs`, `src/position.rs`: magic bitboards (magics found at startup by a seeded search), copy-make, Zobrist hashing, SEE. The full EPD suite (762 counts) matches: `results/v2/perft-suite.csv`. The old 0x88 generator stays as `legacy-perft` and replays the earlier corpora.
-- `src/engine.rs`: iterative deepening, aspiration windows, PVS, transposition table, killers and history, null move, LMR, SEE in quiescence and ordering, check extension, reverse futility, futility and late-move pruning. Each addition has a bit in `SearchFeatures` and was accepted by SPRT [0, 10] at 20,000 nodes: `results/v2/search-gates.json`.
-- `src/nnue.rs`: 768 -> H per view, SCReLU, eight material output buckets, integer inference with incremental accumulators. `scripts/check_network.py` checks the engine against the trainer's integer model.
-- `src/datagen.rs` + `scripts/selfplay.py`: threaded, chunked, resumable self-play. Data lives in `data/` (git-ignored, large); plans are in `data/<label>/plan.json`.
-- `scripts/train_nnue.py`: CUDA trainer, receipts in `results/v2/models/`.
-- `scripts/sprt.py`, `scripts/search_gates.py`, `scripts/rating.py`, `scripts/speed.py`: tests, timed gauntlet and speed comparison.
+Code map (details in [docs/TOUR.md](docs/TOUR.md)):
 
-Generations: n1 (hidden 128) trained on the 2.16M legacy positions converted by `scripts/legacy_records.py`; +300 ±43 Elo against material at 20,000 nodes (`results/v2/sprt/n1-vs-material`). n2 (hidden 256) trained on n1 self-play.
+- `src/attacks.rs`, `src/position.rs`: magic bitboards, copy-make, Zobrist, SEE. EPD suite: `results/suite.csv`.
+- `src/engine.rs`: search; each enhancement is a `SearchFeatures` bit, all eight accepted by SPRT (`results/v2/search-gates.json`).
+- `src/nnue.rs`: integer network with incremental accumulators; `scripts/check_network.py` checks it against the trainer.
+- `src/datagen.rs`, `scripts/selfplay.py`: threaded, chunked, resumable self-play into `data/` (git-ignored; summaries with replay checks in `results/v2/selfplay/`).
+- `scripts/train_nnue.py`: CUDA trainer; receipts in `results/v2/models/`.
+- `scripts/sprt.py`, `scripts/search_gates.py`, `scripts/rating.py`, `scripts/speed.py`, `scripts/report_v2.py`.
+- The first engine (0x88, `src/board.rs`, `src/eval.rs`) is kept only to replay data and as an independent perft (`legacy-perft`). Its results stay in `results/` under their old names.
 
-## Running and resuming
+Generations: n1 (128 hidden, legacy corpora) → n2 (256, n1 self-play) → n3 (384) → n4 (512, 11.7M positions). Each beat its parent by SPRT at 20,000 nodes.
 
-Run from the repository root. Each job is resumable by rerunning the same command (plans refuse changed parameters).
+## What is running
+
+Self-play with n4 was restarted after the rating, on 6 threads, to collect data for a generation five:
 
 ```powershell
-python -B scripts/jobs.py sp-n1 python -B scripts/selfplay.py n1-play results/v2/models/n1.nn --nodes 5000 --chunks 2000 --games 64 --threads 6 --seed 21
-Get-Content .cache/sp-n1.log -Tail 3
+python -B scripts/jobs.py sp-n4 python -B scripts/selfplay.py n4-play results/v2/models/n4.nn --nodes 5000 --chunks 2000 --games 64 --threads 6 --seed 51
+Get-Content .cache/sp-n4.log -Tail 3
+(Get-ChildItem data/n4-play/*.bin).Count   # about 6,000 positions per chunk
 ```
 
-Training uses the CUDA runtime read-only at `E:/Alireza/sol-gpu-runtime/questions/Scripts/python.exe`.
+Rerun the same command to resume after a stop (finished chunks are kept; the plan refuses changed parameters). Stop it before any timed rating.
 
-## Downloads this session
+## Next steps
 
-CCRL Blitz list page (2.4 MB), MinimalChess 0.6 (8.9 MB), Blunder 7.1.0 (2.5 MB), Blunder 6.1.0 (2.4 MB): all below 20 MB, pinned in `scripts/assets.json`, logged in `results/download-usage.json`.
+1. When `data/n4-play` holds about 3–4M positions: train n5, e.g. `E:/Alireza/sol-gpu-runtime/questions/Scripts/python.exe -B scripts/train_nnue.py n5 --data data/n4-play data/n3-play data/n2-play data/n1-play data/legacy --hidden 512 --epochs 15`, check it with `scripts/check_network.py`, then gate: `python -B scripts/sprt.py gen-n5-vs-n4 n5=current:results/v2/models/n5.nn:255 n4=current:results/v2/models/n4.nn:255 --nodes 20000`.
+2. If n5 passes: `n5-vs-material` as for the others, embed it in `src/champion.rs`, update `PROMOTED` in `scripts/check_release.py`, stop self-play, and rerun the gauntlet under a new label (then point `report_v2.py` and `check_release.py` at it).
+3. Choose the display name in `engine-name.txt`; decide on a Lichess bot account. The bridge is tested only against the loopback mock.
 
-## Decisions
+## Downloads this session (all under 20 MB, logged in `results/download-usage.json`)
 
-- Thread budget is 8: self-play 6, tests 2; self-play pauses for the timed rating.
-- The unfinished, ungated search patch on the old engine was saved to `.cache/codex-unfinished-search.patch` and not applied.
+CCRL Blitz list page (2.4 MB); MinimalChess 0.6 (8.9 MB); Blunder 6.1.0 and 7.1.0 (2.4 and 2.5 MB); Weiss 0.10, 1.0 and 1.1 (about 0.45 MB each). Training reused the CUDA PyTorch runtime at `E:/Alireza/sol-gpu-runtime/questions` read-only.
+
+## Decisions and dead ends
+
+- Thread budget 8: self-play 6, tests 2; self-play was stopped for the speed measurement and the rated games.
+- The previous agent's unfinished, ungated search patch on the old engine was saved to `.cache/codex-unfinished-search.patch` and not applied; the new engine replaced that work.
+- Weiss rungs use the official popcnt build (also for Weiss 0.8 in this gauntlet; the session-two gauntlet used its no-popcnt build).
+- MinimalChess 0.4.1/0.6, Blunder 5–7 were probed but not used in the final ladder: the engine scored above 80% against them.
+- The rated binary predates three output-only engine changes (root draw handling, stop bookkeeping, the final `info` line); `scripts/check_release.py` confirms the release picks the same moves as the rated binary.
+- The quantized networks differ from their float versions by about 10 cp on average (output weights at 1/64 resolution); a finer output scale may help.

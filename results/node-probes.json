@@ -2,12 +2,12 @@
   "minimalchess.exe": [
     {
       "budget": 2048,
-      "reported_nodes": 17283,
+      "reported_nodes": 16574,
       "status": "over budget"
     },
     {
       "budget": 16384,
-      "reported_nodes": 60122,
+      "reported_nodes": 18057,
       "status": "over budget"
     }
   ],
@@ -72,6 +72,94 @@
     {
       "budget": 16384,
       "reported_nodes": 16389,
+      "status": "over budget"
+    }
+  ],
+  "minimal06.exe": [
+    {
+      "budget": 2048,
+      "reported_nodes": 1883,
+      "bestmove": "g1f3",
+      "status": "stopped"
+    },
+    {
+      "budget": 16384,
+      "reported_nodes": 6323,
+      "bestmove": "g1f3",
+      "status": "stopped"
+    }
+  ],
+  "blunder7.exe": [
+    {
+      "budget": 2048,
+      "reported_nodes": 539,
+      "bestmove": "d2d4",
+      "status": "stopped"
+    },
+    {
+      "budget": 16384,
+      "reported_nodes": 14732,
+      "bestmove": "e2e4",
+      "status": "stopped"
+    }
+  ],
+  "blunder6.exe": [
+    {
+      "budget": 2048,
+      "reported_nodes": 2612,
+      "status": "over budget"
+    },
+    {
+      "budget": 16384,
+      "reported_nodes": 48788,
+      "status": "over budget"
+    }
+  ],
+  "weiss08p.exe": [
+    {
+      "budget": 2048,
+      "reported_nodes": 3787,
+      "status": "over budget"
+    },
+    {
+      "budget": 16384,
+      "reported_nodes": 16389,
+      "status": "over budget"
+    }
+  ],
+  "weiss010.exe": [
+    {
+      "budget": 2048,
+      "reported_nodes": 2744,
+      "status": "over budget"
+    },
+    {
+      "budget": 16384,
+      "reported_nodes": 26475,
+      "status": "over budget"
+    }
+  ],
+  "weiss10.exe": [
+    {
+      "budget": 2048,
+      "reported_nodes": 2867,
+      "status": "over budget"
+    },
+    {
+      "budget": 16384,
+      "reported_nodes": 29705,
+      "status": "over budget"
+    }
+  ],
+  "weiss11.exe": [
+    {
+      "budget": 2048,
+      "reported_nodes": 2710,
+      "status": "over budget"
+    },
+    {
+      "budget": 16384,
+      "reported_nodes": 19122,
       "status": "over budget"
     }
   ]

@@ -95,22 +95,16 @@ def main(depth):
     if hashlib.sha256(suite).hexdigest() != "e5f17736150fa152665f2efea09bc8c366d2acfce1ba41611547003b60774556":
         raise ValueError("EPD fixture differs from the pinned edition")
     suite_rows = []
-    for index, line in enumerate(suite.decode().splitlines(), 1):
-        fen, *targets = line.split(";")
-        fen = fen.strip()
-        for target in targets:
-            label, value = target.split()
-            ply = int(label.removeprefix("D"))
-            actual = known.get((fen, ply))
-            if actual is None:
-                if ply >= 5:
-                    divide = subprocess.check_output([ENGINE, "divide", str(ply), fen], text=True)
-                    actual = sum(int(line.split()[1]) for line in divide.splitlines())
-                else:
-                    actual = int(subprocess.check_output([ENGINE, "perft", str(ply), fen], text=True))
-            if actual != int(value):
-                raise ValueError(f"EPD row {index} depth {ply}: expected {value}, counted {actual}")
-            suite_rows.append([index, fen, ply, int(value), actual])
+    lines = suite.decode().splitlines()
+    counted = subprocess.check_output([ENGINE, "perft-suite", str(ROOT / "fixtures/perftsuite.epd"), "6"], text=True)
+    for record in counted.splitlines():
+        index, ply, expected, actual = map(int, record.split(","))
+        if actual != expected:
+            raise ValueError(f"EPD row {index} depth {ply}: expected {expected}, counted {actual}")
+        suite_rows.append([index, lines[index - 1].split(";")[0].strip(), ply, expected, actual])
+    published = sum(line.count(";D") for line in lines)
+    if len(suite_rows) != published:
+        raise ValueError("the suite run skipped published counts")
     with (results / "suite.csv").open("w", newline="") as stream:
         writer = csv.writer(stream, lineterminator="\n")
         writer.writerow(["row","fen","depth","expected","actual"])

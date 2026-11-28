@@ -34,6 +34,9 @@ def wdl(d):
 
 def report():
     lines = ["## Bitboard engine (session three)", ""]
+    suite = (RESULTS / "suite.csv").read_text().splitlines()[1:]
+    lines += [f"The bitboard move generator matched all {len(suite)} published counts of the EPD suite "
+              "(the suite table above is produced by it). [Raw counts](results/suite.csv)", ""]
     final = None
     for name in ("rating-final.json",):
         final = load(name)
@@ -43,7 +46,7 @@ def report():
                   f"95% interval {final['interval95'][0]}–{final['interval95'][1]}**, from {final['games']} games "
                   f"at {final['tc']} seconds on {final['openings']} openings, each played with both colors, "
                   f"against {ops}.", "",
-                  f"CPU load during the games averaged {final['cpu_load_mean']}% with a peak of {final['cpu_load_max']}%; "
+                  f"Whole-machine CPU load during the games, including the six games themselves, averaged {final['cpu_load_mean']}% with a peak of {final['cpu_load_max']}%; "
                   f"{final['timeouts']} games were lost on time. The interval resamples opening pairs and treats "
                   "the published ratings as exact. The local clock is shorter than CCRL's and the hardware differs. "
                   "[Raw games and load samples](results/v2/rating/) · [Fit](results/v2/rating-final.json)", "",

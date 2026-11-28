@@ -70,5 +70,75 @@
       "uciok",
       "readyok"
     ]
+  },
+  {
+    "file": "minimal06.exe",
+    "sha256": "99623e8fbf07fe91586cd612b3dc3041dabf1652e8954a6dcf68eaa6ee58d4e2",
+    "archive_sha256": "ca0cf1c04c26697e18be003aea35d151545379d27d96d68c4a97610ea5c8d86a",
+    "handshake": [
+      "id name MinimalChess 0.6",
+      "uciok",
+      "readyok"
+    ]
+  },
+  {
+    "file": "blunder7.exe",
+    "sha256": "f9ac2cf20040afb626d526e2e71683163abf1f1707e29ea7cb655115ff61fc23",
+    "archive_sha256": "59670c5290e00e8ab89ef9413ceb3aa7e14665bb97e2df0c3b24da108133dd3e",
+    "handshake": [
+      "id name Blunder 7.1.0",
+      "uciok",
+      "readyok"
+    ]
+  },
+  {
+    "file": "blunder6.exe",
+    "sha256": "653b1a6250b6e78279d439e6d18208c4121df873e1b41f9c2af919ad455160f6",
+    "archive_sha256": "9fe2d0358c0f9d9e042c467634c333b5c4ddf32d543e0bfe446b8b54102967cf",
+    "handshake": [
+      "id name Blunder 6.1.0",
+      "uciok",
+      "readyok"
+    ]
+  },
+  {
+    "file": "weiss08p.exe",
+    "sha256": "114a00fb89a7372ce39f7b303ab71f7878840ecb93243c16bd8ddd5202f5b9e8",
+    "archive_sha256": "f03ad46f8c7c395895f38e71e6f85cf27ee3d152654160c6f455536514d476d8",
+    "handshake": [
+      "id name weiss 0.8",
+      "uciok",
+      "readyok"
+    ]
+  },
+  {
+    "file": "weiss010.exe",
+    "sha256": "32bcd45dd10a9e7209d85898fd0dfe30d28f51e187a41668137cdef7cca1ea38",
+    "archive_sha256": "e801cb3aa6b63e5aab42605429cf980d1fb1d40b4a4863ce183b2128ba838d31",
+    "handshake": [
+      "id name Weiss 0.10",
+      "uciok",
+      "readyok"
+    ]
+  },
+  {
+    "file": "weiss10.exe",
+    "sha256": "a3f1b8562f50438d9d14cb35c322e90347baf37781992c6724ada058a80e7c85",
+    "archive_sha256": "0c880b32d9b2dea5826239549f82fe8e1d7815126d2caa737f17bf90f6ff953b",
+    "handshake": [
+      "id name Weiss 1.0",
+      "uciok",
+      "readyok"
+    ]
+  },
+  {
+    "file": "weiss11.exe",
+    "sha256": "80a03e969859321b03bd47f5a6ee4b434d29413b4d701834abba5f2e940f23b5",
+    "archive_sha256": "5ca2f343de24904abfe3f96eb9ab475f1f9dcdce5599a3957ad6c28e00c1187e",
+    "handshake": [
+      "id name Weiss 1.1",
+      "uciok",
+      "readyok"
+    ]
   }
 ]

@@ -6,7 +6,7 @@
     "/api/challenge/ok/accept",
     "/api/challenge/busy/decline",
     "/api/bot/game/local/move/g6g7",
-    "/api/bot/game/black/move/d7d5"
+    "/api/bot/game/black/move/c7c5"
   ],
   "streams": [
     "/api/stream/event",

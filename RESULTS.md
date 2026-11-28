@@ -18,6 +18,84 @@ Deep counts include archived runs of the perft binary identified in [the branch 
 
 The EPD regression suite matched all 762 published counts across 127 positions. [Raw counts](results/suite.csv)
 
+## Bitboard engine (session three)
+
+The bitboard move generator matched all 762 published counts of the EPD suite (the suite table above is produced by it). [Raw counts](results/suite.csv)
+
+**The release (generation four) scored an estimated 2795 Elo on the CCRL Blitz scale, 95% interval 2771–2819**, from 800 games at 10+0.1 seconds on 400 openings, each played with both colors, against Blunder 8.5.5 64-bit (2662), Weiss 0.10 64-bit (2847), Weiss 0.8 64-bit (2608), Weiss 1.0 64-bit (2896), Weiss 1.1 64-bit (2986).
+
+Whole-machine CPU load during the games, including the six games themselves, averaged 39.3% with a peak of 60.5%; 0 games were lost on time. The interval resamples opening pairs and treats the published ratings as exact. The local clock is shorter than CCRL's and the hardware differs. [Raw games and load samples](results/v2/rating/) · [Fit](results/v2/rating-final.json)
+
+| Opponent | CCRL Blitz | Games | W / D / L | Score | Performance |
+|---|---:|---:|---|---:|---:|
+| Blunder 8.5.5 64-bit | 2662 | 160 | 90 / 27 / 43 | 64.7% | 2767 |
+| Weiss 0.10 64-bit | 2847 | 160 | 66 / 18 / 76 | 46.9% | 2825 |
+| Weiss 0.8 64-bit | 2608 | 160 | 89 / 28 / 43 | 64.4% | 2711 |
+| Weiss 1.0 64-bit | 2896 | 160 | 53 / 26 / 81 | 41.2% | 2835 |
+| Weiss 1.1 64-bit | 2986 | 160 | 27 / 40 / 93 | 29.4% | 2834 |
+
+### Learned evaluation against material at equal nodes
+
+Both sides use the full search at 20,000 nodes per move on random openings from the suite, both colors per opening. Elo is Fastchess's estimate with its 95% error.
+
+| Network | Hidden units | Training positions | Games | W / D / L | Elo against material |
+|---|---:|---:|---:|---|---|
+| Random weights | 128 | 0 | 400 | 0 / 0 / 400 | −∞ (no points for the loser) |
+| Generation one | 128 | 2,112,629 | 400 | 318 / 43 / 39 | +300 ± 43 |
+| Generation two | 256 | 5,548,216 | 400 | 352 / 19 / 29 | +389 ± 54 |
+| Generation three | 384 | 8,187,007 | 400 | 371 / 11 / 18 | +482 ± 72 |
+| Generation four | 512 | 11,690,713 | 400 | 383 / 10 / 7 | +604 ± 94 |
+
+### Promotion tests between generations
+
+Each network was accepted only after an SPRT against its parent (elo0 0, elo1 10, α = β = 0.05, 20,000 nodes).
+
+| Candidate | Parent | Games | W / D / L | Final LLR | Elo | Decision |
+|---|---|---:|---|---:|---|---|
+| Generation two | Generation one | 210 | 156 / 17 / 37 | 2.97 | +223 ± 55 | accept |
+| Generation three | Generation two | 264 | 178 / 23 / 63 | 2.95 | +162 ± 47 | accept |
+| Generation four | Generation three | 356 | 196 / 63 / 97 | 2.96 | +99 ± 32 | accept |
+
+### Search additions
+
+Each addition was tested against the accepted set without it, at 20,000 nodes per move with the first network (SPRT elo0 0, elo1 10, α = β = 0.05). Fixed nodes reward a feature for searching better per node, not for speed.
+
+| Addition | Games | W / D / L | Final LLR | Elo | Decision |
+|---|---:|---|---:|---|---|
+| Transposition table | 148 | 148 / 0 / 0 | 2.95 | +∞ (no points for the loser) | accept |
+| Killer and history move ordering | 534 | 288 / 64 / 182 | 2.99 | +70 ± 28 | accept |
+| Principal-variation search and aspiration windows | 788 | 394 / 107 / 287 | 2.96 | +47 ± 23 | accept |
+| Null-move pruning | 702 | 351 / 105 / 246 | 2.95 | +52 ± 24 | accept |
+| Late-move reductions | 288 | 171 / 45 / 72 | 2.95 | +124 ± 38 | accept |
+| Static exchange evaluation | 342 | 173 / 96 / 73 | 2.95 | +105 ± 32 | accept |
+| Check extension | 1384 | 554 / 379 / 451 | 2.96 | +26 ± 15 | accept |
+| Reverse futility, futility and late-move pruning | 224 | 141 / 46 / 37 | 2.95 | +175 ± 44 | accept |
+
+### Speed
+
+Both engines searched the same 20 positions for 1000 ms each, alternating. Mean CPU load 19.2%. [Raw](results/v2/speed.json)
+
+| Engine | Nodes per second | Mean depth | Median depth |
+|---|---:|---:|---:|
+| First engine, generation three | 1,135,743 | 6.2 | 6.0 |
+| Bitboard engine, release network | 2,175,089 | 18.9 | 18.0 |
+
+### Self-play data
+
+| Dataset | Played by | Nodes per move | Games | Positions | Decisive | Median plies |
+|---|---|---:|---:|---:|---:|---:|
+| material0 | Material | 5,000 | 6,080 | 807,136 | 25% | 100 |
+| n1-play | Generation one | 5,000 | 30,976 | 2,958,197 | 69% | 135 |
+| n2-play | Generation two | 5,000 | 37,440 | 3,622,572 | 70% | 134 |
+| n3-play | Generation three | 5,000 | 38,208 | 3,781,512 | 67% | 135 |
+| legacy (first engine's corpora) | First engine | 768–4,096 | 70,464 | 2,155,743 | | |
+
+The bitboard engine's own self-play totals 112,704 games and 11,169,417 positions. Positions are recorded when the side to move is not in check and the search chose a quiet move; the target blends the game result with the search score. A sample of each dataset was replayed with the independent 0x88 move generator: every move was legal and every rule-based ending matched.
+
+## First engine (sessions one and two)
+
+The tables below are the earlier 0x88 engine's results, kept as history. Its frozen binaries replay them.
+
 ## Timed rating
 
 **Generation three + quiescence scored an estimated 863 Elo [95% interval 457, 1771]** at 10+0.1 seconds, across 144 games against Blunder 5.0.0 64-bit, MinimalChess 0.2 64-bit, Weiss 0.8 64-bit.
@@ -80,6 +158,7 @@ Fastchess uses paired logistic Elo, a zero-Elo null, and 5% error probabilities 
 | learned1 | Generation one | 1,024 | 512 | 16,316 | 399 | 30 | 55,977 (3 workers) |
 | learned2 | Generation two + quiescence | 2,048 | 2048 | 61,062 | 1724 | 43 | 26,228 (2 workers) |
 | random0 | Random weights | 768 | 96 | 4,169 | 12 | 17 | 38,877 (2 workers) |
+| scale4 | Generation three + quiescence | 4,096 | 65536 | 1,999,011 | 55195 | 1505 | 124,643 (8 workers) |
 | tactical1 | Generation one + quiescence | 2,048 | 2048 | 67,253 | 1646 | 96 | 24,759 (2 workers) |
 
 The throughput column covers the last uninterrupted batch in each run. A capped game contributes search targets only.
@@ -90,7 +169,7 @@ The throughput column covers the last uninterrupted batch in each run. A capped 
 | Generation two | 4 | 24,778 | 3,639 | 0.0709 |
 | Generation three | 4 | 122,517 | 17,899 | 0.0668 |
 
-The distinct corpora contain 5,024 self-play games and 160,901 sampled positions. Reusing a corpus in a later fit counts it once here.
+The distinct corpora contain 70,560 self-play games and 2,159,912 sampled positions. Reusing a corpus in a later fit counts it once here.
 
 ### Predicting the same held-out positions
 

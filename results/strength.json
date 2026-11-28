@@ -605,6 +605,16 @@
       "games_per_hour": 38877,
       "workers": 2
     },
+    "scale4": {
+      "player": "g3-q",
+      "nodes": 4096,
+      "games": 65536,
+      "samples": 1999011,
+      "mates": 55195,
+      "capped": 1505,
+      "games_per_hour": 124643,
+      "workers": 8
+    },
     "tactical1": {
       "player": "g1early-q",
       "nodes": 2048,
@@ -617,7 +627,7 @@
     }
   },
   "totals": {
-    "games": 5024,
-    "samples": 160901
+    "games": 70560,
+    "samples": 2159912
   }
 }

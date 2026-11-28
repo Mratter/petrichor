@@ -1,0 +1,70 @@
+{
+  "label": "final",
+  "tc": "10+0.1",
+  "engine": "4fe048aad442df7c5911a33fdca2f4a45622353089b5f1a2bb679dc00fc8ff44.exe",
+  "net": "builtin",
+  "games": 800,
+  "openings": 400,
+  "rating": 2795,
+  "interval95": [
+    2771,
+    2819
+  ],
+  "bootstrap_replicas": 2000,
+  "opponents": {
+    "blunder8": {
+      "name": "Blunder 8.5.5 64-bit",
+      "ccrl_blitz": 2662,
+      "games": 160,
+      "wins": 90,
+      "draws": 27,
+      "losses": 43,
+      "score": 0.6469,
+      "performance": 2767
+    },
+    "weiss010": {
+      "name": "Weiss 0.10 64-bit",
+      "ccrl_blitz": 2847,
+      "games": 160,
+      "wins": 66,
+      "draws": 18,
+      "losses": 76,
+      "score": 0.4688,
+      "performance": 2825
+    },
+    "weiss08p": {
+      "name": "Weiss 0.8 64-bit",
+      "ccrl_blitz": 2608,
+      "games": 160,
+      "wins": 89,
+      "draws": 28,
+      "losses": 43,
+      "score": 0.6438,
+      "performance": 2711
+    },
+    "weiss10": {
+      "name": "Weiss 1.0 64-bit",
+      "ccrl_blitz": 2896,
+      "games": 160,
+      "wins": 53,
+      "draws": 26,
+      "losses": 81,
+      "score": 0.4125,
+      "performance": 2835
+    },
+    "weiss11": {
+      "name": "Weiss 1.1 64-bit",
+      "ccrl_blitz": 2986,
+      "games": 160,
+      "wins": 27,
+      "draws": 40,
+      "losses": 93,
+      "score": 0.2938,
+      "performance": 2834
+    }
+  },
+  "cpu_load_mean": 39.3,
+  "cpu_load_max": 60.5,
+  "timeouts": 0,
+  "scale": "CCRL Blitz, edition fetched 2026-11-27 (fixtures/ccrl-blitz-ladder.tsv)"
+}
