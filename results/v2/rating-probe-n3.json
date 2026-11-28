@@ -1,0 +1,40 @@
+{
+  "label": "probe-n3",
+  "tc": "10+0.1",
+  "engine": "2fac5dcffdda74de6f560c0f3708184a4947342d9fa2c420491519d2f1bbd7b1.exe",
+  "net": "47e3c26c4c5a40f5447bc82e8fe885f1cd3afe65ef286e57067c1d25cc73c5aa.nn",
+  "games": 40,
+  "openings": 20,
+  "rating": 2794,
+  "interval95": [
+    2697,
+    2938
+  ],
+  "bootstrap_replicas": 2000,
+  "opponents": {
+    "blunder8": {
+      "name": "Blunder 8.5.5 64-bit",
+      "ccrl_blitz": 2662,
+      "games": 20,
+      "wins": 12,
+      "draws": 4,
+      "losses": 4,
+      "score": 0.7,
+      "performance": 2809
+    },
+    "weiss08": {
+      "name": "Weiss 0.8 64-bit",
+      "ccrl_blitz": 2608,
+      "games": 20,
+      "wins": 14,
+      "draws": 1,
+      "losses": 5,
+      "score": 0.725,
+      "performance": 2776
+    }
+  },
+  "cpu_load_mean": 49.9,
+  "cpu_load_max": 73.5,
+  "timeouts": 0,
+  "scale": "CCRL Blitz, edition fetched 2026-11-27 (fixtures/ccrl-blitz-ladder.tsv)"
+}

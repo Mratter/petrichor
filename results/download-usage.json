@@ -18,5 +18,20 @@
     "file": "rating_list_all.html",
     "reserved_bytes": 2445565,
     "url": "https://computerchess.org.uk/ccrl/404/rating_list_all.html"
+  },
+  {
+    "file": "Weiss-0.10-windows-collection.zip",
+    "reserved_bytes": 460752,
+    "url": "https://github.com/TerjeKir/weiss/releases/download/v0.10/Weiss-0.10-windows-collection.zip"
+  },
+  {
+    "file": "Weiss-1.0-windows-collection.zip",
+    "reserved_bytes": 456800,
+    "url": "https://github.com/TerjeKir/weiss/releases/download/v1.0/Weiss-1.0-windows-collection.zip"
+  },
+  {
+    "file": "Weiss-1.1-windows-collection.zip",
+    "reserved_bytes": 450780,
+    "url": "https://github.com/TerjeKir/weiss/releases/download/v1.1/Weiss-1.1-windows-collection.zip"
   }
 ]

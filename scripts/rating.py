@@ -40,6 +40,10 @@ OPPONENTS = {
     "blunder6": ("blunder6.exe", "Blunder 6.1.0 64-bit", False),
     "blunder7": ("blunder7.exe", "Blunder 7.1.0 64-bit", False),
     "minimal06": ("minimal06.exe", "MinimalChess 0.6 64-bit", True),
+    "weiss08p": ("weiss08p.exe", "Weiss 0.8 64-bit", False),
+    "weiss010": ("weiss010.exe", "Weiss 0.10 64-bit", False),
+    "weiss10": ("weiss10.exe", "Weiss 1.0 64-bit", False),
+    "weiss11": ("weiss11.exe", "Weiss 1.1 64-bit", False),
 }
 
 
