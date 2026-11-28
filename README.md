@@ -1,6 +1,6 @@
-# A chess engine trained on its own games
+# Petrichor: a chess engine trained on its own games
 
-The engine in this repository plays standard chess through UCI. It is written from scratch in Rust: bitboard move generation, an alpha-beta search, and a small neural network evaluation that was trained only on positions from the engine's own self-play on this PC. The Rust executable contains its weights and needs no data files to play.
+Petrichor plays standard chess through UCI. It is written from scratch in Rust: bitboard move generation, an alpha-beta search, and a small neural network evaluation that was trained only on positions from the engine's own self-play on this PC. The Rust executable contains its weights and needs no data files to play.
 
 The [results](RESULTS.md) give every score, opponent, budget and interval. The [learning curve and game viewer](web/index.html) is a local page; open it in a browser. The [engine tour](docs/TOUR.md) walks through the code. The engine has never played on Lichess.
 
@@ -61,7 +61,7 @@ Both engines searched the same 20 positions for 1000 ms each, alternating. Mean 
 
 From PowerShell in this directory, run `./scripts/check.ps1`. It builds with the pinned Rust toolchain, runs the unit tests and the perft fixtures, exercises the engine as a UCI subprocess and with Fastchess's compliance test, checks the release against the rated binary, replays recorded games with the independent first-engine move generator, and regenerates RESULTS.md, this file's measured section and the web page data. Match equipment is cached locally. See [dependencies](DEPENDENCIES.md) before restoring equipment on a metered connection.
 
-The displayed name lives in `engine-name.txt`. Point a UCI GUI at `target/release/chess-engine.exe`, or start it in a terminal:
+The displayed name, Petrichor, lives in `engine-name.txt`; the executable keeps its build name. Point a UCI GUI at `target/release/chess-engine.exe`, or start it in a terminal:
 
 ```text
 uci

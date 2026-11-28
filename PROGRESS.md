@@ -34,7 +34,7 @@ Rerun the same command to resume after a stop (finished chunks are kept; the pla
 
 1. When `data/n4-play` holds about 3–4M positions: train n5, e.g. `E:/Alireza/sol-gpu-runtime/questions/Scripts/python.exe -B scripts/train_nnue.py n5 --data data/n4-play data/n3-play data/n2-play data/n1-play data/legacy --hidden 512 --epochs 15`, check it with `scripts/check_network.py`, then gate: `python -B scripts/sprt.py gen-n5-vs-n4 n5=current:results/v2/models/n5.nn:255 n4=current:results/v2/models/n4.nn:255 --nodes 20000`.
 2. If n5 passes: `n5-vs-material` as for the others, embed it in `src/champion.rs`, update `PROMOTED` in `scripts/check_release.py`, stop self-play, and rerun the gauntlet under a new label (then point `report_v2.py` and `check_release.py` at it).
-3. Choose the display name in `engine-name.txt`; decide on a Lichess bot account. The bridge is tested only against the loopback mock.
+3. The display name is Petrichor (`engine-name.txt`, chosen by the owner on 28 November 2026). Still open: a Lichess bot account. The bridge is tested only against the loopback mock.
 
 ## Downloads this session (all under 20 MB, logged in `results/download-usage.json`)
 
