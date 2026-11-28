@@ -1,0 +1,28 @@
+{
+  "engine": "2fac5dcffdda74de6f560c0f3708184a4947342d9fa2c420491519d2f1bbd7b1.exe",
+  "net": "ebbd96782999a6d11775eff2e1e8fe4958750031920fb819a59471644c4230b0.nn",
+  "opponents": [
+    "minimal041",
+    "blunder5"
+  ],
+  "pairs": 10,
+  "chunk": 10,
+  "tc": "10+0.1",
+  "seed": 7,
+  "openings": [
+    21222,
+    9886,
+    25875,
+    3164,
+    4747,
+    35119,
+    6168,
+    23965,
+    38193,
+    3801
+  ],
+  "opening_sha256": "dc91f225bc93e7ec091095bf8264595da33d36b9d3ac97ddd2dd54bc3a094fa4",
+  "runner_sha256": "a7aa6762058e1f699809e9f3d1a35b609e90dbb2c3dde32d99099d641780eb9b",
+  "concurrency": 2,
+  "adjudication": "none"
+}

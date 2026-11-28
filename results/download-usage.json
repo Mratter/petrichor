@@ -1,0 +1,22 @@
+[
+  {
+    "file": "MinimalChess.0.6.Windows.zip",
+    "reserved_bytes": 8916588,
+    "url": "https://github.com/lithander/MinimalChessEngine/releases/download/v0.6/MinimalChess.0.6.Windows.zip"
+  },
+  {
+    "file": "blunder-7.1.0.zip",
+    "reserved_bytes": 2465158,
+    "url": "https://github.com/deanmchris/blunder/releases/download/v7.1.0/blunder-7.1.0.zip"
+  },
+  {
+    "file": "blunder-6.1.0.zip",
+    "reserved_bytes": 2435297,
+    "url": "https://github.com/deanmchris/blunder/releases/download/v6.1.0/blunder-6.1.0.zip"
+  },
+  {
+    "file": "rating_list_all.html",
+    "reserved_bytes": 2445565,
+    "url": "https://computerchess.org.uk/ccrl/404/rating_list_all.html"
+  }
+]

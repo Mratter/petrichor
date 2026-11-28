@@ -1,0 +1,40 @@
+{
+  "label": "probe-n1",
+  "tc": "10+0.1",
+  "engine": "2fac5dcffdda74de6f560c0f3708184a4947342d9fa2c420491519d2f1bbd7b1.exe",
+  "net": "ebbd96782999a6d11775eff2e1e8fe4958750031920fb819a59471644c4230b0.nn",
+  "games": 40,
+  "openings": 10,
+  "rating": 2345,
+  "interval95": [
+    2187,
+    2577
+  ],
+  "bootstrap_replicas": 1932,
+  "opponents": {
+    "blunder5": {
+      "name": "Blunder 5.0.0 64-bit",
+      "ccrl_blitz": 2016,
+      "games": 20,
+      "wins": 17,
+      "draws": 1,
+      "losses": 2,
+      "score": 0.875,
+      "performance": 2354
+    },
+    "minimal041": {
+      "name": "MinimalChess 0.4.1 64-bit",
+      "ccrl_blitz": 1811,
+      "games": 20,
+      "wins": 19,
+      "draws": 0,
+      "losses": 1,
+      "score": 0.95,
+      "performance": 2323
+    }
+  },
+  "cpu_load_mean": 40.7,
+  "cpu_load_max": 59.9,
+  "timeouts": 0,
+  "scale": "CCRL Blitz, edition fetched 2026-11-27 (fixtures/ccrl-blitz-ladder.tsv)"
+}

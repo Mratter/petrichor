@@ -40,7 +40,7 @@ def engine_args(side):
 def parse(transcript):
     llr = re.findall(r"LLR: ([-+.\d]+) (?:\([-+.\d]+%\) )?\(([-+.\d]+), ([-+.\d]+)\)", transcript)
     games = re.findall(r"Games: (\d+), Wins: (\d+), Losses: (\d+), Draws: (\d+)", transcript)
-    elo = re.findall(r"Elo: ([-+.\w]+) \+/- ([-+.\w]+)", transcript)
+    elo = re.findall(r"(?<!n)Elo: ([-+.\w]+) \+/- ([-+.\w]+)", transcript)
     out = {}
     if llr:
         out.update(llr=float(llr[-1][0]), lower=float(llr[-1][1]), upper=float(llr[-1][2]))

@@ -54,5 +54,26 @@
     "sha256": "f03ad46f8c7c395895f38e71e6f85cf27ee3d152654160c6f455536514d476d8",
     "member": "weiss-nopopcnt.exe",
     "archive_bytes": 456469
+  },
+  {
+    "file": "minimal06.exe",
+    "url": "https://github.com/lithander/MinimalChessEngine/releases/download/v0.6/MinimalChess.0.6.Windows.zip",
+    "sha256": "ca0cf1c04c26697e18be003aea35d151545379d27d96d68c4a97610ea5c8d86a",
+    "member": "MinimalChess 0.6 Windows/MinimalChessEngine.exe",
+    "archive_bytes": 8916588
+  },
+  {
+    "file": "blunder7.exe",
+    "url": "https://github.com/deanmchris/blunder/releases/download/v7.1.0/blunder-7.1.0.zip",
+    "sha256": "59670c5290e00e8ab89ef9413ceb3aa7e14665bb97e2df0c3b24da108133dd3e",
+    "member": "blunder-7.1.0/windows/blunder.exe",
+    "archive_bytes": 2465158
+  },
+  {
+    "file": "blunder6.exe",
+    "url": "https://github.com/deanmchris/blunder/releases/download/v6.1.0/blunder-6.1.0.zip",
+    "sha256": "9fe2d0358c0f9d9e042c467634c333b5c4ddf32d543e0bfe446b8b54102967cf",
+    "member": "blunder-6.1.0/windows/blunder.exe",
+    "archive_bytes": 2435297
   }
 ]

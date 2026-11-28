@@ -1,0 +1,25 @@
+{
+  "candidate": {
+    "name": "n2",
+    "exe": "2fac5dcffdda74de6f560c0f3708184a4947342d9fa2c420491519d2f1bbd7b1.exe",
+    "net": "456c289fef61dbf70581504f8c5c0093e48c010472161f6f95c98193ca7e15db.nn",
+    "features": 255
+  },
+  "baseline": {
+    "name": "n1",
+    "exe": "2fac5dcffdda74de6f560c0f3708184a4947342d9fa2c420491519d2f1bbd7b1.exe",
+    "net": "ebbd96782999a6d11775eff2e1e8fe4958750031920fb819a59471644c4230b0.nn",
+    "features": 255
+  },
+  "nodes": 20000,
+  "elo0": 0,
+  "elo1": 10,
+  "alpha": 0.05,
+  "beta": 0.05,
+  "max_games": 6000,
+  "seed": 20261127,
+  "fixed": false,
+  "opening_sha256": "dc91f225bc93e7ec091095bf8264595da33d36b9d3ac97ddd2dd54bc3a094fa4",
+  "runner_sha256": "a7aa6762058e1f699809e9f3d1a35b609e90dbb2c3dde32d99099d641780eb9b",
+  "adjudication": "draw after move 40 when |score| <= 10 cp for 8 moves; resign at 1000 cp for 4 moves"
+}
