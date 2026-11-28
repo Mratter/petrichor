@@ -1,0 +1,50 @@
+{
+  "label": "probe-n2",
+  "tc": "10+0.1",
+  "engine": "2fac5dcffdda74de6f560c0f3708184a4947342d9fa2c420491519d2f1bbd7b1.exe",
+  "net": "456c289fef61dbf70581504f8c5c0093e48c010472161f6f95c98193ca7e15db.nn",
+  "games": 60,
+  "openings": 10,
+  "rating": 2495,
+  "interval95": [
+    2414,
+    2578
+  ],
+  "bootstrap_replicas": 2000,
+  "opponents": {
+    "blunder7": {
+      "name": "Blunder 7.1.0 64-bit",
+      "ccrl_blitz": 2387,
+      "games": 20,
+      "wins": 10,
+      "draws": 5,
+      "losses": 5,
+      "score": 0.625,
+      "performance": 2476
+    },
+    "minimal06": {
+      "name": "MinimalChess 0.6 64-bit",
+      "ccrl_blitz": 2438,
+      "games": 20,
+      "wins": 8,
+      "draws": 5,
+      "losses": 7,
+      "score": 0.525,
+      "performance": 2455
+    },
+    "weiss08": {
+      "name": "Weiss 0.8 64-bit",
+      "ccrl_blitz": 2608,
+      "games": 20,
+      "wins": 5,
+      "draws": 7,
+      "losses": 8,
+      "score": 0.425,
+      "performance": 2555
+    }
+  },
+  "cpu_load_mean": 44.0,
+  "cpu_load_max": 66.7,
+  "timeouts": 0,
+  "scale": "CCRL Blitz, edition fetched 2026-11-27 (fixtures/ccrl-blitz-ladder.tsv)"
+}

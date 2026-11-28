@@ -1,0 +1,450 @@
+Indexing opening suite...
+Started game 2 of 6000 (n1 vs n2)
+Started game 1 of 6000 (n2 vs n1)
+Finished game 2 (n1 vs n2): 0-1 {Black mates}
+Started game 3 of 6000 (n2 vs n1)
+Finished game 1 (n2 vs n1): 1-0 {White wins by adjudication}
+Started game 4 of 6000 (n1 vs n2)
+Finished game 3 (n2 vs n1): 1-0 {White mates}
+Started game 5 of 6000 (n2 vs n1)
+Finished game 4 (n1 vs n2): 0-1 {Black wins by adjudication}
+Started game 6 of 6000 (n1 vs n2)
+Finished game 5 (n2 vs n1): 0-1 {Black wins by adjudication}
+Started game 7 of 6000 (n2 vs n1)
+Finished game 6 (n1 vs n2): 0-1 {Black wins by adjudication}
+Started game 8 of 6000 (n1 vs n2)
+Finished game 7 (n2 vs n1): 1-0 {White wins by adjudication}
+Started game 9 of 6000 (n2 vs n1)
+Finished game 8 (n1 vs n2): 0-1 {Black wins by adjudication}
+Started game 10 of 6000 (n1 vs n2)
+Finished game 9 (n2 vs n1): 0-1 {Black mates}
+Started game 11 of 6000 (n2 vs n1)
+Finished game 10 (n1 vs n2): 0-1 {Black mates}
+Started game 12 of 6000 (n1 vs n2)
+Finished game 11 (n2 vs n1): 1-0 {White wins by adjudication}
+Started game 13 of 6000 (n2 vs n1)
+Finished game 12 (n1 vs n2): 0-1 {Black wins by adjudication}
+Started game 14 of 6000 (n1 vs n2)
+Finished game 13 (n2 vs n1): 1-0 {White wins by adjudication}
+Started game 15 of 6000 (n2 vs n1)
+Finished game 14 (n1 vs n2): 0-1 {Black wins by adjudication}
+Started game 16 of 6000 (n1 vs n2)
+Finished game 15 (n2 vs n1): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 17 of 6000 (n2 vs n1)
+Finished game 16 (n1 vs n2): 0-1 {Black mates}
+Started game 18 of 6000 (n1 vs n2)
+Finished game 17 (n2 vs n1): 1-0 {White wins by adjudication}
+Started game 19 of 6000 (n2 vs n1)
+Finished game 18 (n1 vs n2): 0-1 {Black wins by adjudication}
+Started game 20 of 6000 (n1 vs n2)
+Finished game 19 (n2 vs n1): 1-0 {White wins by adjudication}
+Started game 21 of 6000 (n2 vs n1)
+Finished game 20 (n1 vs n2): 0-1 {Black mates}
+Started game 22 of 6000 (n1 vs n2)
+Finished game 21 (n2 vs n1): 0-1 {Black wins by adjudication}
+Started game 23 of 6000 (n2 vs n1)
+Finished game 22 (n1 vs n2): 1-0 {White wins by adjudication}
+Started game 24 of 6000 (n1 vs n2)
+Finished game 23 (n2 vs n1): 1-0 {White mates}
+Started game 25 of 6000 (n2 vs n1)
+Finished game 25 (n2 vs n1): 1-0 {White mates}
+Started game 26 of 6000 (n1 vs n2)
+Finished game 24 (n1 vs n2): 0-1 {Black wins by adjudication}
+Started game 27 of 6000 (n2 vs n1)
+Finished game 26 (n1 vs n2): 0-1 {Black mates}
+Started game 28 of 6000 (n1 vs n2)
+Finished game 27 (n2 vs n1): 1-0 {White wins by adjudication}
+Started game 29 of 6000 (n2 vs n1)
+Finished game 28 (n1 vs n2): 0-1 {Black wins by adjudication}
+Started game 30 of 6000 (n1 vs n2)
+Finished game 29 (n2 vs n1): 1-0 {White wins by adjudication}
+Started game 31 of 6000 (n2 vs n1)
+Finished game 30 (n1 vs n2): 0-1 {Black mates}
+Started game 32 of 6000 (n1 vs n2)
+Finished game 31 (n2 vs n1): 1-0 {White mates}
+Started game 33 of 6000 (n2 vs n1)
+Finished game 32 (n1 vs n2): 1-0 {White wins by adjudication}
+Started game 34 of 6000 (n1 vs n2)
+Finished game 33 (n2 vs n1): 1-0 {White wins by adjudication}
+Started game 35 of 6000 (n2 vs n1)
+Finished game 34 (n1 vs n2): 0-1 {Black wins by adjudication}
+Started game 36 of 6000 (n1 vs n2)
+Finished game 36 (n1 vs n2): 0-1 {Black wins by adjudication}
+Started game 37 of 6000 (n2 vs n1)
+Finished game 35 (n2 vs n1): 1-0 {White wins by adjudication}
+Started game 38 of 6000 (n1 vs n2)
+Finished game 37 (n2 vs n1): 1-0 {White wins by adjudication}
+Started game 39 of 6000 (n2 vs n1)
+Finished game 38 (n1 vs n2): 0-1 {Black mates}
+Started game 40 of 6000 (n1 vs n2)
+Finished game 39 (n2 vs n1): 0-1 {Black wins by adjudication}
+Started game 41 of 6000 (n2 vs n1)
+Finished game 40 (n1 vs n2): 1-0 {White wins by adjudication}
+Started game 42 of 6000 (n1 vs n2)
+Finished game 41 (n2 vs n1): 1-0 {White wins by adjudication}
+Started game 43 of 6000 (n2 vs n1)
+Finished game 43 (n2 vs n1): 1-0 {White wins by adjudication}
+Started game 44 of 6000 (n1 vs n2)
+Finished game 42 (n1 vs n2): 1/2-1/2 {Draw by fifty moves rule}
+Started game 45 of 6000 (n2 vs n1)
+Finished game 44 (n1 vs n2): 0-1 {Black wins by adjudication}
+Started game 46 of 6000 (n1 vs n2)
+Finished game 45 (n2 vs n1): 0-1 {Black wins by adjudication}
+Started game 47 of 6000 (n2 vs n1)
+Finished game 46 (n1 vs n2): 0-1 {Black wins by adjudication}
+Started game 48 of 6000 (n1 vs n2)
+Finished game 47 (n2 vs n1): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 49 of 6000 (n2 vs n1)
+Finished game 49 (n2 vs n1): 1-0 {White wins by adjudication}
+Started game 50 of 6000 (n1 vs n2)
+Finished game 48 (n1 vs n2): 0-1 {Black wins by adjudication}
+Started game 51 of 6000 (n2 vs n1)
+Finished game 51 (n2 vs n1): 1-0 {White mates}
+Started game 52 of 6000 (n1 vs n2)
+Finished game 50 (n1 vs n2): 0-1 {Black wins by adjudication}
+Started game 53 of 6000 (n2 vs n1)
+Finished game 52 (n1 vs n2): 0-1 {Black wins by adjudication}
+Started game 54 of 6000 (n1 vs n2)
+Finished game 53 (n2 vs n1): 1/2-1/2 {Draw by adjudication}
+Started game 55 of 6000 (n2 vs n1)
+Finished game 55 (n2 vs n1): 1-0 {White wins by adjudication}
+Started game 56 of 6000 (n1 vs n2)
+Finished game 54 (n1 vs n2): 0-1 {Black wins by adjudication}
+Started game 57 of 6000 (n2 vs n1)
+Finished game 56 (n1 vs n2): 0-1 {Black wins by adjudication}
+Started game 58 of 6000 (n1 vs n2)
+Finished game 57 (n2 vs n1): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 59 of 6000 (n2 vs n1)
+Finished game 58 (n1 vs n2): 1-0 {White wins by adjudication}
+Started game 60 of 6000 (n1 vs n2)
+Finished game 60 (n1 vs n2): 1-0 {White wins by adjudication}
+Started game 61 of 6000 (n2 vs n1)
+Finished game 59 (n2 vs n1): 1-0 {White wins by adjudication}
+Started game 62 of 6000 (n1 vs n2)
+Finished game 61 (n2 vs n1): 1-0 {White mates}
+Started game 63 of 6000 (n2 vs n1)
+Finished game 62 (n1 vs n2): 0-1 {Black wins by adjudication}
+Started game 64 of 6000 (n1 vs n2)
+Finished game 63 (n2 vs n1): 0-1 {Black mates}
+Started game 65 of 6000 (n2 vs n1)
+Finished game 64 (n1 vs n2): 0-1 {Black mates}
+Started game 66 of 6000 (n1 vs n2)
+Finished game 65 (n2 vs n1): 1-0 {White wins by adjudication}
+Started game 67 of 6000 (n2 vs n1)
+Finished game 66 (n1 vs n2): 0-1 {Black wins by adjudication}
+Started game 68 of 6000 (n1 vs n2)
+Finished game 67 (n2 vs n1): 1-0 {White mates}
+Started game 69 of 6000 (n2 vs n1)
+Finished game 68 (n1 vs n2): 0-1 {Black mates}
+Started game 70 of 6000 (n1 vs n2)
+Finished game 69 (n2 vs n1): 1-0 {White mates}
+Started game 71 of 6000 (n2 vs n1)
+Finished game 70 (n1 vs n2): 1-0 {White wins by adjudication}
+Started game 72 of 6000 (n1 vs n2)
+Finished game 71 (n2 vs n1): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 73 of 6000 (n2 vs n1)
+Finished game 72 (n1 vs n2): 1-0 {White wins by adjudication}
+Started game 74 of 6000 (n1 vs n2)
+Finished game 73 (n2 vs n1): 1-0 {White mates}
+Started game 75 of 6000 (n2 vs n1)
+Finished game 74 (n1 vs n2): 0-1 {Black wins by adjudication}
+Started game 76 of 6000 (n1 vs n2)
+Finished game 75 (n2 vs n1): 1-0 {White wins by adjudication}
+Started game 77 of 6000 (n2 vs n1)
+Finished game 77 (n2 vs n1): 1-0 {White wins by adjudication}
+Started game 78 of 6000 (n1 vs n2)
+Finished game 76 (n1 vs n2): 0-1 {Black wins by adjudication}
+Started game 79 of 6000 (n2 vs n1)
+Finished game 78 (n1 vs n2): 0-1 {Black wins by adjudication}
+Started game 80 of 6000 (n1 vs n2)
+Finished game 79 (n2 vs n1): 1-0 {White wins by adjudication}
+Started game 81 of 6000 (n2 vs n1)
+Finished game 80 (n1 vs n2): 0-1 {Black wins by adjudication}
+Started game 82 of 6000 (n1 vs n2)
+Finished game 81 (n2 vs n1): 0-1 {Black wins by adjudication}
+Started game 83 of 6000 (n2 vs n1)
+Finished game 82 (n1 vs n2): 0-1 {Black wins by adjudication}
+Started game 84 of 6000 (n1 vs n2)
+Finished game 83 (n2 vs n1): 0-1 {Black mates}
+Started game 85 of 6000 (n2 vs n1)
+Finished game 84 (n1 vs n2): 0-1 {Black wins by adjudication}
+Started game 86 of 6000 (n1 vs n2)
+Finished game 85 (n2 vs n1): 0-1 {Black mates}
+Started game 87 of 6000 (n2 vs n1)
+Finished game 86 (n1 vs n2): 0-1 {Black wins by adjudication}
+Started game 88 of 6000 (n1 vs n2)
+Finished game 87 (n2 vs n1): 1-0 {White mates}
+Started game 89 of 6000 (n2 vs n1)
+Finished game 88 (n1 vs n2): 0-1 {Black wins by adjudication}
+Started game 90 of 6000 (n1 vs n2)
+Finished game 89 (n2 vs n1): 0-1 {Black wins by adjudication}
+Started game 91 of 6000 (n2 vs n1)
+Finished game 90 (n1 vs n2): 0-1 {Black wins by adjudication}
+Started game 92 of 6000 (n1 vs n2)
+Finished game 91 (n2 vs n1): 1-0 {White mates}
+Started game 93 of 6000 (n2 vs n1)
+Finished game 92 (n1 vs n2): 0-1 {Black mates}
+Started game 94 of 6000 (n1 vs n2)
+Finished game 93 (n2 vs n1): 1-0 {White wins by adjudication}
+Started game 95 of 6000 (n2 vs n1)
+Finished game 94 (n1 vs n2): 1-0 {White wins by adjudication}
+Started game 96 of 6000 (n1 vs n2)
+Finished game 96 (n1 vs n2): 0-1 {Black wins by adjudication}
+Started game 97 of 6000 (n2 vs n1)
+Finished game 95 (n2 vs n1): 1-0 {White mates}
+Started game 98 of 6000 (n1 vs n2)
+Finished game 97 (n2 vs n1): 1-0 {White wins by adjudication}
+Started game 99 of 6000 (n2 vs n1)
+Finished game 98 (n1 vs n2): 0-1 {Black wins by adjudication}
+Started game 100 of 6000 (n1 vs n2)
+Finished game 99 (n2 vs n1): 1-0 {White wins by adjudication}
+Started game 101 of 6000 (n2 vs n1)
+Finished game 100 (n1 vs n2): 0-1 {Black wins by adjudication}
+--------------------------------------------------
+Results of n2 vs n1 (20000 nodes, NULL, 16MB, openings.epd):
+Elo: 230.16 +/- 87.40, nElo: 246.70 +/- 68.10
+LOS: 100.00 %, DrawRatio: 24.00 %, PairsRatio: 8.50
+Games: 100, Wins: 76, Losses: 18, Draws: 6, Points: 79.0 (79.00 %)
+Ptnml(0-2): [2, 2, 12, 4, 30], WL/DD Ratio: inf
+LLR: 1.41 (47.8%) (-2.94, 2.94) [0.00, 10.00]
+--------------------------------------------------
+Started game 102 of 6000 (n1 vs n2)
+Finished game 101 (n2 vs n1): 1-0 {White wins by adjudication}
+Started game 103 of 6000 (n2 vs n1)
+Finished game 102 (n1 vs n2): 0-1 {Black wins by adjudication}
+Started game 104 of 6000 (n1 vs n2)
+Finished game 103 (n2 vs n1): 0-1 {Black wins by adjudication}
+Started game 105 of 6000 (n2 vs n1)
+Finished game 104 (n1 vs n2): 0-1 {Black mates}
+Started game 106 of 6000 (n1 vs n2)
+Finished game 105 (n2 vs n1): 1/2-1/2 {Draw by fifty moves rule}
+Started game 107 of 6000 (n2 vs n1)
+Finished game 106 (n1 vs n2): 0-1 {Black wins by adjudication}
+Started game 108 of 6000 (n1 vs n2)
+Finished game 108 (n1 vs n2): 1-0 {White wins by adjudication}
+Started game 109 of 6000 (n2 vs n1)
+Finished game 107 (n2 vs n1): 0-1 {Black wins by adjudication}
+Started game 110 of 6000 (n1 vs n2)
+Finished game 109 (n2 vs n1): 1-0 {White wins by adjudication}
+Started game 111 of 6000 (n2 vs n1)
+Finished game 110 (n1 vs n2): 1-0 {White wins by adjudication}
+Started game 112 of 6000 (n1 vs n2)
+Finished game 111 (n2 vs n1): 1-0 {White wins by adjudication}
+Started game 113 of 6000 (n2 vs n1)
+Finished game 112 (n1 vs n2): 0-1 {Black mates}
+Started game 114 of 6000 (n1 vs n2)
+Finished game 113 (n2 vs n1): 1-0 {White wins by adjudication}
+Started game 115 of 6000 (n2 vs n1)
+Finished game 114 (n1 vs n2): 0-1 {Black wins by adjudication}
+Started game 116 of 6000 (n1 vs n2)
+Finished game 115 (n2 vs n1): 1/2-1/2 {Draw by adjudication}
+Started game 117 of 6000 (n2 vs n1)
+Finished game 116 (n1 vs n2): 1-0 {White wins by adjudication}
+Started game 118 of 6000 (n1 vs n2)
+Finished game 118 (n1 vs n2): 0-1 {Black wins by adjudication}
+Started game 119 of 6000 (n2 vs n1)
+Finished game 117 (n2 vs n1): 1-0 {White wins by adjudication}
+Started game 120 of 6000 (n1 vs n2)
+Finished game 119 (n2 vs n1): 1-0 {White wins by adjudication}
+Started game 121 of 6000 (n2 vs n1)
+Finished game 120 (n1 vs n2): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 122 of 6000 (n1 vs n2)
+Finished game 122 (n1 vs n2): 1-0 {White wins by adjudication}
+Started game 123 of 6000 (n2 vs n1)
+Finished game 121 (n2 vs n1): 1-0 {White mates}
+Started game 124 of 6000 (n1 vs n2)
+Finished game 123 (n2 vs n1): 1-0 {White wins by adjudication}
+Started game 125 of 6000 (n2 vs n1)
+Finished game 124 (n1 vs n2): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 126 of 6000 (n1 vs n2)
+Finished game 125 (n2 vs n1): 0-1 {Black wins by adjudication}
+Started game 127 of 6000 (n2 vs n1)
+Finished game 127 (n2 vs n1): 1-0 {White wins by adjudication}
+Started game 128 of 6000 (n1 vs n2)
+Finished game 126 (n1 vs n2): 0-1 {Black wins by adjudication}
+Started game 129 of 6000 (n2 vs n1)
+Finished game 128 (n1 vs n2): 0-1 {Black wins by adjudication}
+Started game 130 of 6000 (n1 vs n2)
+Finished game 129 (n2 vs n1): 1-0 {White wins by adjudication}
+Started game 131 of 6000 (n2 vs n1)
+Finished game 130 (n1 vs n2): 0-1 {Black wins by adjudication}
+Started game 132 of 6000 (n1 vs n2)
+Finished game 131 (n2 vs n1): 1-0 {White wins by adjudication}
+Started game 133 of 6000 (n2 vs n1)
+Finished game 133 (n2 vs n1): 1-0 {White wins by adjudication}
+Started game 134 of 6000 (n1 vs n2)
+Finished game 132 (n1 vs n2): 0-1 {Black wins by adjudication}
+Started game 135 of 6000 (n2 vs n1)
+Finished game 134 (n1 vs n2): 0-1 {Black mates}
+Started game 136 of 6000 (n1 vs n2)
+Finished game 135 (n2 vs n1): 0-1 {Black wins by adjudication}
+Started game 137 of 6000 (n2 vs n1)
+Finished game 137 (n2 vs n1): 1-0 {White wins by adjudication}
+Started game 138 of 6000 (n1 vs n2)
+Finished game 136 (n1 vs n2): 0-1 {Black wins by adjudication}
+Started game 139 of 6000 (n2 vs n1)
+Finished game 138 (n1 vs n2): 1-0 {White wins by adjudication}
+Started game 140 of 6000 (n1 vs n2)
+Finished game 139 (n2 vs n1): 1-0 {White mates}
+Started game 141 of 6000 (n2 vs n1)
+Finished game 140 (n1 vs n2): 0-1 {Black mates}
+Started game 142 of 6000 (n1 vs n2)
+Finished game 141 (n2 vs n1): 1-0 {White wins by adjudication}
+Started game 143 of 6000 (n2 vs n1)
+Finished game 142 (n1 vs n2): 0-1 {Black wins by adjudication}
+Started game 144 of 6000 (n1 vs n2)
+Finished game 143 (n2 vs n1): 1-0 {White wins by adjudication}
+Started game 145 of 6000 (n2 vs n1)
+Finished game 144 (n1 vs n2): 0-1 {Black mates}
+Started game 146 of 6000 (n1 vs n2)
+Finished game 145 (n2 vs n1): 1-0 {White wins by adjudication}
+Started game 147 of 6000 (n2 vs n1)
+Finished game 146 (n1 vs n2): 0-1 {Black wins by adjudication}
+Started game 148 of 6000 (n1 vs n2)
+Finished game 147 (n2 vs n1): 0-1 {Black wins by adjudication}
+Started game 149 of 6000 (n2 vs n1)
+Finished game 148 (n1 vs n2): 0-1 {Black wins by adjudication}
+Started game 150 of 6000 (n1 vs n2)
+Finished game 149 (n2 vs n1): 1-0 {White wins by adjudication}
+Started game 151 of 6000 (n2 vs n1)
+Finished game 150 (n1 vs n2): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 152 of 6000 (n1 vs n2)
+Finished game 151 (n2 vs n1): 1-0 {White wins by adjudication}
+Started game 153 of 6000 (n2 vs n1)
+Finished game 152 (n1 vs n2): 0-1 {Black wins by adjudication}
+Started game 154 of 6000 (n1 vs n2)
+Finished game 153 (n2 vs n1): 1-0 {White wins by adjudication}
+Started game 155 of 6000 (n2 vs n1)
+Finished game 154 (n1 vs n2): 1-0 {White wins by adjudication}
+Started game 156 of 6000 (n1 vs n2)
+Finished game 155 (n2 vs n1): 1-0 {White mates}
+Started game 157 of 6000 (n2 vs n1)
+Finished game 156 (n1 vs n2): 1-0 {White mates}
+Started game 158 of 6000 (n1 vs n2)
+Finished game 157 (n2 vs n1): 1-0 {White wins by adjudication}
+Started game 159 of 6000 (n2 vs n1)
+Finished game 158 (n1 vs n2): 0-1 {Black wins by adjudication}
+Started game 160 of 6000 (n1 vs n2)
+Finished game 159 (n2 vs n1): 1-0 {White wins by adjudication}
+Started game 161 of 6000 (n2 vs n1)
+Finished game 160 (n1 vs n2): 0-1 {Black wins by adjudication}
+Started game 162 of 6000 (n1 vs n2)
+Finished game 161 (n2 vs n1): 1-0 {White wins by adjudication}
+Started game 163 of 6000 (n2 vs n1)
+Finished game 162 (n1 vs n2): 1-0 {White mates}
+Started game 164 of 6000 (n1 vs n2)
+Finished game 163 (n2 vs n1): 1-0 {White wins by adjudication}
+Started game 165 of 6000 (n2 vs n1)
+Finished game 164 (n1 vs n2): 0-1 {Black wins by adjudication}
+Started game 166 of 6000 (n1 vs n2)
+Finished game 165 (n2 vs n1): 0-1 {Black wins by adjudication}
+Started game 167 of 6000 (n2 vs n1)
+Finished game 166 (n1 vs n2): 0-1 {Black wins by adjudication}
+Started game 168 of 6000 (n1 vs n2)
+Finished game 167 (n2 vs n1): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 169 of 6000 (n2 vs n1)
+Finished game 168 (n1 vs n2): 1-0 {White wins by adjudication}
+Started game 170 of 6000 (n1 vs n2)
+Finished game 169 (n2 vs n1): 1-0 {White wins by adjudication}
+Started game 171 of 6000 (n2 vs n1)
+Finished game 170 (n1 vs n2): 0-1 {Black mates}
+Started game 172 of 6000 (n1 vs n2)
+Finished game 171 (n2 vs n1): 1-0 {White wins by adjudication}
+Started game 173 of 6000 (n2 vs n1)
+Finished game 172 (n1 vs n2): 0-1 {Black wins by adjudication}
+Started game 174 of 6000 (n1 vs n2)
+Finished game 173 (n2 vs n1): 1-0 {White mates}
+Started game 175 of 6000 (n2 vs n1)
+Finished game 174 (n1 vs n2): 0-1 {Black wins by adjudication}
+Started game 176 of 6000 (n1 vs n2)
+Finished game 176 (n1 vs n2): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 177 of 6000 (n2 vs n1)
+Finished game 175 (n2 vs n1): 1-0 {White mates}
+Started game 178 of 6000 (n1 vs n2)
+Finished game 177 (n2 vs n1): 1-0 {White mates}
+Started game 179 of 6000 (n2 vs n1)
+Finished game 178 (n1 vs n2): 0-1 {Black wins by adjudication}
+Started game 180 of 6000 (n1 vs n2)
+Finished game 180 (n1 vs n2): 0-1 {Black wins by adjudication}
+Started game 181 of 6000 (n2 vs n1)
+Finished game 179 (n2 vs n1): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 182 of 6000 (n1 vs n2)
+Finished game 181 (n2 vs n1): 1-0 {White wins by adjudication}
+Started game 183 of 6000 (n2 vs n1)
+Finished game 182 (n1 vs n2): 0-1 {Black mates}
+Started game 184 of 6000 (n1 vs n2)
+Finished game 183 (n2 vs n1): 1-0 {White wins by adjudication}
+Started game 185 of 6000 (n2 vs n1)
+Finished game 184 (n1 vs n2): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 186 of 6000 (n1 vs n2)
+Finished game 186 (n1 vs n2): 0-1 {Black wins by adjudication}
+Started game 187 of 6000 (n2 vs n1)
+Finished game 185 (n2 vs n1): 1-0 {White wins by adjudication}
+Started game 188 of 6000 (n1 vs n2)
+Finished game 188 (n1 vs n2): 0-1 {Black wins by adjudication}
+Started game 189 of 6000 (n2 vs n1)
+Finished game 187 (n2 vs n1): 1-0 {White wins by adjudication}
+Started game 190 of 6000 (n1 vs n2)
+Finished game 190 (n1 vs n2): 0-1 {Black wins by adjudication}
+Started game 191 of 6000 (n2 vs n1)
+Finished game 189 (n2 vs n1): 0-1 {Black wins by adjudication}
+Started game 192 of 6000 (n1 vs n2)
+Finished game 191 (n2 vs n1): 1-0 {White wins by adjudication}
+Started game 193 of 6000 (n2 vs n1)
+Finished game 192 (n1 vs n2): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 194 of 6000 (n1 vs n2)
+Finished game 194 (n1 vs n2): 0-1 {Black wins by adjudication}
+Started game 195 of 6000 (n2 vs n1)
+Finished game 193 (n2 vs n1): 1-0 {White wins by adjudication}
+Started game 196 of 6000 (n1 vs n2)
+Finished game 195 (n2 vs n1): 1-0 {White wins by adjudication}
+Started game 197 of 6000 (n2 vs n1)
+Finished game 196 (n1 vs n2): 0-1 {Black wins by adjudication}
+Started game 198 of 6000 (n1 vs n2)
+Finished game 198 (n1 vs n2): 1-0 {White wins by adjudication}
+Started game 199 of 6000 (n2 vs n1)
+Finished game 197 (n2 vs n1): 1/2-1/2 {Draw by fifty moves rule}
+Started game 200 of 6000 (n1 vs n2)
+Finished game 199 (n2 vs n1): 1-0 {White wins by adjudication}
+Started game 201 of 6000 (n2 vs n1)
+Finished game 201 (n2 vs n1): 1-0 {White wins by adjudication}
+Started game 202 of 6000 (n1 vs n2)
+Finished game 200 (n1 vs n2): 0-1 {Black wins by adjudication}
+--------------------------------------------------
+Results of n2 vs n1 (20000 nodes, NULL, 16MB, openings.epd):
+Elo: 222.41 +/- 56.97, nElo: 248.00 +/- 48.15
+LOS: 100.00 %, DrawRatio: 24.00 %, PairsRatio: 8.50
+Games: 200, Wins: 148, Losses: 35, Draws: 17, Points: 156.5 (78.25 %)
+Ptnml(0-2): [3, 5, 24, 12, 56], WL/DD Ratio: inf
+LLR: 2.82 (95.8%) (-2.94, 2.94) [0.00, 10.00]
+--------------------------------------------------
+Started game 203 of 6000 (n2 vs n1)
+Finished game 202 (n1 vs n2): 0-1 {Black wins by adjudication}
+Started game 204 of 6000 (n1 vs n2)
+Finished game 203 (n2 vs n1): 0-1 {Black wins by adjudication}
+Started game 205 of 6000 (n2 vs n1)
+Finished game 204 (n1 vs n2): 0-1 {Black wins by adjudication}
+Started game 206 of 6000 (n1 vs n2)
+Finished game 205 (n2 vs n1): 1-0 {White wins by adjudication}
+Started game 207 of 6000 (n2 vs n1)
+Finished game 206 (n1 vs n2): 1-0 {White wins by adjudication}
+Started game 208 of 6000 (n1 vs n2)
+Finished game 207 (n2 vs n1): 1-0 {White wins by adjudication}
+Started game 209 of 6000 (n2 vs n1)
+Finished game 208 (n1 vs n2): 0-1 {Black wins by adjudication}
+Started game 210 of 6000 (n1 vs n2)
+Finished game 210 (n1 vs n2): 0-1 {Black mates}
+Started game 211 of 6000 (n2 vs n1)
+Finished game 209 (n2 vs n1): 1-0 {White wins by adjudication}
+--------------------------------------------------
+Results of n2 vs n1 (20000 nodes, NULL, 16MB, openings.epd):
+Elo: 223.26 +/- 55.40, nElo: 250.10 +/- 46.99
+LOS: 100.00 %, DrawRatio: 24.76 %, PairsRatio: 8.88
+Games: 210, Wins: 156, Losses: 37, Draws: 17, Points: 164.5 (78.33 %)
+Ptnml(0-2): [3, 5, 26, 12, 59], WL/DD Ratio: inf
+LLR: 2.97 (101.0%) (-2.94, 2.94) [0.00, 10.00]
+--------------------------------------------------
+SPRT ([0.00, 10.00]) completed - H1 was accepted
+Finished match
+Total Time: 00:01:53 (hours:minutes:seconds)
+

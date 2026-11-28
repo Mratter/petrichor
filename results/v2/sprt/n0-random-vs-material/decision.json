@@ -1,0 +1,9 @@
+{
+  "games": 400,
+  "wins": 0,
+  "losses": 400,
+  "draws": 0,
+  "elo": "-inf",
+  "elo_error": "-nan",
+  "decision": "inconclusive"
+}

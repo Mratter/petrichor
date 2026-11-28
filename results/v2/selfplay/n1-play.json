@@ -1,0 +1,39 @@
+{
+  "label": "n1-play",
+  "plan": {
+    "label": "n1-play",
+    "engine": "2fac5dcffdda74de6f560c0f3708184a4947342d9fa2c420491519d2f1bbd7b1",
+    "net": "ebbd96782999a6d11775eff2e1e8fe4958750031920fb819a59471644c4230b0",
+    "net_source": "results/v2/models/n1.nn",
+    "nodes": 5000,
+    "chunks": 2000,
+    "games": 64,
+    "seed": 21,
+    "stopped_early": "stopped once n2 passed its gate"
+  },
+  "chunks": 484,
+  "games": 30976,
+  "positions": 2958197,
+  "results": {
+    "0-1": 10885,
+    "1/2-1/2": 9472,
+    "1-0": 10619
+  },
+  "endings": {
+    "adjudicated-win": 19500,
+    "fifty-moves": 1404,
+    "adjudicated-draw": 3416,
+    "repetition": 3904,
+    "mate": 2004,
+    "material": 682,
+    "length": 30,
+    "stalemate": 36
+  },
+  "median_plies": 135,
+  "chunks_sha256": "2360782ed9fd008ca451bef4b592133c6f55f17dfeb6e89958e7a9ab7e1409c4",
+  "replay_check": {
+    "games": 300,
+    "legal": true,
+    "ending_mismatches": 0
+  }
+}

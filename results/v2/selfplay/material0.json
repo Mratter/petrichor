@@ -1,0 +1,39 @@
+{
+  "label": "material0",
+  "plan": {
+    "label": "material0",
+    "engine": "ce139ef6906f4e1078ab6b1362ab5850bf494654ca647bee1ffd856596786a90",
+    "net": "material",
+    "net_source": "material",
+    "nodes": 5000,
+    "chunks": 300,
+    "games": 64,
+    "seed": 11,
+    "stopped_early": "stopped with the chunks present once the first network was ready"
+  },
+  "chunks": 95,
+  "games": 6080,
+  "positions": 807136,
+  "results": {
+    "1/2-1/2": 4590,
+    "0-1": 767,
+    "1-0": 723
+  },
+  "endings": {
+    "repetition": 2559,
+    "adjudicated-draw": 1193,
+    "fifty-moves": 237,
+    "adjudicated-win": 1346,
+    "length": 528,
+    "mate": 144,
+    "material": 65,
+    "stalemate": 8
+  },
+  "median_plies": 100,
+  "chunks_sha256": "125a8be8c640fe842ce99ae28035ad6ae1d1f65d09e47b5ed9af9609b454b321",
+  "replay_check": {
+    "games": 300,
+    "legal": true,
+    "ending_mismatches": 0
+  }
+}
