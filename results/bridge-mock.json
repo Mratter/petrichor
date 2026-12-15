@@ -13,5 +13,13 @@
     "/api/bot/game/stream/local",
     "/api/bot/game/stream/local",
     "/api/bot/game/stream/black"
-  ]
+  ],
+  "seek": {
+    "challenged": [
+      "Rival",
+      "Other"
+    ],
+    "declined_incoming_while_waiting": true,
+    "rate_limit_replies_respected": 2
+  }
 }

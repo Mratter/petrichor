@@ -2,7 +2,7 @@
 
 Petrichor plays standard chess through UCI. It is written from scratch in Rust: bitboard move generation, an alpha-beta search, and a small neural network evaluation that was trained only on positions from the engine's own self-play on this PC. The Rust executable contains its weights and needs no data files to play.
 
-The [results](RESULTS.md) give every score, opponent, budget and interval. The [learning curve and game viewer](web/index.html) is a local page; open it in a browser. The [engine tour](docs/TOUR.md) walks through the code. The engine has never played on Lichess.
+The [results](RESULTS.md) give every score, opponent, budget and interval. The [learning curve and game viewer](web/index.html) is a local page; open it in a browser. The [engine tour](docs/TOUR.md) walks through the code. The engine's Lichess account is PetrichorBot (live since 15 December 2026); its Lichess games are not part of the measured results here.
 
 <!-- measured:start -->
 
@@ -83,6 +83,6 @@ The reference engines appear only in test matches. The public opening suite is u
 
 ## Local Lichess rehearsal
 
-Run `python -B scripts/check_bridge.py` to play through the loopback mock. The test covers both colors, the challenge filter, a game-stream reconnect and duplicate updates. Starting it against Lichess requires the owner's bot account, a token in the process environment and the explicit live-start switch. `scripts/go-live.ps1` does those steps for the owner: it asks for the token without showing or storing it, upgrades a fresh account to a bot after a typed confirmation, and starts the bridge.
+Run `python -B scripts/check_bridge.py` to play through the loopback mock. The test covers both colors, the challenge filter, a game-stream reconnect, duplicate updates, and seeking: challenging another bot, being declined, challenging the next one, and honoring Lichess's rate-limit replies. Starting it against Lichess requires the owner's bot account, a token in the process environment and the explicit live-start switch. `scripts/go-live.ps1` does those steps for the owner: it asks for the token without showing or storing it, upgrades a fresh account to a bot after a typed confirmation, and starts the bridge. By default the bridge also challenges other online bots to rated 3+2 games while idle (one challenge a minute at most, 60 games a day at most); `-Casual`, `-Seek 60+1` and `-AnswerOnly` change that.
 
 See the [progress log](PROGRESS.md) for running jobs and resume commands.
