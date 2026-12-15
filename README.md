@@ -83,6 +83,6 @@ The reference engines appear only in test matches. The public opening suite is u
 
 ## Local Lichess rehearsal
 
-Run `python -B scripts/check_bridge.py` to play through the loopback mock. The test covers both colors, the challenge filter, a game-stream reconnect and duplicate updates. Starting it against Lichess requires the owner's bot account, a token in the process environment and the explicit live-start switch.
+Run `python -B scripts/check_bridge.py` to play through the loopback mock. The test covers both colors, the challenge filter, a game-stream reconnect and duplicate updates. Starting it against Lichess requires the owner's bot account, a token in the process environment and the explicit live-start switch. `scripts/go-live.ps1` does those steps for the owner: it asks for the token without showing or storing it, upgrades a fresh account to a bot after a typed confirmation, and starts the bridge.
 
 See the [progress log](PROGRESS.md) for running jobs and resume commands.
