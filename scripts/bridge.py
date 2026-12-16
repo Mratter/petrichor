@@ -21,6 +21,7 @@ from urllib.request import Request, urlopen
 from jobs import ENGINE
 
 ACTIVE = {"created", "started"}
+HASH_MB = 256
 MOVE = re.compile(r"[a-h][1-8][a-h][1-8][nbrq]?\Z")
 
 
@@ -185,7 +186,8 @@ class Seeker:
                 log(f"Lichess rate limit; no new challenge for {max(pause, 90) / 60:.0f} minutes")
             elif rival is not None and exc.code in (400, 404):
                 self.skip[rival["id"]] = now + max(pause, 3600)
-                log("could not challenge", rival["id"], f"(HTTP {exc.code}); leaving it alone for a while")
+                reason = detail.get("error") if isinstance(detail, dict) else None
+                log("could not challenge", rival["id"], f"(HTTP {exc.code}: {reason}); leaving it alone for a while")
             else:
                 self.next_at = now + 300
                 log(f"challenge failed (HTTP {exc.code}); trying again in 5 minutes")
@@ -240,6 +242,8 @@ def engine(model, quiescence):
         try:
             send("uci")
             until("uciok")
+            # The engine's default table is 16 MB, which fills within one move at these clocks.
+            send(f"setoption name Hash value {HASH_MB}")
             if model:
                 send("setoption name EvalFile value " + str(model.resolve()))
             if quiescence is not None:
